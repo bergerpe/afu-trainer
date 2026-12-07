@@ -37,19 +37,12 @@ Datei: `inhalte/betrieb/rufzeichen.md`
 - Gibt es einen eigenen Rufzeichenaufbau für Klasse 3 (früher eigene Suffixbereiche)?
 - OE0 (z. B. Sonderrufzeichen) erwähnen?
 
-## amateurfunkdienst (R-18, R-19)
-
-Datei: `inhalte/recht/amateurfunkdienst.md`
-
-- Wortlaut der Begriffsbestimmungen im Amateurfunkgesetz 1998 (§ 2) gegen die Prüfungsantwort abgleichen.
-
 ## cept-lizenz (R-38, R-39, R-60)
 
 Datei: `inhalte/recht/cept-lizenz.md`
 
-- „Vorübergehend“ = bis zu 3 Monate – so in der AFV bzw. T/R 61-01?
-- Entspricht Klasse 1 der CEPT-Lizenz (T/R 61-01) und Klasse 4 der CEPT-Novizenlizenz (ECC/REC (05)06)?
-- R-39: Welche Klasse/Leistung gilt für ausländische CEPT-Gäste in Österreich genau?
+- R-39: Gelten für ausländische Gäste in Österreich die Bänder und die Leistung der entsprechenden österreichischen Klasse (1 bzw. 4)?
+- Liste der Länder, die ERC/REC (05)06 anwenden – verlinken?
 
 ## cept (R-05)
 
@@ -62,13 +55,6 @@ Datei: `inhalte/recht/cept.md`
 Datei: `inhalte/recht/itu.md`
 
 - Reicht für die Prüfung die Nennung der drei Sektoren, oder erwarten Prüfer auch die Ausschüsse (R-54 fragt nach „Ausschüssen“ – früher CCIR/IFRB)?
-
-## status-funkdienst (R-45)
-
-Datei: `inhalte/recht/status-funkdienst.md`
-
-- 2 m (144–146 MHz) in Region 1 primär/exklusiv – passt das als Beispiel für „Pex“?
-- 23 cm als Beispiel für sekundär – in Österreich so im Frequenznutzungsplan?
 
 ## bandbreite (T34-19)
 
@@ -87,18 +73,6 @@ Datei: `inhalte/technik/erdung.md`
 Datei: `inhalte/technik/grundausruestung.md`
 
 - Packet Radio und ATV sind heute selten – soll die Karte moderne Entsprechungen (APRS, Digital-ATV, Soundkarten-Modes) erwähnen oder bei den Katalogbegriffen bleiben?
-
-## leistungsbegriffe (T34-54, T34-55)
-
-Datei: `inhalte/technik/leistungsbegriffe.md`
-
-- Definition „Senderleistung“ und Bezug auf PEP nach der geltenden Amateurfunkverordnung abgleichen.
-
-## schaedliche-stoerung (T34-53, R-47)
-
-Datei: `inhalte/technik/schaedliche-stoerung.md`
-
-- R-47 („Wann wird eine schädliche Störung als solche behandelt?“) – reicht diese Karte, oder erwarten Prüfer das Verfahren der Behörde?
 
 ## strahlungsleistung (T34-29)
 

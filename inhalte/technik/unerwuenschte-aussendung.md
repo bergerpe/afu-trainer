@@ -4,7 +4,7 @@ katalog: [T34-56]
 gegenstand: technik
 thema: definitionen
 kernbegriffe: [unerwünschte Aussendung, Nebenaussendungen, Außerbandaussendungen, Oberwellen, Splatter]
-quelle: VO Funk Nr. 1.144–1.146
+quelle: VO Funk Nr. 1.144–1.146; AFV § 1 Z 4, § 17
 status: entwurf
 ---
 ## Prüfungsantwort
@@ -15,8 +15,9 @@ status: entwurf
   z. B. **Oberwellen**, Mischprodukte, wilde Schwingungen.
 
 ## Wozu?
-Unerwünschte Aussendungen stören andere – im schlimmsten Fall Flugfunk oder Notrufdienste. Sie müssen so klein wie
-möglich sein; Filter, richtige Mikrofonverstärkung und eine sauber abgestimmte Endstufe sind deine Pflicht.
+Unerwünschte Aussendungen stören andere – im schlimmsten Fall Flugfunk oder Notrufdienste. Die AFV verlangt, sie
+auf das **geringstmögliche Maß** zu beschränken und nennt Grenzwerte (auf 2 m und 70 cm z. B. 60 dB unter der
+Spitzenleistung); Filter, richtige Mikrofonverstärkung und eine sauber abgestimmte Endstufe sind deine Pflicht.
 
 ## Hintergrund
 Ein 2-m-Sender erzeugt Oberwellen auf 290 MHz und 435 MHz – Bereiche, die anderen Diensten gehören. Deshalb hat

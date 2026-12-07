@@ -3,31 +3,30 @@ id: status-funkdienst
 katalog: [R-45]
 gegenstand: recht
 thema: frequenzen
-kernbegriffe: [primär, sekundär, keine Störungen verursachen, Störungen hinnehmen, exklusiv, ISM]
-quelle: VO Funk Art. 5; Frequenznutzungsplan – prüfen
+kernbegriffe: [Pex primär exklusiv, P primär, S sekundär, keine schädlichen Störungen verursachen, kein Schutz vor primären Diensten, ISM-Bereich Beeinträchtigungen hinnehmen]
+quelle: AFV § 11; FNV 2013 Anlage 4; VO Funk Art. 5
 status: entwurf
 ---
 ## Prüfungsantwort
-Ein Frequenzbereich kann mehreren Funkdiensten mit unterschiedlichem **Status** zugewiesen sein:
-- **Primär**: Der Dienst hat **Vorrang** und ist vor Störungen geschützt.
-- **Primär/exklusiv**: Der Bereich gehört **nur** diesem Dienst (z. B. Teile des 2-m-Bandes dem Amateurfunk).
-- **Sekundär**: Der Dienst darf primäre Dienste **nicht stören** und muss **Störungen durch sie hinnehmen**.
-- **ISM**: Bereiche für **I**ndustrielle, **w**issenschaftliche und **m**edizinische Geräte. Funkdienste dort müssen
-  Störungen durch diese Geräte hinnehmen.
+Die AFV unterscheidet drei Arten, wie ein Bereich dem Amateurfunk zugewiesen ist:
+- **Pex – primär, exklusiv**: Der Bereich gehört **nur** dem Amateurfunk.
+- **P – primär**: Amateurfunk hat **Vorrang**; andere Dienste mit gleichen oder geringeren Rechten nutzen mit.
+- **S – sekundär**: Funkstellen eines sekundären Dienstes **dürfen primäre Dienste nicht schädlich stören** und
+  **können keinen Schutz** vor Störungen durch primäre Dienste verlangen – wohl aber gegenüber anderen sekundären
+  Diensten, die später dazukommen.
+In **ISM-Bereichen** (industrielle, wissenschaftliche, medizinische Anwendungen) müssen Amateurfunkstellen
+**Beeinträchtigungen in Kauf nehmen**.
 
 ## Wozu?
-Auf 23 cm (1240–1300 MHz) ist der Amateurfunk nur **sekundär** – dort haben zum Beispiel Navigations- und
-Radardienste Vorrang. Und mitten im 70-cm-Band liegt der ISM-Bereich um 433 MHz, in dem Funkthermometer und
-Autoschlüssel senden. Wenn es dort stört, musst du das hinnehmen.
+In deinen Bändern als Klasse 3/4 sind **2 m** und **70 cm (430–439,1 MHz)** **primär** – im oberen
+**160-m-Bereich (1850–2000 kHz)** ist der Amateurfunk nur **sekundär** (dort höchstens 100 W), ebenso auf 23 cm
+(nur Klasse 1). Und mitten im 70-cm-Band liegt der
+ISM-Bereich **433,05–434,79 MHz**, in dem Funkthermometer und Autoschlüssel senden: Stören die, musst du das hinnehmen.
 
 ## Hintergrund
-Die Zuweisungen stehen weltweit in der VO Funk (Artikel 5) und in Österreich im Frequenznutzungsplan.
-Für dich wichtig ist der Unterschied „vorrangig“ gegen „nachrangig“: Als sekundärer Nutzer hast du keinen
-Anspruch auf Schutz, und wenn du einen primären Dienst störst, musst du deine Aussendung sofort einstellen.
+Die weltweiten Zuweisungen stehen in Artikel 5 der VO Funk, die österreichischen Amateurfunkbereiche seit 2023 in
+Anlage 4 der Frequenznutzungsverordnung 2013 (Spalte „Status“: P oder S). Als sekundärer Nutzer musst du deine
+Aussendung sofort einstellen, wenn du einen primären Dienst störst.
 
 ## Merkhilfe
-**Primär** = Hausherr, **sekundär** = Gast.
-
-## Zu prüfen
-- 2 m (144–146 MHz) in Region 1 primär/exklusiv – passt das als Beispiel für „Pex“?
-- 23 cm als Beispiel für sekundär – in Österreich so im Frequenznutzungsplan?
+**Primär** = Hausherr, **sekundär** = Gast, **ISM** = laute Nachbarn, die bleiben dürfen.

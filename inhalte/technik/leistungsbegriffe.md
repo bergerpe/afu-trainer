@@ -4,25 +4,23 @@ katalog: [T34-54, T34-55]
 gegenstand: technik
 thema: definitionen
 kernbegriffe: [Senderleistung, Spitzenleistung, PEP, Hüllkurvenspitze, mittlere Leistung, Antennenbuchse]
-quelle: VO Funk Nr. 1.157 ff.; Amateurfunkverordnung (Begriff Senderleistung) – prüfen
+quelle: AFV § 1 Z 2 und 3, § 9; VO Funk Nr. 1.157 ff.
 status: entwurf
 ---
 ## Prüfungsantwort
-- **Senderleistung**: die Leistung, die der Sender an die **Antennenleitung** abgibt (an der Antennenbuchse
-  gemessen). Für die erlaubte Höchstleistung zählt bei uns die **Spitzenleistung**.
-- **Spitzenleistung (PEP**, Peak Envelope Power): die **mittlere Leistung während einer HF-Periode an der
-  höchsten Spitze der Modulationshüllkurve** – also die Leistung im „lautesten Moment“.
+- **Sendeleistung**: die der **Antennenspeiseleitung zugeführte Leistung** (an der Antennenbuchse gemessen).
+- **Spitzenleistung (PEP**, Peak Envelope Power): die **Durchschnittsleistung**, die der Sender unter normalen
+  Betriebsbedingungen **während einer HF-Periode bei der höchsten Spitze der Modulationshüllkurve** der
+  Antennenspeiseleitung zuführt – also die Leistung im „lautesten Moment“.
+Die erlaubte Höchstleistung ist als Spitzenleistung angegeben: Klasse 3 und 4 haben **Leistungsstufe A = 100 W**.
 Bei FM und unmodulierter Trägeraussendung sind Spitzen- und mittlere Leistung gleich; bei SSB ist die mittlere
 Leistung deutlich kleiner als die Spitzenleistung.
 
 ## Wozu?
-Die erlaubte Leistung deiner Bewilligungsklasse ist als Spitzenleistung angegeben. Bei SSB zeigt ein einfaches
+Bei SSB zeigt ein einfaches
 Wattmeter (mittlere Leistung) weniger an, als der Sender in den Spitzen tatsächlich liefert.
 
 ## Hintergrund
 Die VO Funk unterscheidet **Spitzenleistung**, **mittlere Leistung** (über längere Zeit gemittelt) und
 **Trägerleistung** (ohne Modulation). Bei SSB gibt es ohne Sprache gar keinen Träger – nur die Spitzenleistung
 beschreibt den Sender sinnvoll.
-
-## Zu prüfen
-- Definition „Senderleistung“ und Bezug auf PEP nach der geltenden Amateurfunkverordnung abgleichen.

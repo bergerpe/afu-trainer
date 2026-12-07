@@ -15,10 +15,17 @@ und Prüfern.
 
 ## Zum Rechtsteil
 
-5. Welche Fassungen gelten aktuell: Amateurfunkgesetz 1998 und Amateurfunkverordnung – letzte Novellen?
-   Der Katalog verweist auf den Stand 2009 (BMVIT, TKG 2003).
-6. Leistungsstufen (R-42 bis R-44): Welche Stufen gibt es heute, und welche gilt für Klasse 3 und 4?
-7. Funktagebuch (R-34, B14-37): Ist es in Österreich noch verpflichtend?
+5. ~~Welche Fassungen gelten aktuell?~~ **Geklärt (7. 12. 2026):** Das Amateurfunkgesetz 1998 ist seit 30. 11. 2018
+   aufgehoben; die Regeln stehen im TKG 2021. Die AFV gilt weiter, die Bänder stehen seit 2023 in Anlage 4 der
+   Frequenznutzungsverordnung 2013. Details: `docs/quelle/recht/README.md`.
+   **Neue Frage:** Wie gehen Prüfer mit Katalogfragen um, die sich auf das aufgehobene Amateurfunkgesetz beziehen?
+   Die Karten antworten nach geltendem Recht und nennen die alte Fundstelle im Hintergrund.
+6. ~~Leistungsstufen~~ **Geklärt:** A 100 W, B 200 W, C 400 W, D 1000 W (Spitzenleistung, AFV § 9);
+   Klasse 3 und 4 nur Stufe A. Die FNV-Anlage 4 erlaubt Klasse 1 auf „High Power“-Bändern auf Antrag 1000 W –
+   wie passt das zu Stufe D, die laut AFV nur Vereinen zusteht?
+7. ~~Funktagebuch~~ **Geklärt:** nur noch bei Not- und Katastrophenfunk (auch Übungen) und auf Verlangen der
+   Behörde (§ 152 TKG 2021); Form nach § 24 AFV.
+7a. Die Amateurfunkgebührenverordnung ist seit 13. 7. 2025 außer Kraft – welche Gebühren gelten jetzt?
 
 ## Zum Trainer
 
