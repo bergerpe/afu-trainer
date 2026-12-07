@@ -76,6 +76,18 @@ Datei: `inhalte/technik/bandbreite.md`
 
 - Typische Bandbreiten je Sendeart als Prüfungsantwort passend?
 
+## leistungsbegriffe (T34-54, T34-55)
+
+Datei: `inhalte/technik/leistungsbegriffe.md`
+
+- Definition „Senderleistung“ und Bezug auf PEP nach der geltenden Amateurfunkverordnung abgleichen.
+
+## schaedliche-stoerung (T34-53, R-47)
+
+Datei: `inhalte/technik/schaedliche-stoerung.md`
+
+- R-47 („Wann wird eine schädliche Störung als solche behandelt?“) – reicht diese Karte, oder erwarten Prüfer das Verfahren der Behörde?
+
 ## strahlungsleistung (T34-29)
 
 Datei: `inhalte/technik/strahlungsleistung.md`

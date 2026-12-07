@@ -1,0 +1,24 @@
+---
+id: unerwuenschte-aussendung
+katalog: [T34-56]
+gegenstand: technik
+thema: definitionen
+kernbegriffe: [unerwünschte Aussendung, Nebenaussendungen, Außerbandaussendungen, Oberwellen, Splatter]
+quelle: VO Funk Nr. 1.144–1.146
+status: entwurf
+---
+## Prüfungsantwort
+**Unerwünschte Aussendungen** sind alle Aussendungen **außerhalb der notwendigen Bandbreite**. Sie bestehen aus:
+- **Außerbandaussendungen**: knapp neben der notwendigen Bandbreite, entstehen durch die **Modulation**
+  (z. B. **Splatter** durch Übermodulation).
+- **Nebenaussendungen**: weiter entfernt; ihr Pegel kann verringert werden, ohne die Nachricht zu beeinträchtigen –
+  z. B. **Oberwellen**, Mischprodukte, wilde Schwingungen.
+
+## Wozu?
+Unerwünschte Aussendungen stören andere – im schlimmsten Fall Flugfunk oder Notrufdienste. Sie müssen so klein wie
+möglich sein; Filter, richtige Mikrofonverstärkung und eine sauber abgestimmte Endstufe sind deine Pflicht.
+
+## Hintergrund
+Ein 2-m-Sender erzeugt Oberwellen auf 290 MHz und 435 MHz – Bereiche, die anderen Diensten gehören. Deshalb hat
+jeder Sender ein Tiefpassfilter. Außerbandaussendungen entstehen dagegen direkt aus dem Nutzsignal; sie lassen
+sich nur durch richtige Aussteuerung vermeiden, nicht durch ein Filter dahinter.
