@@ -151,22 +151,31 @@ input[type='text'], input[type='number'], select { font-size: 16px; }
 .choice { min-height: 44px; }
 .stack { display: grid; gap: 1rem; }
 @media (max-width: 520px) { .card { padding: 1rem; } }
+/* sehr schmale Handys (z. B. 320 px): weniger Rand, Abbildungen über die ganze Kartenbreite */
+@media (max-width: 360px) {
+  main { padding-left: 0.6rem !important; padding-right: 0.6rem !important; }
+  .card { padding: 0.8rem; }
+  figure.abb { margin-inline: -0.8rem; }
+}
 
 /* Abbildungen in Lernkarten (inhalte/bilder/*.svg). Die SVGs verwenden nur diese Klassen,
-   damit sie hell und dunkel zum Design passen. */
-figure.abb { margin: 0.8rem 0 1rem; }
-figure.abb svg { display: block; width: 100%; height: auto; max-width: 560px; font-family: var(--mono); }
-figure.abb figcaption { font-size: 0.8em; color: var(--muted); margin-top: 0.4rem; }
+   damit sie hell und dunkel zum Design passen.
+   Regel: viewBox 300 Einheiten breit (Handybreite) – so wird die Schrift am Handy nicht kleiner als der
+   übrige Text (15 px, klein 14 px). Am großen Bildschirm höchstens 1,4-fach. */
+figure.abb { margin: 0.8rem 0 1rem; overflow-x: auto; }
+/* nie schmaler als die Zeichenbreite: sonst würde die Schrift kleiner als der Fließtext */
+figure.abb svg { display: block; width: 100%; min-width: 300px; height: auto; max-width: 420px; font-family: var(--mono); }
+figure.abb figcaption { font-size: 0.85em; color: var(--muted); margin-top: 0.4rem; }
 .abb .linie { stroke: var(--text); fill: none; stroke-width: 1.5; }
 .abb .duenn { stroke: var(--muted); fill: none; stroke-width: 1; }
 .abb .akzent { stroke: var(--accent-line); fill: none; stroke-width: 2.5; }
 .abb .akzent-f { fill: var(--accent-line); }
-.abb .flaeche { fill: var(--panel); stroke: var(--border); stroke-width: 1; }
+.abb .flaeche { fill: var(--panel); stroke: var(--muted); stroke-width: 1; }
 .abb .flaeche-a { fill: var(--accent-soft); stroke: var(--accent-line); stroke-width: 1.5; }
 .abb .ok { stroke: var(--ok); fill: none; stroke-width: 2.5; }
 .abb .ok-f { fill: var(--ok); }
-.abb text { fill: var(--text); font-size: 13px; }
-.abb text.klein { fill: var(--muted); font-size: 11px; }
+.abb text { fill: var(--text); font-size: 15px; }
+.abb text.klein { fill: var(--muted); font-size: 14px; }
 .abb text.a { fill: var(--accent); font-weight: 700; }
 .abb text.ok-t { fill: var(--ok); font-weight: 700; }
 .abb text.fett { font-weight: 700; }

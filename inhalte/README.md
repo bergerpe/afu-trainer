@@ -22,3 +22,13 @@ status: entwurf
 `status: entwurf` → von Claude geschrieben, noch nicht fachlich geprüft. `status: geprueft` → von OE2PDR freigegeben.
 
 `npm run abdeckung` zeigt, welche Katalogfragen schon eine Karte haben (`-- --offen` listet die fehlenden).
+
+## Abbildungen
+
+SVG-Dateien in `inhalte/bilder/`, in einer Karte als eigene Zeile: `::bild name | Bildunterschrift`.
+
+- **Breite 300** (`viewBox="0 0 300 …"`), Hochformat erlaubt: So ist die Schrift am Handy nie kleiner als der
+  übrige Text der App (geprüft bis 320 px Bildschirmbreite).
+- Nur die Klassen aus `src/app.css` verwenden (`linie`, `duenn`, `akzent`, `ok`, `flaeche`, `flaeche-a`,
+  Text: Standard 15 px, `klein` 14 px, `a`, `ok-t`, `fett`) – keine festen Farben, damit hell und dunkel passen.
+- `<title>` mit einer Beschreibung in Worten (für Screenreader).

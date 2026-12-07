@@ -1,37 +1,30 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 270" role="img" aria-labelledby="t-erp">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 252" role="img" aria-labelledby="t-erp">
   <title id="t-erp">Strahlungsleistung: Sender 10 Watt, nach dem Kabel mit minus 3 dB noch 5 Watt, mit der Antenne plus 10 dB werden 50 Watt abgestrahlt.</title>
   <defs>
-    <marker id="pfeil-erp" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" class="akzent-f"/></marker>
+    <marker id="pfeil-erp" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" class="akzent-f"/></marker>
   </defs>
-
-  <!-- Grundlinie -->
-  <line class="duenn" x1="20" y1="210" x2="540" y2="210"/>
-
-  <!-- Balken: Höhe proportional zur Leistung (50 W = 130 px) -->
-  <rect class="flaeche" x="55" y="184" width="70" height="26" rx="3"/>
-  <rect class="flaeche" x="245" y="197" width="70" height="13" rx="3"/>
-  <rect class="flaeche-a" x="435" y="80" width="70" height="130" rx="3"/>
-
-  <text x="90" y="174" text-anchor="middle" class="fett">10 W</text>
-  <text x="280" y="187" text-anchor="middle" class="fett">5 W</text>
-  <text x="470" y="70" text-anchor="middle" class="a">50 W</text>
-
-  <text x="90" y="230" text-anchor="middle">Sender</text>
-  <text x="280" y="230" text-anchor="middle">nach dem Kabel</text>
-  <text x="470" y="230" text-anchor="middle" class="a">abgestrahlt</text>
-  <text x="90" y="248" text-anchor="middle" class="klein">0 dB</text>
-  <text x="280" y="248" text-anchor="middle" class="klein">−3 dB</text>
-  <text x="470" y="248" text-anchor="middle" class="klein">+7 dB = ×5</text>
-
+  <!-- Rechnung -->
+  <text x="0" y="16" class="klein">Sender − Kabel + Antenne</text>
+  <text x="0" y="36" class="fett">0 − 3 + 10 = +7 dB</text>
+  <text x="0" y="56" class="fett">10 W × 5 = 50 W</text>
+  <!-- Balken: Höhe proportional zur Leistung (50 W = 110) -->
+  <line class="duenn" x1="0" y1="200" x2="300" y2="200"/>
+  <rect class="flaeche" x="26" y="178" width="48" height="22" rx="3"/>
+  <rect class="flaeche" x="126" y="189" width="48" height="11" rx="3"/>
+  <rect class="flaeche-a" x="226" y="90" width="48" height="110" rx="3"/>
+  <text x="50" y="170" text-anchor="middle" class="fett">10 W</text>
+  <text x="150" y="181" text-anchor="middle" class="fett">5 W</text>
+  <text x="250" y="82" text-anchor="middle" class="a">50 W</text>
   <!-- Schritte -->
-  <path class="akzent" d="M140,130 Q185,105 230,130" marker-end="url(#pfeil-erp)"/>
-  <text x="185" y="98" text-anchor="middle" class="fett">Kabel −3 dB</text>
-  <text x="185" y="148" text-anchor="middle" class="klein">halbe Leistung</text>
-
-  <path class="akzent" d="M330,130 Q375,105 420,130" marker-end="url(#pfeil-erp)"/>
-  <text x="375" y="98" text-anchor="middle" class="fett">Antenne +10 dB</text>
-  <text x="375" y="148" text-anchor="middle" class="klein">10-fach gebündelt</text>
-
-  <text x="20" y="24" class="klein">Senderleistung − Kabeldämpfung + Antennengewinn</text>
-  <text x="20" y="42" class="fett">0 dB − 3 dB + 10 dB = +7 dB → 10 W × 5 = 50 W</text>
+  <path class="akzent" d="M80,150 Q100,136 120,150" marker-end="url(#pfeil-erp)"/>
+  <text x="100" y="128" text-anchor="middle" class="fett">−3 dB</text>
+  <path class="akzent" d="M180,150 Q198,136 216,150" marker-end="url(#pfeil-erp)"/>
+  <text x="192" y="128" text-anchor="middle" class="fett">+10 dB</text>
+  <!-- Beschriftung -->
+  <text x="50" y="222" text-anchor="middle">Sender</text>
+  <text x="150" y="222" text-anchor="middle">Kabel</text>
+  <text x="250" y="222" text-anchor="middle" class="a">Antenne</text>
+  <text x="50" y="242" text-anchor="middle" class="klein">0 dB</text>
+  <text x="150" y="242" text-anchor="middle" class="klein">−3 dB</text>
+  <text x="250" y="242" text-anchor="middle" class="klein">+7 dB</text>
 </svg>

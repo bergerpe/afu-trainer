@@ -1,46 +1,38 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 240" role="img" aria-labelledby="t-ablage">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 262" role="img" aria-labelledby="t-ablage">
   <title id="t-ablage">Relaisbetrieb im 2-m-Band: Du sendest auf der Eingabe 145,050 MHz, das Relais sendet auf der Ausgabe 145,650 MHz. Der Abstand ist die Ablage von 600 kHz.</title>
   <defs>
-    <marker id="pfeil-a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" class="akzent-f"/></marker>
-    <marker id="pfeil-ok" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" class="ok-f"/></marker>
+    <marker id="pfeil-a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" class="akzent-f"/></marker>
+    <marker id="pfeil-ok" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" class="ok-f"/></marker>
   </defs>
-
   <!-- Relais -->
-  <path class="linie" d="M268,100 L280,34 L292,100 M272,78 L288,78 M275,58 L285,58"/>
-  <path class="duenn" d="M268,30 a14,14 0 0 0 0,16 M292,30 a14,14 0 0 1 0,16 M261,24 a22,22 0 0 0 0,28 M299,24 a22,22 0 0 1 0,28"/>
-  <text x="280" y="120" text-anchor="middle" class="fett">Relais</text>
-  <text x="280" y="135" text-anchor="middle" class="klein">hört unten · sendet oben</text>
-
+  <path class="linie" d="M139,92 L150,30 L161,92 M143,72 L157,72 M146,52 L154,52"/>
+  <path class="duenn" d="M138,26 a12,12 0 0 0 0,15 M162,26 a12,12 0 0 1 0,15 M132,20 a20,20 0 0 0 0,27 M168,20 a20,20 0 0 1 0,27"/>
+  <text x="150" y="112" text-anchor="middle" class="fett">Relais</text>
   <!-- Wege -->
-  <path class="akzent" d="M113,92 Q160,28 252,38" marker-end="url(#pfeil-a)"/>
-  <path class="ok" d="M308,38 Q400,28 447,92" marker-end="url(#pfeil-ok)"/>
-
-  <!-- Frequenzachse 144,9 … 145,8 MHz -->
-  <line class="linie" x1="30" y1="170" x2="530" y2="170"/>
+  <path class="akzent" d="M30,100 Q50,36 124,36" marker-end="url(#pfeil-a)"/>
+  <path class="ok" d="M176,36 Q250,36 270,100" marker-end="url(#pfeil-ok)"/>
+  <!-- Beschriftung -->
+  <text x="8" y="128" class="a">Eingabe</text>
+  <text x="8" y="146">145,050</text>
+  <text x="8" y="162" class="klein">du sendest</text>
+  <text x="292" y="128" text-anchor="end" class="ok-t">Ausgabe</text>
+  <text x="292" y="146" text-anchor="end">145,650</text>
+  <text x="292" y="162" text-anchor="end" class="klein">du hörst</text>
+  <!-- Frequenzachse 144,95 … 145,75 MHz (350 px/MHz) -->
+  <line class="linie" x1="10" y1="200" x2="290" y2="200"/>
   <g class="duenn">
-    <line x1="85.6" y1="166" x2="85.6" y2="174"/><line x1="196.7" y1="166" x2="196.7" y2="174"/>
-    <line x1="307.8" y1="166" x2="307.8" y2="174"/><line x1="418.9" y1="166" x2="418.9" y2="174"/><line x1="530" y1="166" x2="530" y2="174"/>
+    <line x1="27.5" y1="196" x2="27.5" y2="204"/><line x1="97.5" y1="196" x2="97.5" y2="204"/>
+    <line x1="167.5" y1="196" x2="167.5" y2="204"/><line x1="237.5" y1="196" x2="237.5" y2="204"/>
   </g>
-  <text x="85.6" y="188" text-anchor="middle" class="klein">145,0</text>
-  <text x="196.7" y="188" text-anchor="middle" class="klein">145,2</text>
-  <text x="307.8" y="188" text-anchor="middle" class="klein">145,4</text>
-  <text x="418.9" y="188" text-anchor="middle" class="klein">145,6</text>
-  <text x="530" y="188" text-anchor="end" class="klein">MHz</text>
-
-  <!-- Eingabe / Ausgabe -->
-  <line class="akzent" x1="113" y1="100" x2="113" y2="170"/>
-  <circle cx="113" cy="170" r="4" class="akzent-f"/>
-  <text x="105" y="118" text-anchor="end" class="a">Eingabe</text>
-  <text x="105" y="134" text-anchor="end">145,050</text>
-  <text x="105" y="150" text-anchor="end" class="klein">du sendest</text>
-
-  <line class="ok" x1="447" y1="100" x2="447" y2="170"/>
-  <circle cx="447" cy="170" r="4" class="ok-f"/>
-  <text x="455" y="118" class="ok-t">Ausgabe</text>
-  <text x="455" y="134">145,650</text>
-  <text x="455" y="150" class="klein">du hörst</text>
-
+  <text x="27.5" y="220" text-anchor="middle" class="klein">145,0</text>
+  <text x="97.5" y="220" text-anchor="middle" class="klein">145,2</text>
+  <text x="167.5" y="220" text-anchor="middle" class="klein">145,4</text>
+  <text x="237.5" y="220" text-anchor="middle" class="klein">145,6</text>
+  <line class="akzent" x1="45" y1="172" x2="45" y2="200"/>
+  <circle cx="45" cy="200" r="4" class="akzent-f"/>
+  <line class="ok" x1="255" y1="172" x2="255" y2="200"/>
+  <circle cx="255" cy="200" r="4" class="ok-f"/>
   <!-- Ablage -->
-  <path class="akzent" d="M113,206 L113,214 L447,214 L447,206"/>
-  <text x="280" y="234" text-anchor="middle" class="a">Ablage 600 kHz</text>
+  <path class="akzent" d="M45,228 L45,236 L255,236 L255,228"/>
+  <text x="150" y="256" text-anchor="middle" class="a">Ablage 600 kHz</text>
 </svg>
