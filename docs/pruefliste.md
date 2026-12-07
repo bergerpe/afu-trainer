@@ -76,6 +76,18 @@ Datei: `inhalte/technik/bandbreite.md`
 
 - Typische Bandbreiten je Sendeart als Prüfungsantwort passend?
 
+## erdung (T34-41)
+
+Datei: `inhalte/technik/erdung.md`
+
+- Geltende österreichische Normen für die Antennenerdung (ÖVE/ÖNORM EN 62305, ÖVE E 8001?) benennen?
+
+## grundausruestung (T34-38, T34-39, T34-40)
+
+Datei: `inhalte/technik/grundausruestung.md`
+
+- Packet Radio und ATV sind heute selten – soll die Karte moderne Entsprechungen (APRS, Digital-ATV, Soundkarten-Modes) erwähnen oder bei den Katalogbegriffen bleiben?
+
 ## leistungsbegriffe (T34-54, T34-55)
 
 Datei: `inhalte/technik/leistungsbegriffe.md`

@@ -1,0 +1,25 @@
+---
+id: mobilantennen
+katalog: [T34-37]
+gegenstand: technik
+thema: antennen
+kernbegriffe: [Vertikalstrahler, Fahrzeugdach als Gegengewicht, λ/4, 5/8 λ, Verlängerungsspule, Magnetfuß, Dachmitte, Verletzungsgefahr]
+quelle: Grundlagen der Antennentechnik
+status: entwurf
+---
+## Prüfungsantwort
+Mobilantennen sind meist **vertikale Strahler** (λ/4, 5/8 λ oder Kombinationen); die **Karosserie** dient als
+**Gegengewicht**. Für Kurzwelle sind sie mit **Verlängerungsspulen** elektrisch verlängert – sie werden dadurch
+schmalbandig und haben einen geringeren Wirkungsgrad.
+Kenngrößen: Frequenzbereich, Gewinn, SWR, Bandbreite, Belastbarkeit.
+**Montageort**: möglichst **hoch und mittig auf dem Dach** (gutes Gegengewicht, Abstand zu Personen);
+Befestigung mit Magnetfuß, Klemm- oder Bohrfuß – **sicher befestigt**.
+
+## Wozu?
+Eine Antenne in Dachmitte strahlt gleichmäßig rundum und hält die Strahlung von den Insassen fern. Eine schlecht
+befestigte Antenne kann sich während der Fahrt lösen.
+
+## Hintergrund
+Die 5/8-λ-Antenne hat gegenüber λ/4 etwa 3 dB Gewinn durch einen flacheren Abstrahlwinkel, ist aber länger. Bei
+Kurzwelle ist ein Mobilstrahler im Verhältnis zur Wellenlänge sehr kurz – Wirkungsgrade um wenige Prozent auf 80 m
+sind normal.
