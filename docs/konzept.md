@@ -97,8 +97,12 @@ Mit Funkbezug statt mit Allerweltssymbolen:
   S9; „S9+“ heißt prüfungsreif.
 - **QSL-Karten sammeln:** Für jedes abgeschlossene Themengebiet (z. B. „Ausbreitung“, „Antennen“,
   „Relaisbetrieb“) gibt es eine digitale QSL-Karte. Die Sammlung zeigt den Fortschritt.
+  Umgesetzt: 8 Serien (`src/lib/spiel.ts`), eine Serie gilt als erreicht, wenn alle ihre Karten ab Fach 4 sitzen.
+  Statt eines Rufzeichens trägt die Karte ein Kürzel (LAW, DX, OHM …), weil echte Präfixe vergeben sind.
 - **Tagesserie und Tagesziel** (z. B. 10 Karten). Ein verpasster Tag wird freundlich behandelt, nicht bestraft.
-- **Erfahrungspunkte** mit wenigen Stufen, z. B. *SWL → Prüfling → prüfungsreif*.
+- **Erfahrungspunkte** mit wenigen Stufen: *SWL (0) → Prüfling (300 XP) → Kandidat (1500 XP) → prüfungsreif*.
+  „prüfungsreif“ gibt es nicht für Punkte, sondern nur bei S9+ in allen Gegenständen. XP: +10 je eingestufter
+  Karte, +5 je richtiger Quizantwort, +50 je Prüfungssimulation.
 - Bewusst **keine Ranglisten**: Die würden einen Server und Nutzerdaten brauchen.
 
 ## 5. Datenschutz: alles bleibt am Gerät

@@ -3,16 +3,16 @@ import { DEFAULTS, parseSettings } from './settings.svelte';
 
 describe('Einstellungen', () => {
   it('Voreinstellung: Klasse 4, hell, Begrüßung offen', () => {
-    expect(parseSettings(null)).toEqual({ ziel: '4', theme: 'light', begruesst: false });
+    expect(parseSettings(null)).toEqual({ ziel: '4', theme: 'light', tagesziel: 10, begruesst: false });
     expect(DEFAULTS.theme).toBe('light');
   });
 
   it('übernimmt gültige Werte', () => {
-    expect(parseSettings({ ziel: '3to4', theme: 'dark', begruesst: true })).toEqual({ ziel: '3to4', theme: 'dark', begruesst: true });
+    expect(parseSettings({ ziel: '3to4', theme: 'dark', tagesziel: 20, begruesst: true })).toEqual({ ziel: '3to4', theme: 'dark', tagesziel: 20, begruesst: true });
   });
 
   it('verwirft Ungültiges', () => {
-    expect(parseSettings({ ziel: '1', theme: 'pink', begruesst: 'ja' })).toEqual(DEFAULTS);
+    expect(parseSettings({ ziel: '1', theme: 'pink', tagesziel: 7, begruesst: 'ja' })).toEqual(DEFAULTS);
     expect(parseSettings('kaputt')).toEqual(DEFAULTS);
   });
 });

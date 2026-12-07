@@ -3,10 +3,12 @@
   import { fragenDerKarte, md } from '../inhalt';
   import { GEGENSTAENDE, KONTAKT } from '../katalog';
   import type { Karte } from '../karten';
+  import type { KatalogFrage } from '../fragen';
   import { settings } from '../settings.svelte';
 
-  let { karte, aufgedeckt }: { karte: Karte; aufgedeckt: boolean } = $props();
-  const fragen = $derived(fragenDerKarte(karte, settings.ziel));
+  /** frage: nur diese Katalogfrage zeigen (Prüfungssimulation), ohne „Auch gefragt als“ */
+  let { karte, aufgedeckt, frage }: { karte: Karte; aufgedeckt: boolean; frage?: KatalogFrage } = $props();
+  const fragen = $derived(frage ? [frage] : fragenDerKarte(karte, settings.ziel));
   const meldeLink = $derived(
     `mailto:${KONTAKT}?subject=${encodeURIComponent(`AFU-Trainer: Karte ${karte.id} (${karte.katalog.join(', ')})`)}`
     + `&body=${encodeURIComponent('Was ist falsch oder unklar?\n\n')}`,

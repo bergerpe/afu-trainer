@@ -1,6 +1,6 @@
 <script lang="ts">
   import ZielWahl from './ZielWahl.svelte';
-  import { settings, type Theme } from '../settings.svelte';
+  import { settings, TAGESZIELE, type Theme } from '../settings.svelte';
   import { clearAll } from '../storage';
   import { leseSicherung, sicherung, uebernehme } from '../fortschritt.svelte';
 
@@ -62,6 +62,20 @@
   </section>
 
   <section class="card">
+    <fieldset>
+      <legend class="label">Tagesziel: Karten je Tag</legend>
+      <div class="seg vier" role="radiogroup">
+        {#each TAGESZIELE as n (n)}
+          <label class:aktiv={settings.tagesziel === n}>
+            <input type="radio" name="tagesziel" value={n} bind:group={settings.tagesziel} />{n}
+          </label>
+        {/each}
+      </div>
+    </fieldset>
+    <p class="hint">Zählt jede eingestufte Karte, auch in der Prüfungssimulation.</p>
+  </section>
+
+  <section class="card">
     <h2>Deine Daten</h2>
     <p>Lernfortschritt und Einstellungen liegen <strong>nur im Browser dieses Geräts</strong>. Es gibt kein Konto und
       keinen Server, der etwas speichert; es werden keine Cookies und keine Statistikdienste verwendet.</p>
@@ -98,6 +112,7 @@
   fieldset { border: 0; padding: 0; margin: 0; }
   legend { margin-bottom: 0.6rem; }
   .seg { display: grid; grid-template-columns: repeat(3, 1fr); border: 1px solid var(--border); border-radius: var(--radius); overflow: hidden; }
+  .seg.vier { grid-template-columns: repeat(4, 1fr); }
   .seg label { display: flex; align-items: center; justify-content: center; min-height: 44px; padding: 0 0.5rem; text-align: center; cursor: pointer; font-size: 0.9em; }
   .seg label + label { border-left: 1px solid var(--border); }
   .seg label.aktiv { background: var(--accent-soft); color: var(--accent); font-weight: 600; }

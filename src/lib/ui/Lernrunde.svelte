@@ -3,7 +3,8 @@
   import Lernkarte from './Lernkarte.svelte';
   import { bewerte, tag, type Bewertung } from '../lernen';
   import type { Karte } from '../karten';
-  import { fortschritt, zaehleHeute } from '../fortschritt.svelte';
+  import { fortschritt, gibXp, zaehleHeute } from '../fortschritt.svelte';
+  import { XP } from '../spiel';
 
   let { karten, fertig }: { karten: Karte[]; fertig: (e: Record<Bewertung, number>) => void } = $props();
 
@@ -20,6 +21,7 @@
     const heute = tag(new Date());
     fortschritt.stand[karte.id] = bewerte(fortschritt.stand[karte.id], b, heute);
     zaehleHeute();
+    gibXp(XP.einstufung);
     ergebnis[b]++;
     // Nicht gewusst: noch einmal am Ende dieser Runde (höchstens zweimal je Karte)
     if (b === 'nicht' && (wiederholt.get(karte.id) ?? 0) < 2) {

@@ -7,13 +7,17 @@ export type Theme = 'light' | 'dark' | 'system';
 export interface Settings {
   ziel: Ziel;
   theme: Theme;
+  /** Karten pro Tag */
+  tagesziel: number;
   /** false, bis die Begrüßung einmal bestätigt wurde */
   begruesst: boolean;
 }
 
 export const KEY = 'settings.v1';
 
-export const DEFAULTS: Settings = { ziel: STANDARD_ZIEL, theme: 'light', begruesst: false };
+export const TAGESZIELE = [5, 10, 20, 30];
+
+export const DEFAULTS: Settings = { ziel: STANDARD_ZIEL, theme: 'light', tagesziel: 10, begruesst: false };
 
 /** Gespeicherte Werte prüfen; Unbekanntes oder Kaputtes fällt auf die Voreinstellung zurück. */
 export function parseSettings(raw: unknown): Settings {
@@ -21,6 +25,7 @@ export function parseSettings(raw: unknown): Settings {
   return {
     ziel: r.ziel === '3' || r.ziel === '4' || r.ziel === '3to4' ? r.ziel : DEFAULTS.ziel,
     theme: r.theme === 'dark' || r.theme === 'system' || r.theme === 'light' ? r.theme : DEFAULTS.theme,
+    tagesziel: TAGESZIELE.includes(r.tagesziel as number) ? (r.tagesziel as number) : DEFAULTS.tagesziel,
     begruesst: r.begruesst === true,
   };
 }
