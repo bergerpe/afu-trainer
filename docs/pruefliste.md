@@ -70,6 +70,12 @@ Datei: `inhalte/recht/status-funkdienst.md`
 - 2 m (144–146 MHz) in Region 1 primär/exklusiv – passt das als Beispiel für „Pex“?
 - 23 cm als Beispiel für sekundär – in Österreich so im Frequenznutzungsplan?
 
+## bandbreite (T34-19)
+
+Datei: `inhalte/technik/bandbreite.md`
+
+- Typische Bandbreiten je Sendeart als Prüfungsantwort passend?
+
 ## strahlungsleistung (T34-29)
 
 Datei: `inhalte/technik/strahlungsleistung.md`
@@ -81,3 +87,9 @@ Datei: `inhalte/technik/strahlungsleistung.md`
 Datei: `inhalte/technik/swr.md`
 
 - Grenzwerte „bis 1:1,5 gut, ab 1:3 problematisch“ als Faustregel so in Ordnung?
+
+## wechselspannung (T34-05)
+
+Datei: `inhalte/technik/wechselspannung.md`
+
+- Grenzwerte 50 V AC / 120 V DC und 30 mA als Prüfungsantwort ausreichend?
