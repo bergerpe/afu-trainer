@@ -56,6 +56,11 @@ for (const datei of karten) {
   const zp = text.split(/^## Zu prüfen\s*$/m)[1];
   if (zp) pruefpunkte.push([name, d.id, d.katalog ?? [], zp.split(/^## /m)[0].trim()]);
   for (const a of ABSCHNITTE) if (!text.includes(`## ${a}`)) fehler.push(`${name}: Abschnitt „## ${a}“ fehlt`);
+  const zeilen = text.split('\n');
+  zeilen.forEach((z, i) => {
+    const n = zeilen[i + 1];
+    if (z.startsWith('|') && n && n.trim() && !n.startsWith('|')) fehler.push(`${name}: nach der Tabelle (Zeile ${i + 1}) fehlt eine Leerzeile`);
+  });
   for (const k of d.katalog ?? []) {
     if (!ids.has(k)) fehler.push(`${name}: unbekannte Katalogfrage „${k}“`);
     else abgedeckt.set(k, [...(abgedeckt.get(k) ?? []), d.id]);

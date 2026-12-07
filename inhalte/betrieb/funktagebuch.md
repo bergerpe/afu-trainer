@@ -1,6 +1,6 @@
 ---
 id: funktagebuch
-katalog: [B14-37]
+katalog: [B14-37, R-34]
 gegenstand: betrieb
 thema: vorschriften
 kernbegriffe: [nur bei Not- und Katastrophenfunk, auch Übungen, auf Verlangen der Behörde, Datum, Anfangs- und Endzeit, Rufzeichen der Gegenstelle oder CQ, Frequenz, Sendeart, Standort, Seiten nummerieren und unterschreiben]

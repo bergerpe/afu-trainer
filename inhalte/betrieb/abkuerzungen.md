@@ -27,6 +27,7 @@ status: entwurf
 | **73** | viele Grüße |
 | **55** | viel Erfolg |
 | **88** | Liebe und Küsse (Grüße an eine Funkamateurin) |
+
 Zum **RST**-Rapport siehe die eigene Karte.
 
 ## Wozu?

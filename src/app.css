@@ -179,3 +179,8 @@ figure.abb figcaption { font-size: 0.85em; color: var(--muted); margin-top: 0.4r
 .abb text.a { fill: var(--accent); font-weight: 700; }
 .abb text.ok-t { fill: var(--ok); font-weight: 700; }
 .abb text.fett { font-weight: 700; }
+
+/* Tabellen in Lernkarten: umbrechen statt abschneiden, notfalls waagrecht scrollen */
+.md table { display: block; overflow-x: auto; margin: 0.6rem 0; }
+.md th, .md td { white-space: normal; vertical-align: top; padding: 0.35em 0.5em; }
+.md th { font-size: 0.75em; }

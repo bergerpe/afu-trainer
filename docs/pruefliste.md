@@ -21,7 +21,7 @@ Datei: `inhalte/betrieb/frequenzablage.md`
 
 - 70-cm-Ablage in Österreich 7,6 MHz – gilt das für alle Relais, oder gibt es Ausnahmen?
 
-## notfunk (B3-08, B14-33, B14-34, B14-35, B14-47)
+## notfunk (B3-08, B14-33, B14-34, B14-35, B14-47, R-32)
 
 Datei: `inhalte/betrieb/notfunk.md`
 
@@ -64,6 +64,18 @@ Datei: `inhalte/betrieb/standortangabe.md`
 
 - Beispiel-Locator JN67MT (Stadt Salzburg) nachrechnen lassen.
 
+## ausland (R-40, R-48, R-57, R-58)
+
+Datei: `inhalte/recht/ausland.md`
+
+- R-58: Gibt es Abkommen, nach denen Klasse 3 im Ausland gilt (z. B. bilaterale Vereinbarungen)?
+
+## berechtigungsumfang (R-29, R-30, R-56, R-61)
+
+Datei: `inhalte/recht/berechtigungsumfang.md`
+
+- Braucht eine Remotefunkstelle eine eigene Bewilligung? § 39 Abs. 1 TKG deutet das an (keine Urkunde für Remotefunkstellen).
+
 ## cept-lizenz (R-38, R-39, R-60)
 
 Datei: `inhalte/recht/cept-lizenz.md`
@@ -77,11 +89,29 @@ Datei: `inhalte/recht/cept.md`
 
 - Anzahl der Mitgliedsstaaten (derzeit rund 46) – aktuellen Stand prüfen.
 
+## gebuehren (R-17)
+
+Datei: `inhalte/recht/gebuehren.md`
+
+- Welche Gebührenregelung gilt seit 13. 7. 2025 (Nachfolgeverordnung, Beträge, laufende Gebühr ja/nein)?
+
 ## itu (R-02, R-54)
 
 Datei: `inhalte/recht/itu.md`
 
 - Reicht für die Prüfung die Nennung der drei Sektoren, oder erwarten Prüfer auch die Ausschüsse (R-54 fragt nach „Ausschüssen“ – früher CCIR/IFRB)?
+
+## leistungsstufen (R-42, R-43, R-44)
+
+Datei: `inhalte/recht/leistungsstufen.md`
+
+- Verhältnis „Stufe D nur Vereine“ (AFV) zu „High Power 1000 W für Klasse 1“ (FNV 2023) – was gilt für Einzelpersonen?
+
+## rechtsgrundlagen (R-01, R-33, R-36)
+
+Datei: `inhalte/recht/rechtsgrundlagen.md`
+
+- Zuständiges Ministerium (Stand 2026) benennen?
 
 ## bandbreite (T34-19)
 

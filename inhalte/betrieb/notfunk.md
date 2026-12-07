@@ -1,6 +1,6 @@
 ---
 id: notfunk
-katalog: [B3-08, B14-33, B14-34, B14-35, B14-47]
+katalog: [B3-08, B14-33, B14-34, B14-35, B14-47, R-32]
 gegenstand: betrieb
 thema: notfunk
 kernbegriffe: [Notfunkverkehr, Notfall Leben gefährdet, Katastrophenfunkverkehr, MAYDAY, SOS, eigenen Verkehr sofort unterbrechen, nicht stören, antworten wenn sonst niemand, Behörden verständigen, Funktagebuch, PAN PAN, SECURITE, SILENCE MAYDAY, MAYDAY RELAY]

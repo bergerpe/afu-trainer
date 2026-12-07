@@ -19,6 +19,7 @@ status: entwurf
 | Ungarn | **HA**, HG |
 | Slowakei | **OM** |
 | Tschechien | **OK**, OL |
+
 **Weitere Beispiele**: Frankreich **F**, England **G**, Spanien **EA**, Polen **SP**, Niederlande **PA**,
 Belgien **ON**, Kroatien **9A**, Schweden **SM**, USA **W, K, N, AA–AL**, Japan **JA**, Australien **VK**.
 

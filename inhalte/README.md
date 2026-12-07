@@ -32,3 +32,8 @@ SVG-Dateien in `inhalte/bilder/`, in einer Karte als eigene Zeile: `::bild name 
 - Nur die Klassen aus `src/app.css` verwenden (`linie`, `duenn`, `akzent`, `ok`, `flaeche`, `flaeche-a`,
   Text: Standard 15 px, `klein` 14 px, `a`, `ok-t`, `fett`) – keine festen Farben, damit hell und dunkel passen.
 - `<title>` mit einer Beschreibung in Worten (für Screenreader).
+
+## Tabellen
+
+Tabellen sind erlaubt, höchstens drei schmale Spalten (Handy). **Nach einer Tabelle immer eine Leerzeile**, sonst
+wird der folgende Text als Tabellenzeile gelesen – `npm run abdeckung` meldet das als Fehler.

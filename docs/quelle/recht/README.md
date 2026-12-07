@@ -8,6 +8,7 @@ Gesetze und Verordnungen sind amtliche Werke und nach § 7 UrhG frei verwendbar.
 | `tkg2021-amateurfunk.txt` | Telekommunikationsgesetz 2021 (TKG 2021), BGBl. I Nr. 190/2021 idgF – Auszug: §§ 4, 28, 35, 37–43, 146–159, 179, 212 | RIS, Gesetzesnummer 20011678 |
 | `afv.txt` | Amateurfunkverordnung (AFV), BGBl. II Nr. 126/1999, zuletzt geändert durch BGBl. II Nr. 61/2023 | RIS, Gesetzesnummer 10012930 |
 | `fnv2013-anlage4.txt` | Frequenznutzungsverordnung 2013, Anlage 4 „Amateurfunkfrequenzbereiche“, idF BGBl. II Nr. 61/2023 | RIS, Gesetzesnummer 20008807 |
+| `einwaende-staaten.txt` | Kundmachung BGBl. II Nr. 141/2023: Staaten mit Einwänden gegen Amateurfunkverkehr mit Österreich | RIS, Gesetzesnummer 20012258 |
 
 ## Was sich gegenüber dem Fragenkatalog (2009) geändert hat
 

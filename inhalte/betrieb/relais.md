@@ -1,6 +1,6 @@
 ---
 id: relais
-katalog: [B3-11, B3-12, B14-59, B14-63]
+katalog: [B3-11, B3-12, B14-59, B14-63, R-52]
 gegenstand: betrieb
 thema: betriebstechnik
 kernbegriffe: [Relaisfunkstelle, automatische Weiterleitung, größere Reichweite, Standort auf Berg, Ablage, Subaudioton CTCSS, 1750 Hz, kurze Durchgänge, Pausen, Rufzeichen, Bakensender, Transponder, Satellit, Benützung allen gestattet]

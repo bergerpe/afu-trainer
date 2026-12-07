@@ -103,6 +103,44 @@ Errichtung und Betrieb von Funkanlagen § 28.
   7. eine effiziente Nutzung der Funkfrequenzen und
   8. nach dem Unionsrecht festgelegte Ziele Bedacht zu nehmen. Soweit dies für die Überwachung des störungsfreien Betriebs von Funkanlagen erforderlich ist, kann in dieser Verordnung festgelegt werden, dass bestimmte Funkanwendungen einer Anzeigepflicht gemäß § 33 unterliegen.
 
+Einfuhr, Vertrieb und Besitz von Funkanlagen § 30.
+(1) Die Einfuhr, der Vertrieb und der Besitz von Funkanlagen ist grundsätzlich bewilligungsfrei. § 24 Abs. 3 FMaG 2016 bleibt unberührt.
+(2) Ausgenommen von Abs. 1 sind die Einfuhr, der Vertrieb und der Besitz von elektrischen Einrichtungen, die gemäß § 4 Z 49 letzter Satz als Funkanlage gelten. Die Bewilligung zur Einfuhr und zum Besitz solcher Einrichtungen ist ausschließlich Behörden zu erteilen, soweit diese mit Aufgaben der öffentlichen Sicherheit, Verteidigung, Sicherheit des Staates oder Strafrechtspflege betraut sind. Der Antrag ist durch das oberste Organ zu stellen.
+(3) Die Bundesministerin für Landwirtschaft, Regionen und Tourismus kann durch Verordnung die Einfuhr, den Vertrieb und den Besitz von Funksendeanlagen für bewilligungspflichtig erklären. Dabei ist darauf Bedacht zu nehmen, ob die Verwendung der Funkanlage eine erhöhte Gefährdung der öffentlichen Sicherheit bewirken oder sonst der Erfüllung behördlicher Aufgaben entgegenstehen kann.
+(4) Die Bewilligung nach Abs. 3 ist zu erteilen, wenn auf die Funkanlage das FMaG 2016 nicht anzuwenden ist und Grund zur Annahme besteht, dass die technischen Anforderungen gemäß § 27 erfüllt werden, insbesondere wenn Störungen anderer Funkanlagen nicht zu erwarten sind und sonst kein Grund für eine Ablehnung gemäß § 37 vorliegt oder wenn die Funkanlage musealen oder demonstrativen Zwecken dient.
+
+Verwendung § 31.
+(1) Funkanlagen und Endeinrichtungen dürfen nicht missbräuchlich verwendet werden. Als missbräuchliche Verwendung gilt:
+  1. jede Nachrichtenübermittlung, welche die öffentliche Ordnung und Sicherheit oder die Sittlichkeit gefährdet oder welche gegen die Gesetze verstößt;
+  2. jede grobe Belästigung oder Verängstigung anderer Benützer;
+  3. jede Verletzung der nach diesem Gesetz und den internationalen Verträgen bestehenden Geheimhaltungspflicht und
+  4. jede Nachrichtenübermittlung, die nicht dem bewilligten Zweck einer Funkanlage entspricht.
+(2) Inhaber von Funkanlagen und Endeinrichtungen haben, soweit ihnen dies zumutbar ist, sowie unter Berücksichtigung des Grundrechtes auf Datenschutz im Sinne des Datenschutzgesetzes (DSG), BGBl. I Nr. 165/1999 , und der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (DSGVO), ABl. Nr. L 119 vom 4.5.2016 S. 1 in der Fassung der Berichtigung ABl. Nr. L 74 vom 04.03.2021, S. 35, geeignete Maßnahmen zu treffen, um eine missbräuchliche Verwendung im Sinne des Abs. 1 auszuschließen. Diensteanbieter, welche lediglich den Zugang zu Kommunikationsdiensten vermitteln, gelten nicht als Inhaber.
+(3) Funkanlagen dürfen nur für den bewilligten Zweck sowie an den in der Bewilligung angegebenen Standorten, bewegliche Anlagen nur in dem in der Bewilligung angegebenen Einsatzgebiet betrieben werden.
+(4) Funksendeanlagen dürfen nur unter Verwendung der mit der Bewilligung zugeteilten Frequenzen und einer allenfalls zugeteilten Kennung betrieben werden.
+(5) Funkanlagen, die weder über eine gemäß § 212 Abs. 4 geltende Zulassung verfügen noch den Bestimmungen des FMaG 2016 entsprechen, sowie Endeinrichtungen, die weder über eine gemäß § 212 Abs. 4 geltende Zulassung verfügen noch den Bestimmungen des Elektrotechnikgesetz (ETG 1992), BGBl. Nr. 106/1993 , entsprechen, dürfen weder mit einem öffentlichen Kommunikationsnetz verbunden noch in Verbindung mit diesem betrieben werden.
+(6) Funkanlagen und Endeinrichtungen dürfen nur so betrieben werden, dass keine Störungen eines öffentlichen Kommunikationsnetzes erfolgen.
+
+5. Abschnitt Verfahren, Gebühren Anzeigeverfahren § 33.
+(1) Die Inbetriebnahme einer Funkanlage gemäß einer Verordnung nach§ 28 Abs. 10 letzter Satz ist der Fernmeldebehörde schriftlich anzuzeigen. Die Anzeige hat die Angaben gemäß § 34 Abs. 1 Z 1 bis 3 zu enthalten.
+(2) Stellt die Behörde fest, dass die Angaben unvollständig sind, hat sie den Anzeiger aufzufordern, die Anzeige binnen einer gleichzeitig festzusetzenden, angemessenen Frist zu verbessern.
+
+Bewilligungsverfahren § 34.
+(1) Anträge auf Errichtung und Betrieb einer Funkanlage (§ 28) sind schriftlich einzubringen. Der Antrag hat jedenfalls zu enthalten:
+  1. Name und Anschrift des Antragstellers,
+  2. Angaben über den Verwendungszweck der Funkanlage und
+  3. Angaben über die Funktionsweise der Funkanlage,
+  4. einen allfälligen Bescheid der Regulierungsbehörde gemäß § 16. Soweit dies für die Beurteilung der Bewilligungsvoraussetzungen erforderlich ist, hat die Behörde den Antragsteller zur Vorlage von Unterlagen zum Nachweis der technischen Eigenschaften der Funkanlage sowie zur Vorlage der Erklärung über die Konformität der verwendeten Geräte aufzufordern.
+(2) Über einen Antrag gemäß Abs. 1 hat das Fernmeldebüro zu entscheiden. Über Anträge gemäß Abs. 1 hinsichtlich Funksendeanlagen, die für Rundfunk im Sinne des BVG-Rundfunk vorgesehen sind, hat die KommAustria zu entscheiden. Die Behörde hat die Entscheidung binnen sechs Wochen ab Einlangen des vollständigen Antrags zu treffen, es sei denn, dass auf Grund internationaler Vereinbarungen der Abschluss einer Frequenzkoordinierung abzuwarten ist. Wurden die Frequenzen in einem vergleichenden Auswahlverfahren vergeben, verlängert sich die Frist um acht Monate.
+(3) Über die Zuteilung von Frequenzen im Rahmen einer Sekundärnutzung im Sinn des § 16 Abs. 6 entscheidet das Fernmeldebüro.
+(4) Für den Fall, dass die Zuteilung von Frequenzen nicht durch die Regulierungsbehörde erfolgt ist, entscheidet über die Zuteilung unbeschadet des § 28 Abs. 4, 5 und 6 die gemäß § 13 Abs. 7 zuständige Behörde nach den Kriterien des § 13.
+(5) Bescheide gemäß § 37 sind auf höchstens zehn Jahre befristet zu erteilen. Wurden die Frequenzen durch die Regulierungsbehörde zugeteilt, richtet sich die Befristung des Bescheides gemäß § 37 nach der im Zuteilungsbescheid ausgesprochenen Befristung.
+(6) Die Bundesministerin für Landwirtschaft, Regionen und Tourismus hat unbeschadet des § 212 Abs. 8 mit Verordnung einen Zeitplan hinsichtlich des Außerkrafttretens von unbefristeten Bewilligungen zur Errichtung und zum Betrieb von Funkanlagen zu erlassen. Dabei ist Bedacht zu nehmen auf die Gesamtanzahl der unbefristet erteilten Bewilligungen, die je nach Frequenzbereich, Verwendungszweck und Einsatzzweck sich ergebende wirtschaftliche Bedeutung der Funkanwendung und andere Aspekte, deren Beachtung einen Ersatz durch befristete Bewilligungen unter möglichster Schonung erworbener Rechte sicherstellt. Gleichzeitig mit den jeweiligen Bewilligungen treten auch die damit verbundenen Frequenzzuteilungen sowie damit verbundene Gebührenabsprüche außer Kraft.
+(7) Eine Verlängerung des von der Regulierungsbehörde erlassenen Frequenzzuteilungsbescheides gemäß § 19 ist dem Fernmeldebüro mitzuteilen. Das Fernmeldebüro hat auf der Basis dieser Mitteilung die Betriebsbewilligung entsprechend zu verlängern und anzupassen.
+(8) Bescheide gemäß § 37 können Nebenbestimmungen enthalten. In den Fällen des § 16 können zusätzliche Auflagen vorgeschrieben werden, die erforderlich sind um im Rahmen des konkreten Einsatzes der Funkanlage den störungsfreien Betrieb von anderen Funkanlagen sicherzustellen, insbesondere, wenn ein Koordinierungsverfahren mit in- oder ausländischen Funkanlagen erforderlich ist. In den übrigen Fällen können mit Bedingungen und Auflagen Verpflichtungen auferlegt werden, deren Einhaltung nach den Umständen des Falles für den Schutz des Lebens oder der Gesundheit von Menschen nach den Kriterien des § 13 Abs. 5, zur Vermeidung von Sachschäden, zur Einhaltung internationaler Vereinbarungen, zur Sicherung des ungestörten Betriebes anderer Fernmeldeanlagen oder aus sonstigen technischen oder betrieblichen Belangen geboten erscheint.
+(9) Falls eine Bewilligung zur Errichtung und zum Betrieb von Funkanlagen, die auf von der Regulierungsbehörde zugeteilten Frequenzen betrieben werden, Auflagen enthält, um im grenznahen Gebiet Störungen ausländischer Funkanlagen zu vermeiden, können durch Vereinbarung der betroffenen Betreiber untereinander diese Auflagen modifiziert werden, soferne damit die Effizienz der Frequenznutzung gesteigert oder das Auftreten funktechnischer Störungen zwischen den betroffenen Betreibern verringert wird. Eine derartige Vereinbarung darf keine technischen oder wettbewerbsrechtlichen Auswirkungen auf Dritte hervorrufen und bedarf zu ihrer Wirksamkeit der Bewilligung durch die Bundesministerin für Landwirtschaft, Regionen und Tourismus und kann bei Wegfall der oben genannten Voraussetzungen widerrufen werden. Vor Erteilung dieser Bewilligung sowie vor deren Widerruf ist eine Stellungnahme der Regulierungsbehörde einzuholen.
+(10) In den Fällen des § 20 Abs. 6 hat die Fernmeldebehörde auf Antrag des Rechtsnachfolgers einen Feststellungsbescheid über den erfolgten Übergang des Bescheides zu erlassen.
+
 Verfahren zur Erteilung von Amateurfunkbewilligungen § 35.
 (1) Der Antrag ist schriftlich einzubringen und hat Angaben zu enthalten über:
   1. Vor- und Zuname des Antragstellers oder Stationsverantwortlichen,
@@ -126,6 +164,28 @@ Verfahren zur Erteilung von Amateurfunkbewilligungen § 35.
   1. die Amateurfunkbewilligung unbrauchbar geworden ist oder
   2. eine diese Amateurfunkbewilligung betreffende Verlust- oder Diebstahlsanzeige vorgelegt wird.
 (13) Bei Ausstellung einer Zweitausfertigung oder der Änderung des Berechtigungsumfanges einer Amateurfunkbewilligung ist die ursprünglich ausgefolgte Ausfertigung außer in den Fällen des Abs. 12 Z 2 der Behörde zurückzustellen.
+
+Gebühren § 36.
+(1) Für Anzeigen gemäß § 33, Zuteilungen, Bewilligungen, Ausstellung von Zeugnissen und Vornahme von Prüfungen zur Erlangung dieser Zeugnisse nach diesem Bundesgesetz sind Gebühren zu entrichten.
+(2) Die Pflicht zur Entrichtung der Gebühren beginnt mit dem Zeitpunkt, in dem die Zuteilung der Frequenzen oder die Berechtigung zur Nutzung der Frequenzen rechtskräftig verliehen ist oder die Amtshandlung vorgenommen wird. Im Falle von Anzeigen gemäß § 33 entsteht die Pflicht gleichzeitig mit Einlangen der Anzeige bei der Behörde.
+(3) Die Pflicht zur Entrichtung der Gebühr entsteht auch in jenen Fällen, in denen ein Antrag auf Frequenzzuteilung nach Beginn des Ermittlungsverfahrens zurückgezogen oder der Antrag abgewiesen wird. In diesen Fällen beträgt die Gebühr die Hälfte der für die Zuteilung der Frequenzen zu entrichtenden Gebühr.
+(4) Die Pflicht zur Entrichtung der Gebühr entsteht auch in jenen Fällen, in denen ein Antrag auf Ausstellung eines Zeugnisses als zurückgezogen gilt. In diesen Fällen ist die Gebühr zur Gänze zu entrichten.
+(5) Diese gemäß Abs. 1 zu entrichtenden Gebühren dienen zur Abgeltung der Aufwendungen für die Verwaltung der Frequenzen, für die Planung, Koordinierung und Fortschreibung von Frequenznutzungen, sowie für die dazu notwendigen Messungen, Prüfungen und Verträglichkeitsuntersuchungen zur Gewährleistung einer effizienten und störungsfreien Frequenznutzung. Gebühren können vorgesehen werden in Form
+  1. einer Einmalgebühr für Anzeigen nach § 33,
+  2. einer einmaligen Zuteilungsgebühr für die Zuteilung von Frequenzen,
+  3. einer periodisch zu entrichtenden Nutzungsgebühr für Frequenzen,
+  4. einer Einmalgebühr für sonstige Verwaltungshandlungen nach den Bestimmungen dieses Gesetzes,
+  5. einer Einmalgebühr für die Ausstellung von Zeugnissen und die Vornahme von Prüfungen zur Erlangung dieser Zeugnisse. Die Zuteilungsgebühr entfällt in den Fällen, in denen ein Frequenznutzungsentgelt gemäß § 24 entrichtet wird. Für Dienste der Behörden und Organisationen, die mit Rettungsaufgaben oder mit der Aufgabe der Aufrechterhaltung der öffentlichen Ruhe, Ordnung und Sicherheit betraut sind, sind für die Bewilligung zur Errichtung und zum Betrieb von Funkanlagen, die ausschließlich zum Zweck der Erfüllung dieser Aufgaben bestimmt sind, keine Gebühren zu entrichten.
+(6) Die Gebühren gemäß Abs. 5 sind von der Bundesministerin für Landwirtschaft, Regionen und Tourismus im Einvernehmen mit dem Bundesminister für Finanzen durch Verordnung festzulegen. Dabei sind insbesondere
+  1. der Wert der Rechte bei etwaigen alternativen Nutzungen,
+  2. die zusätzlichen Kosten, die durch die mit diesen Rechten verbundenen Auflagen entstehen,
+  3. die tatsächliche Verfügbarkeit der Funkfrequenzen und
+  4. der Personal- und Sachaufwand für die Sicherstellung der effizienten Frequenznutzung zu berücksichtigen.
+(7) Die durch Verordnung gemäß Abs. 6 festgesetzten Gebühren vermindern oder erhöhen sich in jenem Maße, in dem sich der von der Bundesanstalt Statistik Österreich verlautbarte Verbraucherpreisindex 2015 oder der an seine Stelle tretende Index und in weiterer Folge seit der letzten Änderung der Gebühr zum Stichtag 30. Juni eines Jahres um mindestens 3% erhöht oder vermindert hat. Die Valorisierung hat im Ausmaß der Erhöhung oder Verringerung des Index zum Stichtag 30. Juni jeden Jahres zu erfolgen. Sie tritt mit dem der Indexanpassung nachfolgenden 1. Jänner in Kraft. Die Valorisierung erstreckt sich auch auf sämtliche rechtskräftigen Gebührenansprüche. Die Bundesministerin für Landwirtschaft, Regionen und Tourismus hat die durch die Valorisierung geänderten Beträge und den Zeitpunkt, in dem deren Änderung wirksam wird, im Bundesgesetzblatt II kundzumachen.
+(8) Hat jemand durch eine widerrechtliche Handlung Gebühren entzogen, so hat das Fernmeldebüro, ungeachtet der wegen der widerrechtlichen Handlung verhängten Strafe, dem Schuldigen die entzogene Gebühr innerhalb der Verjährungsfrist nach den im Zeitpunkt der Feststellung der widerrechtlichen Handlung geltenden Sätzen vorzuschreiben.
+(9) Rückständige Gebühren können durch Rückstandsausweise eingetrieben werden.
+(10) Für die Verjährung von Gebühren gelten die Bestimmungen des § 1486 ABGB sinngemäß.
+(11) Die Verordnung gemäß Abs. 6 für Frequenzen, die für Rundfunk im Sinne des BVG-Rundfunk vorgesehen sind, außer jenen, die nicht zur Veranstaltung von Rundfunk im Sinne des BVG-Rundfunk herangezogen werden sollen, ist von der KommAustria zu erlassen. In diesen Fällen ist auch das Verfahren nach Abs. 4 von der KommAustria durchzuführen.
 
 Erteilung der Bewilligung § 37.
 (1) Die Bewilligung zur Errichtung und zum Betrieb einer Funkanlage sowie die Zuteilung von Frequenzen gemäß § 13 Abs. 17 haben zu erfolgen, ausgenommen wenn
@@ -301,9 +361,189 @@ Einrichtung einer Prüfungskommission § 158.
 
 Anerkennung ausländischer Zeugnisse § 159. Durch Verordnung kann die Bundesministerin für Landwirtschaft, Regionen und Tourismus unter Bedachtnahme auf das Vorliegen von Gegenseitigkeit und die Gleichwertigkeit der Ausbildung im Ausland ausgestellte Zeugnisse anerkennen.
 
+14. Abschnitt Kommunikationsgeheimnis, Datenschutz Allgemeines § 160.
+(1) Die Bestimmungen dieses Abschnitts gelten für die Verarbeitung einschließlich der Übermittlung von personenbezogenen Daten oder der nicht öffentlich zugänglichen Daten einer juristischen Person in Verbindung mit der Bereitstellung öffentlicher Kommunikationsdienste in öffentlichen Kommunikationsnetzen einschließlich öffentlicher Kommunikationsnetze, die Datenerfassungs- und Identifizierungsgeräte unterstützen.
+(2) Die Bestimmungen der Strafprozessordnung 1975 (StPO), BGBl. Nr. 631/1975 , bleiben durch die Bestimmungen dieses Abschnittes unberührt.
+(3) In diesem Abschnitt bezeichnet unbeschadet des § 4 der Begriff 1. “Anbieter” Betreiber von öffentlichen Kommunikationsdiensten; 2. “Benutzer” eine Person, die einen öffentlichen Kommunikationsdienst für private oder geschäftliche Zwecke nutzt, ohne diesen Dienst zwangsläufig abonniert zu haben;
+  3. „Nutzerkennung“ jene Kennung, welche die eindeutige Zuordnung eines Kommunikationsvorgangs zu einem Nutzer ermöglicht;
+  4. „E-Mail-Adresse“ die eindeutige Kennung, die einem elektronischen Postfach von einem Internet-E-Mail-Anbieter zugewiesen wird;
+  5. „Stammdaten“ alle Daten, die für die Begründung, die Abwicklung, Änderung oder Beendigung der Rechtsbeziehungen zwischen dem Benutzer und dem Anbieter oder zur Erstellung und Herausgabe von Nutzerverzeichnissen erforderlich sind; dies sind:
+  a) Name (Familienname und Vorname bei natürlichen Personen, Name oder Bezeichnung bei juristischen Personen),
+  b) akademischer Grad bei natürlichen Personen,
+  c) Anschrift (Wohnadresse bei natürlichen Personen, Sitz oder Rechnungsadresse bei juristischen Personen),
+  d) Nutzernummer und sonstige Kontaktinformation für die Nachricht,
+  e) Information über Art und Inhalt des Vertragsverhältnisses,
+  f) Bonität;
+  g) Geburtsdatum
+  6. „Verkehrsdaten“ Daten, die zum Zwecke der Weiterleitung einer Nachricht an ein Kommunikationsnetz oder zum Zwecke der Fakturierung dieses Vorgangs verarbeitet werden;
+  7. „Zugangsdaten“ jene Verkehrsdaten, die beim Zugang eines Nutzers zu einem öffentlichen Kommunikationsnetz beim Betreiber entstehen und für die Zuordnung der zu einem bestimmten Zeitpunkt für eine Kommunikation verwendeten Netzwerkadressierungen zum Nutzer notwendig sind; 8. “Inhaltsdaten” die Inhalte übertragener Nachrichten (Z 11);
+  9. „Standortdaten“ Daten, die in einem Kommunikationsnetz oder von einem Kommunikationsdienst verarbeitet werden und die den geografischen Standort der Endeinrichtung eines Benutzers eines öffentlichen Kommunikationsdienstes angeben, im Fall von festen Endeinrichtungen sind Standortdaten die Adresse der Einrichtung;
+  10. „Standortkennung“ die Kennung einer Funkzelle, über welche eine Mobilfunkverbindung hergestellt wird (Cell-ID);
+  11. „Nachricht“ jede Information, die zwischen einer endlichen Zahl von Beteiligten über einen öffentlichen Kommunikationsdienst ausgetauscht oder weitergeleitet wird. Dies schließt nicht Informationen ein, die als Teil eines Rundfunkdienstes über ein Kommunikationsnetz an die Öffentlichkeit weitergeleitet werden, soweit die Informationen nicht mit dem identifizierbaren Empfänger in Verbindung gebracht werden können;
+  12. „Dienst mit Zusatznutzen“ jeden Dienst, der die Bearbeitung von Verkehrsdaten oder anderen Standortdaten als Verkehrsdaten in einem Maße erfordert, das über das für die Übermittlung einer Nachricht oder die Fakturierung dieses Vorgangs erforderliche Maß hinausgeht;
+  13. „elektronische Post“ jede über ein öffentliches Kommunikationsnetz verschickte Text-, Sprach-, Ton- oder Bildnachricht, die im Netz oder im Endgerät des Empfängers gespeichert werden kann, bis sie von diesem abgerufen wird;
+  14. „E-Mail“ elektronische Post, die über das Internet auf Basis des „Simple Mail Transfer Protocol“ (SMTP) versendet wird;
+  15. „öffentliche IP-Adresse“ eine einmalige numerische Adresse aus einem Adressblock, der durch die Internet Assigned Numbers Authority (IANA) oder durch eine regionale Vergabestelle (Regional Internet Registries) einem Anbieter eines Internet-Zugangsdienstes zur Zuteilung von Adressen an seine Kunden zugewiesen wurde, die einen Rechner im Internet eindeutig identifiziert und im Internet geroutet werden kann. Öffentliche IP-Adressen sind Zugangsdaten im Sinne des § 160 Abs. 3 Z 7. Wenn eine konkrete öffentliche IP-Adresse einem Nutzer für die Dauer des Vertrages zur ausschließlichen Nutzung zugewiesen ist, handelt es sich zugleich um ein Stammdatum im Sinne des § 160 Abs. 3 Z 5;
+  16. „Verletzung des Schutzes personenbezogener Daten oder der nicht öffentlich zugänglichen Daten einer juristischen Person“ jede Verletzung der Sicherheit, die auf versehentliche oder unrechtmäßige Weise zur Vernichtung, zum Verlust, zur Veränderung oder zur unbefugten Weitergabe von oder zum unbefugten Zugang zu personenbezogenen Daten oder der nicht öffentlich zugänglichen Daten einer juristischen Person führt, die übertragen, gespeichert oder auf andere Weise im Zusammenhang mit der Bereitstellung öffentlicher Kommunikationsdienste in der Europäischen Union verarbeitet werden.
+
+Kommunikationsgeheimnis § 161.
+(1) Dem Kommunikationsgeheimnis unterliegen die Inhaltsdaten, die Verkehrsdaten und die Standortdaten. Das Kommunikationsgeheimnis erstreckt sich auch auf die Daten erfolgloser Verbindungsversuche.
+(2) Zur Wahrung des Kommunikationsgeheimnisses ist jeder Betreiber oder Anbieter eines öffentlichen Kommunikationsnetzes oder -dienstes und alle Personen, die an der Tätigkeit des Betreibers oder Anbieters mitwirken, verpflichtet. Die Pflicht zur Geheimhaltung besteht auch nach dem Ende der Tätigkeit fort, durch die sie begründet worden ist.
+(3) Das Mithören, Abhören, Aufzeichnen, Abfangen oder sonstige Überwachen von Nachrichten und der damit verbundenen Verkehrs- und Standortdaten sowie die Weitergabe von Informationen darüber durch andere Personen als einen Benutzer ohne Einwilligung aller beteiligten Benutzer ist unzulässig. Dies gilt nicht für die Aufzeichnung und Rückverfolgung von Telefongesprächen im Rahmen der Entgegennahme und Abwicklung von Notrufen und die Fälle der Fangschaltung, der Überwachung von Nachrichten nach § 135 Abs. 3 StPO, der Auskunft über Daten einer Nachrichtenübermittlung nach § 135 Abs. 2 StPO, der Auskunft über Daten nach § 99 Abs. 3a des Bundesgesetzes vom 26. Juni 1958, betreffend das Finanzstrafrecht und das Finanzstrafverfahrensrecht (FinStrG), BGBl. Nr. 129/1958 idF BGBl. Nr. 21/1959 (DFB), der Auskunft über Daten nach § 11 Abs. 1 Z 7 des Bundesgesetzes über die Organisation, Aufgaben und Befugnisse des Verfassungsschutzes (SNG), BGBl. I Nr. 5/2016 , der Überwachung von Nachrichten nach § 11 Abs. 1 Z 8 SNG und der Auskunft über Daten nach § 22 Abs. 2a und 2b des Militärbefugnisgesetzes (MBG), BGBl. I Nr. 86/2001 , sowie für eine technische Speicherung, die für die Weiterleitung einer Nachricht erforderlich ist.
+(4) Werden mittels einer Funkanlage, einer Endeinrichtung oder mittels einer sonstigen technischen Einrichtung Nachrichten unbeabsichtigt empfangen, die für diese Funkanlage, diese Endeinrichtung oder den Anwender der sonstigen Einrichtung nicht bestimmt sind, so dürfen der Inhalt der Nachrichten sowie die Tatsache ihres Empfanges weder aufgezeichnet noch Unbefugten mitgeteilt oder für irgendwelche Zwecke verwertet werden. Aufgezeichnete Nachrichten sind zu löschen oder auf andere Art zu vernichten.
+(5) Das Redaktionsgeheimnis (§ 31 Mediengesetz) sowie sonstige, in anderen Bundesgesetzen normierte Geheimhaltungsverpflichtungen sind nach Maßgabe des Schutzes der geistlichen Amtsverschwiegenheit und von Berufsgeheimnissen sowie das Verbot deren Umgehung gemäß §§ 144 und 157 Abs. 2 StPO zu beachten. Den Anbieter trifft keine entsprechende Prüfpflicht.
+
+15. Abschnitt Aufsichtsrechte und Transparenz Umfang § 175.
+(1) Kommunikationsdienste unterliegen der Aufsicht der Regulierungsbehörde. Sie kann sich dazu der der Organe des Fernmeldebüros bedienen.
+(2) Die Organe des Fernmeldebüros haben der Regulierungsbehörde über Ersuchen im Rahmen ihres Aufgabenbereiches Hilfe zu leisten, insbesondere in fernmeldetechnischen Fragen.
+(3) Telekommunikationsanlagen und deren Betrieb unterliegen der Aufsicht der Fernmeldebehörden. Als Telekommunikationsanlagen im Sinne dieses Abschnittes gelten alle Anlagen und Geräte zur Abwicklung von Kommunikation, wie insbesondere Kommunikationsnetze, Kabelrundfunknetze, Funkanlagen und Endeinrichtungen.
+(4) Die Fernmeldebehörden sind berechtigt, Telekommunikationsanlagen, insbesondere Funkanlagen und Endeinrichtungen, oder deren Teile hinsichtlich der Einhaltung der Bestimmungen dieses Gesetzes und der auf Grund dieses Gesetzes erlassenen Verordnungen und Bescheide zu überprüfen. Den Organen des Fernmeldebüros, die sich gehörig ausweisen, ist zu diesem Zweck das Betreten der Grundstücke oder Räume, in denen sich solche Anlagen befinden oder dies zu vermuten ist, zu gestatten. Ihnen sind alle erforderlichen Auskünfte über die Anlagen und deren Betrieb zu geben. Bewilligungsurkunden sowie die gemäß § 6 ausgestellten Bestätigungen sind auf Verlangen vorzuweisen.
+(5) Wenn es die Prüfung von Funkanlagen erfordert, sind diese auf Verlangen des Fernmeldebüros vom Bewilligungsinhaber auf seine Kosten an dem dafür bestimmten Ort und zu dem dafür bestimmten Zeitpunkt zur Prüfung bereitzustellen. Funkanlagen können auf Kosten des Bewilligungsinhabers auch an Ort und Stelle geprüft werden, wenn dies wegen der Größe oder technischen Gestaltung der Anlage oder des finanziellen Aufwandes zweckmäßig ist. Diese Pflichten gelten auch gegenüber einer Person, welche eine Funkanlage ohne Bewilligung betreibt.
+
+Durchsuchung § 176.
+(1) Besteht der dringende Verdacht, dass durch eine unbefugt errichtete oder betriebene Funksendeanlage Personen gefährdet oder Sachen beschädigt werden können oder ist dies zur Durchsetzung der sich aus internationalen Verträgen ergebenden Verpflichtungen erforderlich, so können von den Fernmeldebehörden Grundstücks-, Haus-, Personen- und Fahrzeugdurchsuchungen angeordnet und bei Gefahr im Verzug auch von ihren Organen aus eigener Macht vorgenommen werden.
+(2) Die Durchsuchung ist unter größtmöglicher Schonung der anwesenden Personen und Sachen durchzuführen. Es ist besonders darauf zu achten, dass Eingriffe in die Rechtssphäre des Betroffenen die Verhältnismäßigkeit im Sinne des § 29 SPG wahren. Die Bestimmungen der §§ 121 Abs. 2 und 3 und § 122 Abs. 3 der StPO gelten sinngemäß, es sei denn, es würde der Zweck der Maßnahme dadurch vereitelt.
+(3) Über Hergang und Ergebnis der Durchsuchung hat das Organ an Ort und Stelle eine kurz gefasste Niederschrift zu verfassen. Eine Ausfertigung ist der durchsuchten Person zu übergeben oder am Ort der Durchsuchung zurückzulassen.
+
+Aufsichtsmaßnahmen § 177.
+(1) Bei Störungen einer Telekommunikationsanlage durch eine andere Telekommunikationsanlage kann das Fernmeldebüro jene Maßnahmen anordnen und in Vollzug setzen, die zum Schutz der gestörten Anlage notwendig und nach den jeweiligen Umständen und unter Vermeidung überflüssiger Kosten für die in Betracht kommenden Anlagen am zweckmäßigsten sind. Wird eine Telekommunikationsanlage durch eine elektrische Anlage oder ein elektrisches Betriebsmittel gestört, die nicht der Aufsicht des Fernmeldebüros unterliegt, hat das Fernmeldebüro dies der für die Aufsicht über die störende Anlage zuständigen Behörde zu berichten. Bei Gefahr in Verzug hat das Fernmeldebüro gemäß § 57 AVG vorzugehen und davon die für die Aufsicht über die störende Anlage zuständige Behörde unverzüglich zu unterrichten.
+(2) Unbefugt errichtete und betriebene Telekommunikationsanlagen können ohne vorherige Androhung außer Betrieb gesetzt werden. Für sonst entgegen den Bestimmungen dieses Gesetzes errichtete oder betriebene Telekommunikationsanlagen gilt dies nur, wenn es zur Sicherung oder Wiederherstellung eines ungestörten Kommunikationsverkehrs erforderlich ist.
+(3) Verursacht eine Funkanlage, deren Übereinstimmung mit den Bestimmungen des FMaG 2016 bescheinigt wurde, oder verursacht eine Endeinrichtung, deren Übereinstimmung mit den Bestimmungen des ETG 1992 bescheinigt wurde, ernsthafte Schäden an einem Netz oder schädliche Störungen beim Netzbetrieb oder werden durch dieses Gerät schädliche Störungen bewirkt, kann das Fernmeldebüro dem Netzbetreiber gestatten, für diese Geräte den Anschluss zu verweigern, die Verbindung aufzuheben oder den Dienst einzustellen. Das Fernmeldebüro hat der Bundesministerin für Landwirtschaft, Regionen und Tourismus die von ihm getroffenen Maßnahmen mitzuteilen.
+(4) Der Netzbetreiber kann ein Gerät im Notfall ohne vorherige Erlaubnis nur dann vom Netz abtrennen, wenn der Schutz des Netzes die unverzügliche Abschaltung des Geräts erfordert und wenn dem Benutzer unverzüglich und für ihn kostenfrei eine alternative Lösung angeboten werden kann. Der Betreiber hat unverzüglich das Fernmeldebüro über eine derartige Maßnahme schriftlich unter Bezugnahme auf diese Bestimmung und Anschluss einer Begründung zu unterrichten.
+
+Einstellung des Betriebes § 178.
+(1) Die Bundesministerin für Landwirtschaft, Regionen und Tourismus kann zur Aufrechterhaltung der öffentlichen Ruhe, Sicherheit und Ordnung den Betrieb von Telekommunikationsanlagen ganz oder teilweise oder für bestimmte Arten von Anlagen auf bestimmte oder unbestimmte Zeit einstellen und die Benützung bestimmter Anlagen zeitweisen Beschränkungen unterwerfen.
+(2) Die Bundesministerin für Landwirtschaft, Regionen und Tourismus kann nur aus den in Art. 52 Abs. 1 des Vertrages über die Arbeitsweise der Europäischen Union (im Folgenden AEUV), ABl. Nr. C 326 vom 26.10.2012, S. 47, genannten Gründen die Bereitstellung elektronischer Kommunikationsnetze und –dienste ganz oder teilweise untersagen. Dieses Vorgehen ist hinreichend zu begründen und der Europäischen Kommission zu notifizieren.
+(3) Bei einer Verfügung nach Abs. 1 ist unter Schonung der wirtschaftlichen und betrieblichen Interessen des Betreibers vorzugehen; sie begründet keinen Anspruch auf Entschädigung.
+
 Kontrollgeräte im Amateurfunk § 179.
 (1) Die Amateurfunkstelle ist so zu errichten, instandzuhalten und zu betreiben, dass jede Gefährdung und Störung des Betriebes anderer ordnungsgemäß errichteter und betriebener Telekommunikationsanlagen vermieden wird.
 (2) Durch Verordnung hat die Bundesministerin für Landwirtschaft, Regionen und Tourismus unter Bedachtnahme auf den Stand der Technik festzusetzen, bei welchen Amateurfunkstellen Kontrollgeräte vorhanden sein müssen, durch die die Einhaltung der technischen Erfordernisse jederzeit während des Betriebes überprüft werden kann.
+
+16. Abschnitt Strafbestimmungen Verletzung von Rechten der Benützer § 187.
+(1) Eine im § 161 Abs. 2 bezeichnete Person, die
+  1. unbefugt über die Tatsache oder den Inhalt des Telekommunikationsverkehrs bestimmter Personen einem Unberufenen Mitteilung macht oder ihm Gelegenheit gibt, Tatsachen, auf die sich die Pflicht zur Geheimhaltung erstreckt, selbst wahrzunehmen,
+  2. eine Nachricht fälscht, unrichtig wiedergibt, verändert, unterdrückt, unrichtig vermittelt oder unbefugt dem Empfangsberechtigten vorenthält, ist, wenn die Tat nicht nach einer anderen Bestimmung mit strengerer Strafe bedroht ist, vom Gericht mit Freiheitsstrafe bis zu drei Monaten oder mit Geldstrafe bis zu 180 Tagessätzen zu bestrafen.
+(2) Der Täter ist nur auf Antrag des Verletzten zu verfolgen.
+
+Verwaltungsstrafbestimmungen § 188.
+(1) Eine Verwaltungsübertretung begeht und ist mit Geldstrafe bis zu 1 000 Euro zu bestrafen, wer
+  1. entgegen § 28 Abs. 3 einen Betrieb nicht fristgerecht der Behörde anzeigt;
+  2. entgegen § 33 Abs. 1 die Inbetriebnahme einer Funkanlage gemäß einer Verordnung nach § 28 Abs. 10 letzter Satz nicht schriftlich anzeigt;
+  3. entgegen § 146 Abs. 3 Aussendungen durchführt: a. in Frequenzbereichen, die zwar dem Amateurfunkdienst, nicht aber der jeweiligen Bewilligungsklasse zugewiesen sind, oder b. mit anderen als für die jeweilige Bewilligungsklasse festgesetzten Sendearten oder c. mit einer höheren als der zulässigen Sendeleistung oder d. mit einer größeren als der festgesetzten Bandbreite und keine Ausnahme gemäß § 146 Abs. 5 vorliegt;
+  4. entgegen § 146 Abs. 3 als Inhaber der Amateurfunkbewilligung oder als Mitbenützer der Amateurfunkstelle nicht während der gesamten Dauer der Aussendung persönlich an der Amateurfunkstelle anwesend ist;
+  5. entgegen § 146 Abs. 4 Amateurfunkstellen mittels Internettechnologie verbindet und die beteiligten Amateurfunkstellen nicht ausschließlich für den Amateurfunkdienst verwendet werden;
+  6. entgegen § 147 Abs. 2 und 3 vorsätzlich mit einer Funkstelle, die keine bewilligte Amateurfunkstelle ist, Funkverkehr durchführt oder eine solche Funkverbindung nicht sofort abbricht, wenn die Voraussetzungen des § 148 Abs. 5 nicht vorliegen;
+  7. entgegen § 147 Abs. 2 und 3 Funkverkehr nicht mit einer bewilligten Amateurfunkstelle durchführt oder eine solche Funkverbindung nicht sofort abbricht, wenn die Voraussetzungen des § 148 Abs. 5 nicht vorliegen;
+  8. entgegen § 147 Abs. 5 mit Amateurfunkstellen jener Staaten, deren Einwand gegen den Amateurfunkverkehr mit Österreich von der Bundesministerin für Landwirtschaft, Regionen und Tourismus im Bundesgesetzblatt kundgemacht worden ist, Funkverkehr durchführt;
+  9. entgegen § 148 Abs. 6 bei Durchführung von Not- und Katastrophenfunkverkehrsübungen diesen Betrieb nicht fristgerecht der Behörde anzeigt;
+  10. entgegen § 151 Abs. 1 die Mitbenützung seiner Amateurfunkstelle Personen gestattet, die nicht die Amateurfunkprüfung erfolgreich abgelegt haben;
+  11. entgegen § 151 Abs. 2 eine Amateurfunkstelle, ohne die Amateurfunkprüfung erfolgreich abgelegt zu haben, oder über den sich aus § 151 Abs. 2 Z 1 und 2 ergebenden Umfang hinaus mitbenützt und keine Ausnahme gemäß § 151 Abs. 3 vorliegt;
+  12. entgegen § 151 Abs. 4 bei der Mitbenützung nicht für die Einhaltung der rechtlichen Bestimmungen sorgt oder den Betrieb der Funkstelle nicht ausreichend überwacht.
+(2) Eine Verwaltungsübertretung begeht und ist mit einer Geldstrafe bis zu 5 000 Euro zu bestrafen, wer
+  1. entgegen § 21 Abs. 4 einer angeordneten Änderung nicht nachkommt;
+  2. entgegen § 28 Abs. 1 eine Funkanlage errichtet oder betreibt;
+  3. entgegen einer gemäß § 30 Abs. 3 erlassenen Verordnung eine Funkanlage ohne Bewilligung einführt, vertreibt oder besitzt;
+  4. entgegen § 31 Abs. 1 eine Funkanlage oder eine Endeinrichtung missbräuchlich verwendet;
+  5. entgegen § 31 Abs. 2 nicht geeignete Maßnahmen trifft, die eine missbräuchliche Verwendung von Funkanlagen oder Endeinrichtungen ausschließen;
+  6. entgegen § 31 Abs. 3 eine Funkanlage für einen anderen als den bewilligten Zweck, an einem nicht bewilligten Standort oder in einem nicht bewilligten Einsatzgebiet betreibt;
+  7. entgegen § 31 Abs. 4 Funksendeanlagen mit nicht zugeteilten Frequenzen oder einer allenfalls zugeteilten Kennung betreibt;
+  8. entgegen § 31 Abs. 5 Funkanlagen, die weder über eine gemäß § 212 Abs. 4 geltende Zulassung verfügen noch den Bestimmungen des FMaG 2016 entsprechen, oder Endeinrichtungen, die weder über eine gemäß § 212 Abs. 4 geltende Zulassung verfügen noch den Bestimmungen des ETG 1992 entsprechen, mit einem öffentlichen Kommunikationsnetz verbindet oder in Verbindung mit diesem betreibt;
+  9. entgegen § 31 Abs. 6 Störungen eines öffentlichen Kommunikationsnetzes verursacht;
+  10. entgegen § 41 Abs. 1 Änderungen nicht anzeigt oder entgegen § 41 Abs. 3 angeordnete Änderungen nicht befolgt;
+  11. entgegen § 41 Abs. 4 einer angeordneten Änderung nicht nachkommt;
+  12. entgegen einer Untersagung gemäß § 43 eine Funkanlage betreibt;
+  13. entgegen § 113 Abs. 3 einer angeordneten Änderung nicht nachkommt;
+  14. entgegen § 146 Abs. 3 Z 1 Aussendungen in Frequenzbereichen, die nicht dem Amateurfunkdienst zugewiesen sind, durchführt;
+  15. entgegen § 147 Abs. 4 im Verkehr mit anderen Funkstellen das Ansehen, die Sicherheit oder die Wirtschaftsinteressen des Bundes oder eines Landes gefährdet, gegen die Gesetze, die öffentliche Ordnung oder die Sittlichkeit verstößt;
+  16. entgegen § 148 Abs. 7 Notrufe stört oder nicht beantwortet;
+  17. entgegen § 149 ein anderes als das zugewiesene Rufzeichen oder kein Rufzeichen aussendet;
+  18. entgegen § 150 Abs. 4 Daten für andere Zwecke als den Amateurfunkdienst verwendet;
+  19. entgegen § 175 Abs. 4 nicht die erforderlichen Auskünfte gibt oder nicht die verlangten Urkunden oder Bestätigungen vorweist;
+  20. entgegen § 175 Abs. 5 Funkanlagen zur Prüfung nicht an dem dafür bestimmten Ort oder zu dem bestimmten Zeitpunkt bereitstellt;
+  21. entgegen § 181 Abs. 11 nicht die vorgeschriebenen Meldungen abgibt;
+  22. entgegen § 205 Abs. 1 nicht gehörig am Streitbeilegungsverfahren mitwirkt.
+(3) Eine Verwaltungsübertretung begeht und ist mit einer Geldstrafe bis zu 10 000 Euro zu bestrafen, wer
+  1. entgegen § 13 Abs. 16 Nebenbestimmungen nicht erfüllt;
+  2. entgegen § 16 Abs. 11 Nebenbestimmungen nicht erfüllt;
+  3. entgegen § 20 Abs. 1 Nebenbestimmungen nicht erfüllt;
+  4. entgegen § 34 Abs. 8 Nebenbestimmungen nicht erfüllt;
+  5. entgegen § 114 Abs. 4 Nebenbestimmungen nicht erfüllt;
+  6. entgegen § 114 Abs. 5 Kommunikationsparameter an andere Nutzer überträgt;
+  7. entgegen § 175 Abs. 4 den Organen des Fernmeldebüros das Betreten von Grundstücken oder Räumen nicht gestattet;
+  8. entgegen § 176 Abs. 1 die Durchführung einer Durchsuchung verhindert;
+  9. einer auf Grund dieses Bundesgesetzes erlassenen Verordnung der Bundesministerin für Landwirtschaft, Regionen und Tourismus oder einem auf Grund dieses Bundesgesetzes erlassenen Bescheid des Fernmeldebüros zuwiderhandelt.
+(4) Eine Verwaltungsübertretung begeht und ist mit einer Geldstrafe bis zu 50 000 Euro , im Falle ihrer Uneinbringlichkeit mit Freiheitsstrafe bis zu sechs Wochen, zu bestrafen, wer
+  1. entgegen § 7 Abs. 4 eine Leistung anbietet;
+  2. entgegen § 8 Abs. 2 Endnutzern verwehrt, ihr lokales Funknetz öffentlich zugänglich zu machen und zu gestatten, dass auf dieser Basis durch Dritte weitere Zugangspunkte errichtet werden;
+  3. entgegen § 9 Abs. 1 nicht getrennt Buch führt;
+  4. entgegen § 30 Abs. 2 elektrische Einrichtungen, deren Zweck es ist, mittels Funkwellen Funkkommunikation zu verhindern, einführt, vertreibt oder besitzt;
+  5. entgegen § 32 Abs. 3 den Anschluss von Endeinrichtungen verweigert;
+  6. entgegen § 46 Abs. 1 oder Abs. 2 nicht informiert oder entgegen Abs. 3 diese Informationen der Regulierungsbehörde nicht bekannt gibt;
+  7. entgegen den Vorgaben einer Verordnung nach § 47 Abs. 1 falsche Angaben zur Bewerbung der Geschwindigkeit oder anderer technischer Merkmale von Internetzugangsdiensten macht;
+  8. entgegen § 77 Abs. 1 Vereinbarungen oder entgegen § 91 Abs. 4 Standardangebote oder entgegen § 105 Abs. 5 Vereinbarungen über Netzzugang nicht vorlegt;
+  9. entgegen § 80 Abs. 3, 4 oder 5 der Regulierungsbehörde keine oder unvollständige Daten zugänglich macht;
+  10. entgegen § 84 Abs. 2 der Regulierungsbehörde keine oder unvollständige Daten zugänglich macht;
+  11. entgegen § 85 Abs. 3 oder § 212 Abs. 3 eine Vereinbarung betreffend Kooperationen über aktive Netzkomponenten nicht anzeigt oder eine gemäß § 85 Abs. 7 nichtige Vereinbarung durchführt;
+  12. entgegen § 105 Abs. 4 Informationen unzulässig nutzt oder weitergibt;
+  13. entgegen § 114 Abs. 2 sich diskriminierend verhält;
+  14. entgegen § 115 Abs. 2 Kommunikationsparameter ohne Nutzungsrecht nutzt;
+  15. entgegen § 118 Abs. 1, 2 oder 3 nicht den Wechsel des Anbieters von Internetzugangsdiensten gewährleistet;
+  16. entgegen § 119 Abs. 1, 3 oder 4 nicht die Nummernübertragbarkeit sicherstellt, entgegen Abs. 2 die Übertragung verzögert, missbraucht oder ohne ausdrückliche Zustimmung durchführt oder entgegen Abs. 5 die Nummer nicht rücküberträgt;
+  17. entgegen § 126 Abs. 1 die Pflichten eines Anbieters von nummerngebundenen interpersonellen Kommunikationsdiensten nicht erfüllt;
+  18. entgegen § 129 Abs. 1 die entsprechenden Informationen nicht erteilt oder Informationen nicht in der von § 129 Abs. 2 vorgeschriebenen Art und Weise erteilt oder entgegen § 129 Abs. 4 klare und leicht lesbare Vertragszusammenfassungen nicht bereitstellt, nicht ausfüllt oder nicht kostenlos zur Verfügung stellt;
+  19. entgegen der Maßgabe nach § 139 nicht die Möglichkeit einräumt, die Anzeige der Nummer selbständig, entgeltfrei zu unterdrücken oder einen eingehenden Anruf mit unterdrückter Nummer selbständig und entgeltfrei abzuweisen;
+  20. entgegen § 162 Abs. 2 nicht an der Überwachung von Nachrichten oder an der Auskunft über Daten einer Nachrichtenübermittlung im erforderlichen Ausmaß mitwirkt;
+  21. entgegen § 163 Abs. 2 die Nutzer nicht unterrichtet;
+  22. entgegen § 164 Abs. 1 oder 3 eine Benachrichtigung nicht vornimmt;
+  23. entgegen § 164 Abs. 6 kein Verzeichnis führt;
+  24. entgegen § 165 Abs. 3 die Nutzer oder Benutzer nicht informiert;
+  25. entgegen § 166 Abs. 2 die erforderlichen Stammdaten nicht, nicht vollständig oder nicht im Rahmen eines geeigneten Identifizierungsverfahrens registriert.
+  26. entgegen § 173 Abs. 1 das Kopieren elektronischer Nutzerverzeichnisse nicht erschwert;
+  27. entgegen § 174 Abs. 2 die Rufnummernanzeige unterdrückt oder verfälscht oder veranlasst, dass sie unterdrückt oder verfälscht wird;
+  28. entgegen § 174 Abs. 3 oder 5 elektronische Post zusendet.
+(5) Eine Verwaltungsübertretung begeht und ist mit einer Geldstrafe bis zu 75 000 Euro , im Falle ihrer Uneinbringlichkeit mit Freiheitsstrafe bis zu sechs Wochen, zu bestrafen, wer
+  1. entgegen § 122 Abs. 1 nicht die kostenlose Verbindung zur mittels einer Notrufnummer adressierten und am besten geeigneten Notrufabfragestelle gewährleistet oder die ununterbrochene Erreichbarkeit sicherstellt;
+  2. entgegen § 122 Abs. 2 nicht sicher stellt, dass bei der Notrufabfragestelle die Nummer des rufenden Anschlusses zur Identifikation bereit steht;
+  3. entgegen § 122 Abs. 4 keine textbasierten Notrufe entgegennimmt;
+  4. entgegen § 122 Abs. 5 Menschen mit Behinderungen keinen gleichwertigen Zugang gewährt;
+  5. entgegen § 122 Abs. 6 die Herstellung der Verbindung zur am besten geeigneten Notrufabfragestelle nicht gewährleistet;
+  6. entgegen § 123 Abs. 1 Einrichtungen nicht bereithält, entgegen Abs. 3 nicht überprüft und mitteilt oder entgegen Abs. 4 Sicherheitsvorfälle nicht unverzüglich mitteilt;
+  7. entgegen § 124 Abs. 1 nicht Auskünfte über Stammdaten oder Standortdaten erteilt oder entgegen Abs. 2 nicht dokumentiert und nicht nachreicht oder entgegen Abs. 3 keine Schnittstelle einrichtet oder entgegen Abs. 5 die Endnutzer nicht informiert;
+  8. entgegen § 124 Abs. 6 und 7 nicht entgeltfrei mitwirkt;
+  9. entgegen § 162 Abs. 2 Daten in nicht verschlüsselter Form über ein Kommunikationsnetz übermittelt;
+  10. entgegen § 167 Abs. 2 Z 4 die in einer staatsanwaltschaftlichen Anordnung nach § 135 Abs. 2b StPO bezeichneten Daten löscht oder nach Beendigung der Verpflichtung zum Absehen von der Löschungsverpflichtung nicht löscht;
+  11. entgegen § 181 nicht die notwendigen Auskünfte oder entgegen § 181 Abs. 8, 9 oder 10 nicht Auskunft über Stammdaten erteilt oder keine Aufzeichnungen über den geografischen Standort führt.
+(6) Eine Verwaltungsübertretung begeht und ist mit einer Geldstrafe bis zu 100 000 Euro , im Falle ihrer Uneinbringlichkeit mit Freiheitsstrafe bis zu sechs Wochen, zu bestrafen, wer
+  1. entgegen § 6 Abs. 1 nicht anzeigt;
+  2. einer auf Grund dieses Bundesgesetzes erlassenen Verordnung der RTR-GmbH sowie der KommAustria oder einem auf Grund dieses Bundesgesetzes oder der Verordnung (EU) 2015/2120 oder der Verordnung (EU) 531/2012 erlassenen Bescheid der Bundesministerin für Landwirtschaft, Regionen und Tourismus, der RTR GmbH, der Telekom-Control-Kommission oder der KommAustria zuwiderhandelt;
+  3. entgegen § 50 Abs. 1 Interoperabilität nicht herstellt oder entgegen Abs. 2 keine Maßnahmen trifft;
+  4. entgegen §§ 78 Abs. 4 und 200 Abs. 5 nicht gehörig am Streitbeilegungsverfahren mitwirkt, Auskünfte erteilt oder Unterlagen vorlegt;
+  5. entgegen § 132 Abs. 1 Allgemeine Geschäftsbedingungen oder Entgeltbestimmungen nicht in geeigneter Form kundmacht;
+  6. entgegen § 133 Abs. 1 und Abs. 4 Allgemeine Geschäftsbedingungen oder Entgeltbestimmungen oder Änderungen von Allgemeinen Geschäftsbedingungen oder Entgeltbestimmungen der Regulierungsbehörde nicht rechtzeitig vor Aufnahme des Dienstes oder Inkrafttreten der Änderung anzeigt oder kundmacht;
+  7. entgegen § 181 Abs. 1 Z 4 in einem Verfahren nach §§ 87 und 89 nicht Auskünfte in dem in § 181 festgelegten Umfang erteilt;
+  8. nicht technische Einrichtungen im Sinne des § 162 Abs. 1 bereitstellt. Die Strafbarkeit besteht nicht, wenn die hiefür erforderlichen Investitionskosten noch nicht aufgrund einer nach § 162 Abs. 1 erlassenen Verordnung abgegolten wurden;
+  9. entgegen § 174 Abs. 1 Anrufe zu Werbezwecken tätigt;
+  10. der Verordnung (EU) Nr. 531/2012 vom 13.06.2012 über das Roaming in öffentlichen Mobilfunknetzen in der Union (Neufassung), ABl. Nr. L 172 vom 30.06.2009, S. 10, zuwiderhandelt;
+  11. den Artikeln 3, 4 Abs. 1, Art. 4 Abs. 2 oder Art. 5 Abs. 2 der Verordnung (EU) Nr. 2015/2120 zuwiderhandelt.
+(7) Bei der Bemessung der Geldstrafen gemäß Abs. 1 bis 6 ist auch darauf Bedacht zu nehmen, ob die Tat gewerbsmäßig oder wiederholt begangen wurde. Wurde die Tat gewerbsmäßig begangen, so ist der dadurch erzielte unrechtmäßige Vorteil gemäß dem Ergebnis des Ermittlungsverfahrens bei der Bemessung zu berücksichtigen.
+(8) Wer das Delikt nach Abs. 6 Z 11 wiederholt begeht, ist mit einer Mindeststrafe von 10 000 Euro zu bestrafen.
+(9) Eine Verwaltungsübertretung gemäß Abs. 1 bis 6 liegt nicht vor, wenn die Tat den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet oder nach anderen Verwaltungsstrafbestimmungen mit strengerer Strafe bedroht ist.
+(10) Im Straferkenntnis können die Gegenstände, mit denen die strafbare Handlung begangen wurde, zugunsten des Bundes für verfallen erklärt werden.
+(11) Die nach diesem Bundesgesetz durch das Fernmeldebüro verhängten Geldstrafen fallen dem Bund zu.
+(12) Sofern in einem Verfahren nach Abs. 2 bis 6 Beschuldigter ein Betreiber von öffentlichen Kommunikationsdiensten oder -netzen ist, hat die Verwaltungsstrafbehörde der Regulierungsbehörde eine Abschrift der Verfahrenserledigung zu übermitteln.
+
+17. Abschnitt Behörden und Verfahrensbestimmungen Fernmeldebehörden § 191. Fernmeldebehörden sind die Bundesministerin für Landwirtschaft, Regionen und Tourismus sowie das ihr unterstehende Fernmeldebüro.
+
+Zuständigkeit § 192.
+(1) Der örtliche Wirkungsbereich der Fernmeldebehörden umfasst das gesamte Bundesgebiet.
+(2) Die Bundesministerin für Landwirtschaft, Regionen und Tourismus kann, soweit dies die Raschheit, Zweckmäßigkeit und Wirtschaftlichkeit erfordern, Außenstellen des Fernmeldebüros errichten.
+(3) Für die in diesem Bundesgesetz vorgesehenen Amtshandlungen ist, sofern nichts anderes bestimmt ist, das Fernmeldebüro zuständig.
+(4) Die Bundesministerin für Landwirtschaft, Regionen und Tourismus ist unbeschadet der sonstigen Bestimmungen in diesem Bundesgesetz zuständig für
+  1. das Ausüben der Weisungs- und Aufsichtsrechte nach § 18 Abs. 3 und 4 KOG,
+  2. die Erlassung und Handhabung der zur Durchführung der internationalen Verträge erforderlichen Vorschriften, insbesondere über die Nutzung des Frequenzspektrums.
+(5) Gegen Bescheide der Bundesministerin für Landwirtschaft, Regionen und Tourismus und des Fernmeldebüros und wegen Verletzung ihrer (seiner) Entscheidungspflicht in Verwaltungssachen kann Beschwerde an das Bundesverwaltungsgericht erhoben werden.
+(6) Behördliche Erledigungen gemäß den vorstehenden Absätzen können im Wege der automationsunterstützten Datenverarbeitung ohne Unterschrift hergestellt und ausgefertigt werden.
 
 Übergangsbestimmungen § 212.
 (1) Zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes anhängige Verwaltungsverfahren vor der Regulierungsbehörde sind mit Ausnahme der Verfahren nach § 87 nach der bis zum Inkrafttreten dieses Bundesgesetzes geltenden materiellen Rechtslage und Verfahrensrechtlage, einschließlich der Zuständigkeit zu Ende zu führen.
