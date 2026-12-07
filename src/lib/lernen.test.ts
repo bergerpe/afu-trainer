@@ -4,7 +4,7 @@ import { parseKarte, type Karte } from './karten';
 
 const karte = (id: string, katalog: string[], gegenstand: Karte['gegenstand'] = 'technik'): Karte => ({
   id, katalog, gegenstand, thema: 't', kernbegriffe: [], quelle: '', status: 'entwurf',
-  antwort: 'a', antworten: {}, wozu: 'w', hintergrund: 'h', merkhilfe: '', zuPruefen: '',
+  antwort: 'a', antworten: {}, quiz: [], wozu: 'w', hintergrund: 'h', merkhilfe: '', zuPruefen: '',
 });
 
 describe('Karteikasten', () => {
@@ -87,6 +87,17 @@ Nur für **B14-59**.
 Darum.
 ## Hintergrund
 Mehr.
+
+## Quiz
+- Wie groß ist die Ablage auf 2 m?
+  - [ ] 1,6 MHz
+  - [x] 600 kHz
+  - [ ] 7,6 MHz
+  > Eingabe 600 kHz
+  > unter der Ausgabe.
+- Zweite Frage?
+  - [x] ja
+  - [ ] nein
 `);
     expect(k.katalog).toEqual(['B3-15', 'B14-59']);
     expect(k.kernbegriffe).toEqual(['Ablage', '7,6 MHz']);
@@ -96,5 +107,9 @@ Mehr.
     expect(k.antworten).toEqual({ 'B14-59': 'Nur für **B14-59**.' });
     expect(k.wozu).toBe('Darum.');
     expect(k.merkhilfe).toBe('');
+    expect(k.quiz).toEqual([
+      { frage: 'Wie groß ist die Ablage auf 2 m?', richtig: '600 kHz', falsch: ['1,6 MHz', '7,6 MHz'], erklaerung: 'Eingabe 600 kHz unter der Ausgabe.' },
+      { frage: 'Zweite Frage?', richtig: 'ja', falsch: ['nein'], erklaerung: '' },
+    ]);
   });
 });

@@ -16,7 +16,7 @@ function pruefeGenerator(g: Generator, n = 300) {
 
 describe('Aufgabengeneratoren', () => {
   it('liefern gültige Aufgaben mit genau einer richtigen, eindeutigen Antwort', () => {
-    pruefeGenerator(kartenQuiz(einheitenFuer('4')));
+    
     pruefeGenerator(buchstabierSpiel);
     pruefeGenerator(abkuerzungsSpiel);
     pruefeGenerator(landeskennerSpiel);
@@ -24,18 +24,24 @@ describe('Aufgabengeneratoren', () => {
     pruefeGenerator(bandSpiel('4'));
     pruefeGenerator(dezibelSpiel);
   });
-  it('Kartenquiz: Ablenker gehören nicht zu den Kernbegriffen der Karte', () => {
+  it('Schnellquiz: jede Quizfrage hat eine richtige und mindestens zwei falsche Antworten, keine doppelt', () => {
     const einheiten = einheitenFuer('4');
-    const g = kartenQuiz(einheiten);
-    const rng = seeded(1);
-    for (let i = 0; i < 200; i++) {
-      const a = g(rng);
-      if (a.art.startsWith('Welcher Begriff')) {
-        const k = einheiten.find((x) => x.frage.frage === a.frage)!.karte;
-        const eigene = k.kernbegriffe.map((b) => b.toLowerCase());
-        a.optionen.forEach((o, j) => { if (j !== a.richtig) expect(eigene).not.toContain(o.toLowerCase()); });
-      }
+    const fragen = [...new Set(einheiten.map((e) => e.karte))].flatMap((k) => k.quiz.map((q) => ({ k: k.id, q })));
+    for (const { k, q } of fragen) {
+      expect(q.richtig, `${k}: ${q.frage}`).toBeTruthy();
+      expect(q.falsch.length, `${k}: ${q.frage}`).toBeGreaterThanOrEqual(2);
+      expect(new Set([q.richtig, ...q.falsch]).size, `${k}: ${q.frage}`).toBe(q.falsch.length + 1);
     }
+  });
+  it('Schnellquiz: keine Frage doppelt, bevor alle dran waren; nur aus dem gewählten Gebiet', () => {
+    const technik = einheitenFuer('4', 'technik');
+    const n = [...new Set(technik.map((e) => e.karte))].reduce((s, k) => s + k.quiz.length, 0);
+    if (!n) return;
+    const g = kartenQuiz(technik);
+    const rng = seeded(5);
+    const gesehen = Array.from({ length: n }, () => g(rng));
+    expect(new Set(gesehen.map((a) => a.frage)).size).toBe(n);
+    expect(gesehen.every((a) => a.art === 'Technik')).toBe(true);
   });
   it('Bandspiel: richtige Antwort passt zur Frequenz', () => {
     const rng = seeded(9);

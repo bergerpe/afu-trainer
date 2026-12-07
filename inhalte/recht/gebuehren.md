@@ -19,5 +19,17 @@ Plane die Kosten vor der Prüfung ein – die aktuellen Beträge stehen auf der 
 Früher gab es eine eigene Amateurfunkgebührenverordnung mit einer monatlichen Gebühr. Sie ist seit Juli 2025 außer
 Kraft.
 
+## Quiz
+- Wofür zahlen Funkamateure Gebühren?
+  - [x] für Amtshandlungen wie Prüfung, Bewilligung und Sonderrufzeichen
+  - [ ] für jede Funkverbindung
+  - [ ] für jedes gekaufte Funkgerät
+  - [ ] gar nicht – Amateurfunk ist gebührenfrei
+- Wo ist die Höhe der Gebühren festgelegt?
+  - [x] in einer Verordnung
+  - [ ] in der VO Funk der ITU
+  - [ ] in der Satzung des ÖVSV
+  - [ ] im IARU-Bandplan
+
 ## Zu prüfen
 - Welche Gebührenregelung gilt seit 13. 7. 2025 (Nachfolgeverordnung, Beträge, laufende Gebühr ja/nein)?

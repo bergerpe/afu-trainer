@@ -1,7 +1,7 @@
 // Schnellquiz und Minispiele: Auswahlaufgaben, die aus Lernkarten und festen Daten erzeugt werden.
 import { FRAGEN } from './fragen';
 import type { Lerneinheit } from './inhalt';
-import type { Ziel } from './katalog';
+import { KURZ, type Ziel } from './katalog';
 import { mische, waehle, type Rng } from './zufall';
 
 export interface Aufgabe {
@@ -23,24 +23,21 @@ export function aufgabe(art: string, frage: string, richtig: string, falsch: str
   return { art, frage, optionen, richtig: optionen.indexOf(richtig), erklaerung };
 }
 
-const norm = (s: string) => s.toLowerCase().replace(/\s+/g, ' ').trim();
 
 // ---------- Schnellquiz aus den Lernkarten ----------
 
 /**
- * Zwei Aufgabenarten: „Welcher Begriff gehört zur Antwort auf diese Frage?“ und „Zu welcher Frage gehört dieser
- * Begriff?“. Ablenker stammen aus Karten desselben Gegenstands, aber eines anderen Themas – damit sie sicher falsch sind.
+ * Wissensfragen, die zu jeder Lernkarte eigens geschrieben sind (Abschnitt „## Quiz“): eine richtige Antwort und
+ * Ablenker, die sicher falsch sind. Die Aufgaben kommen in zufälliger Reihenfolge, keine zweimal, bevor alle dran waren.
  */
 export function kartenQuiz(einheiten: Lerneinheit[]): Generator {
-  const brauchbar = einheiten.filter((e) => e.karte.kernbegriffe.length >= 2);
+  const karten = [...new Map(einheiten.map((e) => [e.karte.id, e])).values()];
+  const alle = karten.flatMap((e) => e.karte.quiz.filter((q) => q.richtig && q.falsch.length).map((q) => ({ q, e })));
+  let stapel: typeof alle = [];
   return (rng) => {
-    const e = waehle(brauchbar, rng);
-    const k = e.karte;
-    const fremde = brauchbar.filter((x) => x.gegenstand === e.gegenstand && x.karte.thema !== k.thema);
-    const eigene = new Set(k.kernbegriffe.map(norm));
-    const richtig = waehle(k.kernbegriffe, rng);
-    const falsch = mische(fremde.flatMap((x) => x.karte.kernbegriffe).filter((b) => !eigene.has(norm(b))), rng);
-    return aufgabe('Welcher Begriff gehört zur Antwort?', e.frage.frage, richtig, falsch, rng, `Kernbegriffe: ${k.kernbegriffe.join(' · ')}`);
+    if (!stapel.length) stapel = mische(alle, rng);
+    const { q, e } = stapel.pop()!;
+    return aufgabe(KURZ[e.gegenstand], q.frage, q.richtig, mische(q.falsch, rng), rng, q.erklaerung || undefined);
   };
 }
 

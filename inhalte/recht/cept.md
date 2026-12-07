@@ -27,5 +27,17 @@ umgesetzt haben – vor einer Reise lohnt ein Blick in die Liste der teilnehmend
 ## Merkhilfe
 CEPT = **Europa**, ITU = **Welt**.
 
+## Quiz
+- Wofür steht die Abkürzung CEPT?
+  - [x] Europäische Konferenz der Verwaltungen für Post und Fernmeldewesen
+  - [ ] Zentraleuropäisches Prüfungsamt für Telekommunikation
+  - [ ] Internationale Fernmeldeunion
+  - [ ] Europäischer Amateurfunkverband
+- Was ist für Funkamateure die wichtigste Leistung der CEPT?
+  - [x] die CEPT-Lizenz: Funken in anderen Mitgliedsländern ohne eigene Genehmigung
+  - [ ] die Vergabe der Rufzeichen in Österreich
+  - [ ] die Abnahme der Amateurfunkprüfung
+  - [ ] der Betrieb der Amateurfunksatelliten
+
 ## Zu prüfen
 - Anzahl der Mitgliedsstaaten (derzeit rund 46) – aktuellen Stand prüfen.

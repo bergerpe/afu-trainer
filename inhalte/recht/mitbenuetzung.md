@@ -7,15 +7,17 @@ kernbegriffe: [Mitbenützer mit bestandener Prüfung, eigener Prüfungsumfang, K
 quelle: TKG 2021 § 151; AFV § 23
 status: entwurf
 ---
-## Prüfungsantwort
+## Prüfungsantwort R-35
 - Der Inhaber einer Bewilligung oder der Stationsverantwortliche kann Personen, die die **Amateurfunkprüfung
   bestanden** haben, die **Mitbenützung** der Station **gestatten**.
 - Der Mitbenützer darf nur im Umfang **seiner eigenen Prüfungskategorie** **und** der **Bewilligungsklasse und
   Leistungsstufe der Station** funken – es gilt also jeweils das **Geringere**.
 - Der **Inhaber bleibt verantwortlich** und muss den Betrieb **überwachen**.
-**Klasse 3 auf anderen Bändern?** Ja, **zur Ausbildung**: Eine **Klubfunkstelle mit Klasse 1** darf von Personen mit
-Prüfung der **Kategorie 3 oder 4** mitbenützt werden, wenn der Betrieb von einem **Klasse-1-Inhaber überwacht** wird
-(z. B. Kurzwelle an der Klubstation).
+
+## Prüfungsantwort R-51
+**Ja, zur Ausbildung**: Eine **Klubfunkstelle mit Bewilligungsklasse 1** darf auch von Personen mitbenützt werden, die
+die Prüfung der **Kategorie 3 oder 4** abgelegt haben – wenn das der **Ausbildung** dient und der Funkbetrieb von
+einem **Inhaber der Klasse 1 überwacht** wird. So kann man z. B. an der Klubstation Kurzwelle kennenlernen.
 
 ## Wozu?
 So kannst du schon vor der höheren Prüfung Kurzwelle ausprobieren – im Verein, unter Aufsicht.
@@ -23,3 +25,19 @@ So kannst du schon vor der höheren Prüfung Kurzwelle ausprobieren – im Verei
 ## Hintergrund
 Ohne Prüfung darf niemand senden, auch nicht „nur mal kurz“ am Gerät des Freundes – das wäre strafbar für beide.
 Mitbenützer verwenden das Rufzeichen der Station (an Klubstationen auch das eigene, im eigenen Umfang).
+## Quiz
+- Wer darf deine Station mitbenützen?
+  - [x] Personen mit bestandener Amateurfunkprüfung, wenn du es gestattest
+  - [ ] jeder, solange du daneben sitzt
+  - [ ] nur Familienangehörige
+  - [ ] niemand – eine Bewilligung ist persönlich
+- Ein Funkamateur mit Prüfung Kategorie 4 benützt eine Station der Klasse 1 mit. Was darf er?
+  - [x] nur im Umfang der Kategorie 4 – es gilt das Geringere
+  - [ ] alles, was die Station der Klasse 1 darf
+  - [ ] nur 2 m und 70 cm
+  - [ ] nur empfangen
+- Unter welcher Bedingung darf jemand mit Prüfung der Kategorie 3 auf Kurzwelle funken?
+  - [x] zur Ausbildung an einer Klubfunkstelle der Klasse 1, überwacht von einem Klasse-1-Inhaber
+  - [ ] gar nicht
+  - [ ] mit höchstens 10 W
+  - [ ] an Wochenenden und Feiertagen

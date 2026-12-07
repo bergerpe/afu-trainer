@@ -30,3 +30,20 @@ Aussendung sofort einstellen, wenn du einen primären Dienst störst.
 
 ## Merkhilfe
 **Primär** = Hausherr, **sekundär** = Gast, **ISM** = laute Nachbarn, die bleiben dürfen.
+## Quiz
+- Was bedeutet der Status „sekundär“ für den Amateurfunk in einem Band?
+  - [x] Man darf primäre Dienste nicht stören und muss deren Störungen hinnehmen.
+  - [ ] Amateurfunk hat Vorrang vor allen anderen Diensten.
+  - [ ] Das Band gehört ausschließlich dem Amateurfunk.
+  - [ ] Man darf dort nur empfangen.
+- Was bedeutet „Pex“ in der Bandübersicht?
+  - [x] primär und exklusiv – der Bereich gehört nur dem Amateurfunk
+  - [ ] primär, aber nur für Klasse 1
+  - [ ] Experimentierbereich ohne Leistungsgrenze
+  - [ ] Bereich nur für Packet-Radio
+- Was gilt für Amateurfunk in ISM-Bereichen?
+  - [x] Beeinträchtigungen durch ISM-Geräte müssen hingenommen werden.
+  - [ ] ISM-Geräte müssen auf den Amateurfunk Rücksicht nehmen.
+  - [ ] Dort darf nur mit 1 W gesendet werden.
+  - [ ] Dort ist Amateurfunk verboten.
+  > ISM: industrielle, wissenschaftliche und medizinische Anwendungen, z. B. Mikrowellenherde auf 2,4 GHz.

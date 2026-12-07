@@ -27,3 +27,24 @@ sein altes Rufzeichen zurück.
 
 ::bild rufzeichen | Aufbau des Rufzeichens; der Zusatz zeigt, wo und wie man gerade funkt.
 
+## Quiz
+- Woraus besteht ein österreichisches Amateurfunkrufzeichen?
+  - [x] OE, eine Ziffer für das Bundesland und ein oder drei Buchstaben
+  - [ ] OE und eine frei wählbare Buchstabenfolge
+  - [ ] OE, die Postleitzahl und zwei Buchstaben
+  - [ ] eine Ziffer für die Bewilligungsklasse und drei Buchstaben
+- Wie oft musst du dein Rufzeichen bei längeren Aussendungen nennen?
+  - [x] mindestens alle zehn Minuten
+  - [ ] mindestens jede Minute
+  - [ ] nur am Anfang
+  - [ ] mindestens jede Stunde
+- Wofür bekommt man ein Sonderrufzeichen?
+  - [x] für besondere Anlässe wie Jubiläen oder Veranstaltungen, befristet
+  - [ ] für besonders gute Prüfungsergebnisse
+  - [ ] auf Wunsch dauerhaft gegen höhere Gebühr
+  - [ ] für Stationen mit Leistungsstufe D
+- Welcher Buchstabe steht in Rufzeichen von Relais und Klubfunkstellen nach der Ziffer?
+  - [x] X
+  - [ ] R
+  - [ ] K
+  - [ ] Z

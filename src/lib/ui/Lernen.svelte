@@ -139,7 +139,7 @@
       {/if}
     </section>
 
-    <Ueben starte={(s) => { spiel = s; modus = 'spiel'; window.scrollTo({ top: 0 }); }} />
+    <Ueben {einheiten} {gebiet} starte={(s) => { spiel = s; modus = 'spiel'; window.scrollTo({ top: 0 }); }} />
 
     <KatalogListe oeffne={zeigeKarte} bind:offen={katalogOffen} />
   </div>
