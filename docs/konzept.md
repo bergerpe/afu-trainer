@@ -2,9 +2,9 @@
 
 Prüfungstrainer für die österreichische Amateurfunkprüfung, **Bewilligungsklassen 3 und 4**.
 Läuft im Browser, auf dem Handy zuerst, ohne Anmeldung. Gehostet unter einer Subdomain von oe2pdr.org
-(Vorschlag: `trainer.oe2pdr.org`).
+**`trainer.oe2pdr.org`**.
 
-Stand: Entwurf vom 2026-12-07.
+Stand: Entwurf vom 2026-12-07, Entscheidungen siehe Abschnitt 8.
 
 ## 1. Ausgangslage
 
@@ -176,17 +176,18 @@ Ungeprüfte Karten werden in der App als „Entwurf“ markiert.
 M2 ist bewusst klein: Erst an 15 echten Karten sieht man, ob drei Ebenen und Kartenlänge passen, bevor
 200 Karten geschrieben werden.
 
-## 8. Offene Fragen
+## 8. Entscheidungen (2026-12-07)
 
-1. **Subdomain:** `trainer.oe2pdr.org` oder `pruefung.oe2pdr.org`? Die Homepage nutzt bisher `/pruefung/`.
-2. **Lizenz:** Code wie bei Anyway (PolyForm Noncommercial)? Für die Inhalte bietet sich
-   **CC BY-NC-SA 4.0** an: Weitergabe an Kurse und Vereine ist erlaubt, kommerzielle Nutzung nicht.
-3. **Katalogtext:** Darf der Wortlaut der Katalogfragen übernommen werden? Der Katalog hat keinen
-   Lizenzvermerk. Vorschlag: Wortlaut mit Quellenangabe übernehmen, weil es um den amtlichen Prüfungsstoff
-   geht. Wenn nötig, beim Fernmeldebüro kurz nachfragen.
-4. **Inhalte erstellen:** Claude schreibt Entwürfe, Peter prüft fachlich und gibt frei (Status *geprüft*).
+- **Subdomain:** `trainer.oe2pdr.org`.
+- **Lizenz:** Code unter PolyForm Noncommercial 1.0.0 wie Anyway, Lerninhalte unter **CC BY-NC-SA 4.0**.
+- **Katalogtext:** Der Wortlaut der Katalogfragen wird mit Quellenangabe (Fernmeldebüro, Fragenkatalog
+  Amateurfunk 2009) übernommen.
+- **Klassenwahl:** Beim ersten Start wählt man Klasse 3, Klasse 4 oder Aufstockung 3 → 4.
+  **Voreingestellt ist Klasse 4**, weil sie als CEPT-Novizenlizenz auch im Ausland gilt. Die Wahl ist später änderbar.
+
+## 9. Offene Fragen
+
+1. **Inhalte erstellen:** Claude schreibt Entwürfe, Peter prüft fachlich und gibt frei (Status *geprüft*).
    Sollen weitere Personen prüfen, z. B. Prüfer oder Kursleiter des ÖVSV?
-5. **Klassenwahl:** Beim ersten Start fragen „Klasse 3, Klasse 4 oder Aufstockung 3 → 4“? Die Wahl ist
-   später änderbar.
-6. **Morsetelegraphie** gehört nur zu Klasse 1 und bleibt deshalb außen vor. Ein CW-Spiel könnte später
+2. **Morsetelegraphie** gehört nur zu Klasse 1 und bleibt deshalb außen vor. Ein CW-Spiel könnte später
    als Extra kommen.
