@@ -18,3 +18,14 @@ BK macht Telegrafieverbindungen flüssig wie ein Gespräch – ohne jedes Mal di
 ## Hintergrund
 **Vollbreak** (QSK): Empfang sogar zwischen den einzelnen Punkten und Strichen. **Halbbreak**: Der Sender bleibt
 während des Gebens an und schaltet nach einer einstellbaren Pause auf Empfang.
+## Quiz
+- Was ist BK-Verkehr in Telegrafie?
+  - [x] Die Station hört zwischen den Zeichen mit, die Gegenstation kann jederzeit unterbrechen.
+  - [ ] Verkehr über eine Bake
+  - [ ] Verkehr mit doppelter Geschwindigkeit
+  - [ ] eine Verbindung über ein Relais
+- Was bedeutet die Abkürzung „BK“?
+  - [x] break – Aufforderung zur Unterbrechung
+  - [ ] bitte kommen
+  - [ ] Bake
+  - [ ] Bandkante

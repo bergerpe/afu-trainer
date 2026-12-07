@@ -26,3 +26,19 @@ verzerrt und breite Störprodukte erzeugt. Moderne Geräte zeigen ein Spektrum d
 
 ::bild aussendungen | Splatter verbreitert das Signal über die notwendige Bandbreite hinaus.
 
+## Quiz
+- Was bedeutet „Splattern“?
+  - [x] Die Aussendung ist zu breit und stört Nachbarfrequenzen.
+  - [ ] Das Signal schwankt durch Fading.
+  - [ ] Die Antenne ist nass.
+  - [ ] Der Empfänger rauscht stark.
+- Was tust du zuerst, wenn man dir sagt, dass du splatterst?
+  - [x] Aussendung einstellen und Mikrofonverstärkung bzw. Kompressor zurücknehmen
+  - [ ] Die Leistung erhöhen
+  - [ ] Auf eine andere Antenne wechseln
+  - [ ] Weitersenden und nach der Verbindung prüfen
+- Was ist die häufigste Ursache für Splatter?
+  - [x] Übersteuerung von Sender oder Endstufe
+  - [ ] eine zu kurze Antenne
+  - [ ] ein zu schmales Empfangsfilter
+  - [ ] zu geringe Sendeleistung

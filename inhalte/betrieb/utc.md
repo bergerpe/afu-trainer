@@ -24,3 +24,19 @@ für den Funkbetrieb bedeutungslos. Auch das Datum wechselt um 00:00 UTC – in 
 
 ## Merkhilfe
 Österreich ist der Weltzeit **voraus**: im Winter **1**, im Sommer **2** Stunden.
+## Quiz
+- Es ist 14:00 Uhr Sommerzeit in Österreich. Wie spät ist es in UTC?
+  - [x] 12:00 UTC
+  - [ ] 13:00 UTC
+  - [ ] 14:00 UTC
+  - [ ] 16:00 UTC
+- Wie viele Stunden liegt die MEZ (Winterzeit) vor UTC?
+  - [x] eine Stunde
+  - [ ] zwei Stunden
+  - [ ] keine
+  - [ ] eine halbe Stunde
+- Welche Zeit steht im Log und auf QSL-Karten?
+  - [x] UTC
+  - [ ] die Ortszeit des Absenders
+  - [ ] die Ortszeit des Empfängers
+  - [ ] gar keine

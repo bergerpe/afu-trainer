@@ -24,3 +24,19 @@ ist laut, aber verzerrt – nimm bitte die Mikrofonverstärkung zurück.“
 ## Hintergrund
 Viele Probleme lassen sich am Empfänger lösen: Filter verengen, Rauschunterdrückung, Abschwächer gegen
 Übersteuerung, Antenne drehen. Am Sender hilft eine Aufnahme der eigenen Aussendung über einen zweiten Empfänger.
+## Quiz
+- Was bedeutet QRN?
+  - [x] atmosphärische Störungen, z. B. durch Gewitter
+  - [ ] Störungen durch andere Stationen
+  - [ ] Schwund
+  - [ ] Verminderung der Sendeleistung
+- Welche Ursache auf der Senderseite verschlechtert die Lesbarkeit?
+  - [x] Übermodulation
+  - [ ] eine gute Antenne
+  - [ ] eine niedrige Bandbreite des Empfängers der Gegenstation
+  - [ ] ein ruhiger Raum
+- Was bedeutet QRM?
+  - [x] Störungen durch andere Stationen oder Geräte
+  - [ ] atmosphärische Störungen
+  - [ ] Ihre Zeichen schwanken
+  - [ ] meine Station ist betriebsbereit

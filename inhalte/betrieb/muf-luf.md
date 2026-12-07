@@ -7,19 +7,29 @@ kernbegriffe: [kritische Frequenz, senkrecht reflektiert, MUF höchste brauchbar
 quelle: Grundlagen der Wellenausbreitung
 status: entwurf
 ---
-## Prüfungsantwort
-- **Kritische Frequenz**: die **höchste Frequenz**, die bei **senkrechter** Abstrahlung noch von der Ionosphäre
-  zurückkommt. Liegt sie z. B. über 7 MHz, sind auf 40 m auch Nahverbindungen über die Raumwelle möglich.
-- **MUF** (Maximum Usable Frequency): **höchste brauchbare Frequenz** für eine bestimmte Strecke und Zeit; darüber
-  geht die Welle durch die Ionosphäre hindurch. Sie ist größer als die kritische Frequenz (flacher Einfall).
-- **LUF** (Lowest Usable Frequency): **niedrigste brauchbare Frequenz**; darunter ist die **Dämpfung** (D-Schicht)
-  zu groß.
-- **Betrieblich**: Man arbeitet **knapp unter der MUF** – dort ist die Dämpfung am geringsten.
-**Maximale Reichweite auf Kurzwelle** hängt ab von: der **Höhe der reflektierenden Schicht** (ein Sprung über
-F2 bis etwa **4000 km**), dem **Abstrahlwinkel** der Antenne (flach = weit), der **Zahl der Sprünge** (jeder kostet
-Dämpfung), der **Frequenz relativ zu MUF/LUF**, Leistung, Antennengewinn und Störpegel.
+## Prüfungsantwort B14-10
+Die **kritische Frequenz** ist die **höchste Frequenz**, die bei **senkrechter** Abstrahlung noch von der Ionosphäre
+zurückkommt. Betrieblich zeigt sie, welche Bänder **Nahverbindungen** über die Raumwelle erlauben: Liegt sie z. B. über
+**7 MHz**, sind auf **40 m** auch Verbindungen über kurze Entfernung (ohne tote Zone) möglich; liegt sie darunter,
+entsteht eine **tote Zone**. Für schrägen Einfall ist die nutzbare Frequenz höher (MUF).
+
+## Prüfungsantwort B14-11
+- **MUF** (Maximum Usable Frequency): die **höchste brauchbare Frequenz** für eine bestimmte **Strecke** und **Zeit**;
+  darüber geht die Welle durch die Ionosphäre hindurch.
+- **LUF** (Lowest Usable Frequency): die **niedrigste brauchbare Frequenz**; darunter ist die **Dämpfung**
+  (D-Schicht) zu groß.
+- **Betrieblich**: Man wählt ein Band **zwischen LUF und MUF**, am besten **knapp unter der MUF** – dort ist die
+  Dämpfung am geringsten.
 
 ::bild muf-luf | Das Fenster zwischen LUF und MUF wandert mit Tageszeit, Jahreszeit und Sonnenaktivität.
+
+## Prüfungsantwort B14-17
+Die größte Reichweite auf Kurzwelle hängt ab von
+- der **Höhe der reflektierenden Schicht** – ein Sprung über die **F2-Schicht** reicht bis etwa **4000 km**,
+- dem **Abstrahlwinkel** der Antenne – flach abgestrahlt geht weiter,
+- der **Zahl der Sprünge** – jeder kostet Dämpfung,
+- der **Frequenz** im Verhältnis zu **MUF und LUF**,
+- **Sendeleistung**, **Antennengewinn** und **Störpegel** beim Empfänger.
 
 ## Wozu?
 Liegt die MUF nach Nordamerika heute bei 18 MHz, ist 10 m für diese Strecke tot und 17 m das beste Band.
@@ -31,3 +41,29 @@ Wenn die LUF über die MUF steigt (z. B. bei einem Mögel-Dellinger-Effekt), ist
 
 ## Merkhilfe
 **M**UF = **M**aximum, **L**UF = **L**owest – arbeite **knapp unter dem Deckel**.
+## Quiz
+- Was bedeutet MUF?
+  - [x] höchste brauchbare Frequenz für eine Strecke
+  - [ ] niedrigste brauchbare Frequenz
+  - [ ] mittlere Übertragungsfrequenz
+  - [ ] maximale Unterdrückung der Frequenz
+- Was geschieht unterhalb der LUF?
+  - [x] Die Dämpfung in der Ionosphäre ist zu groß.
+  - [ ] Die Welle geht durch die Ionosphäre hindurch.
+  - [ ] Die Welle wird besonders gut reflektiert.
+  - [ ] Es entsteht eine Überreichweite.
+- Wo arbeitet man am besten?
+  - [x] knapp unter der MUF
+  - [ ] knapp über der MUF
+  - [ ] genau auf der LUF
+  - [ ] unter der LUF
+- Wie weit reicht ein Sprung über die F2-Schicht etwa?
+  - [x] bis etwa 4000 km
+  - [ ] bis etwa 400 km
+  - [ ] bis etwa 40 000 km
+  - [ ] bis etwa 40 km
+- Was ist die kritische Frequenz?
+  - [x] die höchste Frequenz, die bei senkrechter Abstrahlung noch zurückkommt
+  - [ ] die Frequenz, bei der ein Sender überhitzt
+  - [ ] die niedrigste Frequenz eines Bandes
+  - [ ] die Frequenz mit dem stärksten Fading

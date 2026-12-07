@@ -23,3 +23,14 @@ Weg – mit einer Richtantenne gewinnt man so Verbindungen, die sonst nicht gehe
 ## Hintergrund
 Kommt ein Signal über beide Wege gleichzeitig an, hört man ein **Echo** von etwa 0,1 s – die Laufzeit um die Erde.
 Großkreisrichtungen zeigt eine azimutale Landkarte, die auf den eigenen Standort zentriert ist.
+## Quiz
+- Was ist der „lange Weg“ (Long Path)?
+  - [x] die Verbindung in die Gegenrichtung um die Erde, Antenne um 180° gedreht
+  - [ ] eine Verbindung über mehr als drei Sprünge
+  - [ ] eine Verbindung über einen Satelliten
+  - [ ] eine besonders lange Verbindung über die Bodenwelle
+- Worauf verlaufen kurzer und langer Weg?
+  - [x] auf demselben Großkreis
+  - [ ] auf zwei verschiedenen Breitenkreisen
+  - [ ] entlang des Äquators
+  - [ ] auf Längenkreisen über die Pole

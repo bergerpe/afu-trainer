@@ -7,11 +7,21 @@ kernbegriffe: [Split, Senden und Empfangen auf verschiedenen Frequenzen, UP, DOW
 quelle: Betriebstechnik nach IARU-Empfehlungen
 status: entwurf
 ---
-## Prüfungsantwort
-**Split-Betrieb**: Eine Station **sendet auf einer Frequenz und hört auf einer anderen**. Das macht vor allem eine
-gesuchte **DX-Station** mit vielen Anrufern (Pile-up), damit ihre eigene Frequenz frei bleibt.
-„**5 UP**“ heißt: Die Station hört **5 kHz über** ihrer Sendefrequenz; „**10 DOWN**“: **10 kHz darunter**. Man ruft
-dort, nicht auf ihrer Sendefrequenz.
+## Prüfungsantwort B3-33
+Beim **Split-Betrieb** **sendet** eine Station auf **einer Frequenz** und **hört** auf **einer anderen**. Das macht vor
+allem eine gesuchte **DX-Station** mit vielen Anrufern (Pile-up): Ihre Sendefrequenz bleibt frei, alle können sie
+hören, und die Anrufer verteilen sich auf einen Bereich daneben. Am Funkgerät stellt man dazu zwei Frequenzen ein
+(VFO A/B, Taste „Split“).
+
+::bild split | Wer auf der Sendefrequenz der DX-Station ruft, stört alle, die sie hören wollen.
+
+## Prüfungsantwort B14-05
+Die Station arbeitet **split**:
+- „**5 UP**“: Sie **hört 5 kHz über** ihrer Sendefrequenz – man ruft dort.
+- „**10 DOWN**“: Sie **hört 10 kHz unter** ihrer Sendefrequenz.
+
+Man ruft also **nicht auf ihrer Sendefrequenz**, sondern um den angegebenen Abstand versetzt, und hört sie weiter auf
+ihrer Frequenz.
 
 ::bild split | Wer auf der Sendefrequenz der DX-Station ruft, stört alle, die sie hören wollen.
 
@@ -22,3 +32,19 @@ Anfängerfehler. Moderne Geräte haben eine Split-Taste mit zwei VFOs.
 ## Hintergrund
 Auch Relais arbeiten im Prinzip im Split: Eingabe und Ausgabe liegen auseinander (Ablage). Dort stellt man das aber
 einmal im Gerät ein und spricht nicht von Split.
+## Quiz
+- Eine DX-Station sendet auf 14,195 MHz und sagt „5 UP“. Wo rufst du?
+  - [x] auf etwa 14,200 MHz
+  - [ ] auf 14,195 MHz
+  - [ ] auf 14,190 MHz
+  - [ ] auf 14,145 MHz
+- Was ist Split-Betrieb?
+  - [x] Senden und Empfangen auf verschiedenen Frequenzen
+  - [ ] Betrieb mit zwei Antennen gleichzeitig
+  - [ ] Aufteilen eines Bandes zwischen zwei Vereinen
+  - [ ] gleichzeitiges Senden in SSB und CW
+- Was bedeutet „10 DOWN“?
+  - [x] Die Station hört 10 kHz unter ihrer Sendefrequenz.
+  - [ ] Bitte 10 dB weniger Leistung.
+  - [ ] Die Station macht 10 Minuten Pause.
+  - [ ] Die Station hört 10 kHz über ihrer Sendefrequenz.

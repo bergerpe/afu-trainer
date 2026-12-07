@@ -29,5 +29,23 @@ darum ist sie auf 70 cm größer als auf 2 m.
 ## Merkhilfe
 „Hör oben, sprich unten.“
 
+## Quiz
+- Wie groß ist die Ablage bei 2-m-Relais?
+  - [x] 600 kHz
+  - [ ] 7,6 MHz
+  - [ ] 1,6 MHz
+  - [ ] 100 kHz
+- Wie groß ist die Ablage bei 70-cm-Relais in Österreich?
+  - [x] 7,6 MHz
+  - [ ] 600 kHz
+  - [ ] 5 MHz
+  - [ ] 1,6 MHz
+- Ein 2-m-Relais sendet auf 145,650 MHz. Wo sendest du hin?
+  - [x] 145,050 MHz
+  - [ ] 146,250 MHz
+  - [ ] 145,650 MHz
+  - [ ] 145,600 MHz
+  > Die Eingabe liegt 600 kHz unter der Ausgabe: „Hör oben, sprich unten.“
+
 ## Zu prüfen
 - 70-cm-Ablage in Österreich 7,6 MHz – gilt das für alle Relais, oder gibt es Ausnahmen?

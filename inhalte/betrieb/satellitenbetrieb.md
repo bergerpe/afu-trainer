@@ -27,3 +27,19 @@ Klasse 3 auf 2 m und 70 cm.
 ## Hintergrund
 Niedrig fliegende Satelliten sind pro Überflug nur 10–15 Minuten erreichbar. Wer den eigenen Downlink hört, merkt
 sofort, ob er richtig auf dem Doppler sitzt.
+## Quiz
+- Wie arbeitet ein FM-Amateurfunksatellit?
+  - [x] wie ein Relais im Orbit: Uplink auf einem Band, Downlink auf einem anderen
+  - [ ] er sendet nur Telemetrie, Verbindungen sind nicht möglich
+  - [ ] er reflektiert Signale wie der Mond
+  - [ ] er speichert Gespräche und sendet sie am nächsten Tag
+- Warum muss man bei Satellitenbetrieb nachstimmen?
+  - [x] wegen des Dopplereffekts durch die schnelle Bewegung des Satelliten
+  - [ ] weil sich die Ionosphäre ständig ändert
+  - [ ] weil der Satellit seine Frequenz absichtlich wechselt
+  - [ ] wegen der Erdrotation am Boden
+- Warum soll man an einem Lineartransponder nicht mehr Leistung als nötig verwenden?
+  - [x] Man nimmt sonst anderen Stationen die Transponderleistung weg.
+  - [ ] Der Satellit könnte abstürzen.
+  - [ ] Die Bewilligung erlaubt bei Satelliten nur 1 W.
+  - [ ] Das Signal kommt sonst zu spät an.

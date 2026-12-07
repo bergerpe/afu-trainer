@@ -7,15 +7,24 @@ kernbegriffe: [Sonnenflecken, Sonnenfleckenrelativzahl, Solar Flux, 10,7 cm, 11-
 quelle: Grundlagen der Wellenausbreitung
 status: entwurf
 ---
-## Prüfungsantwort
-- **Sonnenaktivität**: die wechselnde Strahlung der Sonne; sichtbar an **Sonnenflecken**. Mehr Flecken = mehr
-  UV-Strahlung = **stärker ionisierte Ionosphäre** = **höhere MUF**: Die oberen Kurzwellenbänder (15 m, 10 m) gehen
-  weltweit.
-- **Sonnenfleckenrelativzahl** (R): Maß für die Fleckenzahl (berechnet aus Fleckengruppen und Einzelflecken).
-- **Solar Flux** (SFI): die **Radiostrahlung der Sonne auf 10,7 cm (2800 MHz)**, täglich gemessen; Werte von etwa
+## Prüfungsantwort B14-24
+- **Sonnenaktivität**: die wechselnde Strahlung der Sonne, sichtbar an den **Sonnenflecken**. Mehr Flecken bedeuten mehr
+  UV-Strahlung, eine **stärker ionisierte Ionosphäre** und eine **höhere MUF**.
+- **Sonnenfleckenrelativzahl** (R): ein Maß für die Fleckenzahl, berechnet aus der Zahl der Fleckengruppen und der
+  Einzelflecken.
+- **Solar Flux** (SFI): die **Radiostrahlung der Sonne bei 10,7 cm Wellenlänge (2800 MHz)**, täglich gemessen; etwa
   65 (ruhig) bis über 200 (sehr aktiv).
-**Zyklen**: der **11-Jahres-Sonnenfleckenzyklus**, die **27-tägige Sonnenrotation** (aktive Gebiete kehren wieder),
-der **Jahreszyklus** (Sommer/Winter) und der **Tageszyklus** (Tag/Nacht).
+
+**Einfluss**: Bei hoher Aktivität gehen die **oberen Kurzwellenbänder** (15 m, 10 m) **weltweit**; bei niedriger sind
+sie oft „zu“, und man weicht auf 20 m bis 80 m aus.
+
+::bild sonnenzyklus | Im Sonnenfleckenmaximum gehen die hohen Kurzwellenbänder weltweit.
+
+## Prüfungsantwort B14-25
+- **11-jähriger Sonnenfleckenzyklus**: Maximum und Minimum der Sonnenaktivität,
+- **27-tägige Sonnenrotation**: aktive Gebiete der Sonne kehren etwa alle 27 Tage wieder,
+- **Jahreszyklus**: Sommer und Winter (Sonnenstand, Sporadic-E im Sommer),
+- **Tageszyklus**: Tag und Nacht (D-Schicht, MUF).
 
 ::bild sonnenzyklus | Im Sonnenfleckenmaximum gehen die hohen Kurzwellenbänder weltweit.
 
@@ -26,6 +35,28 @@ du täglich im Internet.
 ## Hintergrund
 Das letzte Maximum des Sonnenfleckenzyklus 25 lag um 2024/2025; bis etwa 2030 nimmt die Aktivität ab. In einem
 Minimum gehen die oberen Bänder kaum, dafür sind 160 m und 80 m besser.
+
+## Quiz
+- Wie lange dauert ein Sonnenfleckenzyklus etwa?
+  - [x] 11 Jahre
+  - [ ] 27 Tage
+  - [ ] 1 Jahr
+  - [ ] 22 Monate
+- Auf welcher Wellenlänge wird der Solar Flux gemessen?
+  - [x] 10,7 cm
+  - [ ] 2 m
+  - [ ] 10,7 m
+  - [ ] 70 cm
+- Welche Bänder profitieren am meisten von hoher Sonnenaktivität?
+  - [x] 15 m und 10 m
+  - [ ] 160 m und 80 m
+  - [ ] 2 m und 70 cm
+  - [ ] keine
+- Warum kehren gute Bedingungen oft nach etwa 27 Tagen wieder?
+  - [x] weil sich die Sonne in rund 27 Tagen einmal dreht
+  - [ ] weil der Mond die Erde in 27 Tagen umrundet
+  - [ ] wegen der Monatswechsel
+  - [ ] wegen des 11-Jahres-Zyklus
 
 ## Zu prüfen
 - Zeitangabe zum Zyklus 25 vor Veröffentlichung aktualisieren.
