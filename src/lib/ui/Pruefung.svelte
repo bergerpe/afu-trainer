@@ -158,7 +158,7 @@
   .runde { display: grid; gap: 0.6rem; }
   .kopf { display: flex; justify-content: space-between; gap: 1rem; }
   .uhr { font-variant-numeric: tabular-nums; color: var(--accent); }
-  .uhr.knapp { color: #dc2626; }
+  .uhr.knapp { color: var(--bad); }
   .balken { height: 6px; background: var(--border); border-radius: 3px; overflow: hidden; }
   .balken i { display: block; height: 100%; background: var(--accent-line); transition: width 0.2s; }
   .aktionen {
@@ -169,7 +169,7 @@
   .breit { width: 100%; min-height: 52px; font-size: 1rem; }
   .drei { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.5rem; }
   .drei button { min-height: 56px; font-weight: 600; }
-  .falsch { border-color: color-mix(in srgb, #dc2626 50%, var(--border)); }
+  .falsch { border-color: color-mix(in srgb, var(--bad) 50%, var(--border)); }
   .teil { border-color: var(--accent-line); }
   .richtig { border-color: color-mix(in srgb, var(--ok) 60%, var(--border)); color: var(--ok); }
   .ergebnis { border-color: var(--accent-line); }
@@ -178,7 +178,7 @@
   .zeile strong { font-size: 1.2rem; }
   .gut { color: var(--ok); }
   .knapp { color: var(--accent); }
-  .ueben { color: #dc2626; }
+  .ueben { color: var(--bad); }
   h3 { font-size: 1rem; margin: 1rem 0 0.4rem; }
   .liste { margin: 0 0 1rem; padding-left: 1.1rem; display: grid; gap: 0.35rem; }
   .id { color: var(--accent); font-size: 0.85em; }

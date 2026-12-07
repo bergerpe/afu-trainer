@@ -80,6 +80,9 @@
     <p>Lernfortschritt und Einstellungen liegen <strong>nur im Browser dieses Geräts</strong>. Es gibt kein Konto und
       keinen Server, der etwas speichert; es werden keine Cookies und keine Statistikdienste verwendet.</p>
     <p>Zum Sichern oder Übertragen auf ein anderes Gerät speicherst du den Stand als Datei und lädst ihn dort wieder.</p>
+    <p class="hint">Ausgeliefert wird die App über GitHub Pages; dabei verarbeitet GitHub technisch notwendige
+      Verbindungsdaten wie die IP-Adresse. Details in der <a href="https://www.oe2pdr.org/datenschutz/" rel="noopener">Datenschutzerklärung</a>
+      und im <a href="https://www.oe2pdr.org/impressum/" rel="noopener">Impressum</a>.</p>
     <div class="knoepfe">
       <button onclick={exportieren}>Sicherung speichern</button>
       <label class="knopf">Sicherung laden<input type="file" accept=".json,application/json" onchange={importieren} /></label>
@@ -93,6 +96,9 @@
     <p>Grundlage ist der <a href="https://www.fb.gv.at/Pruefungen/fragenkataloge.html" rel="noopener">Fragenkatalog
       Amateurfunk</a> des Fernmeldebüros. Antworten und Erklärungen sind eigene Texte, die Prüfer formulieren ihre
       Fragen frei.</p>
+    <p>Die Lernkarten sind sorgfältig erstellt, aber ohne Gewähr. Karten mit dem Vermerk <em>Entwurf</em> sind noch
+      nicht fachlich gegengelesen. Verbindlich sind die geltenden Rechtsvorschriften und die Prüfer des Fernmeldebüros.
+      Fehler meldest du direkt über den Link unter jeder Karte.</p>
     <p class="hint">AFU-Trainer {__APP_VERSION__} · © 2026 Peter Berger, OE2PDR ·
       <a href="https://oe2pdr.org" rel="noopener">oe2pdr.org</a></p>
   </section>
@@ -107,7 +113,7 @@
   .knopf:hover { border-color: var(--accent-line); }
   .knopf:has(input:focus-visible) { outline: 2px solid var(--accent-line); outline-offset: 2px; }
   .knopf input { position: absolute; width: 1px; height: 1px; opacity: 0; }
-  .fehler { border-left-color: #dc2626; }
+  .fehler { border-left-color: var(--bad); }
   .loeschen { margin-top: 0.8rem; color: var(--muted); }
   fieldset { border: 0; padding: 0; margin: 0; }
   legend { margin-bottom: 0.6rem; }

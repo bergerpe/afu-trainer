@@ -45,7 +45,7 @@
   </div>
 
   {#if !fertig}
-    <div class="balken" aria-label={`Aufgabe ${nr} von ${anzahl}`}><i style:width={`${((nr - 1) / anzahl) * 100}%`}></i></div>
+    <div class="balken" role="progressbar" aria-label="Fortschritt" aria-valuemin={0} aria-valuemax={anzahl} aria-valuenow={nr - 1} aria-valuetext={`Aufgabe ${nr} von ${anzahl}`}><i style:width={`${((nr - 1) / anzahl) * 100}%`}></i></div>
     <section class="card">
       <span class="label">{nr}/{anzahl} · {aufgabe.art}</span>
       <p class="frage" class:lang={aufgabe.frage.length > 40}>{aufgabe.frage}</p>
@@ -88,9 +88,9 @@
   .option { min-height: 52px; text-align: left; line-height: 1.3; padding: 0.6em 0.9em; }
   .option:disabled { opacity: 0.45; }
   .option.ok { border-color: var(--ok); color: var(--ok); font-weight: 700; opacity: 1; }
-  .option.falsch { border-color: #dc2626; color: #dc2626; opacity: 1; }
+  .option.falsch { border-color: var(--bad); color: var(--bad); opacity: 1; }
   .rueck { margin: 0.9rem 0 0.7rem; }
-  .rueck strong { color: #dc2626; }
+  .rueck strong { color: var(--bad); }
   .rueck.gut strong { color: var(--ok); }
   .breit { width: 100%; min-height: 52px; }
   .gross { font-size: 1.3rem; margin: 0.2rem 0; }

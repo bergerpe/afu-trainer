@@ -38,7 +38,7 @@
         <circle cx="16" cy="11" r="2.2" fill="var(--accent-line)" />
       </svg>
       <div>
-        <strong>AFU-Trainer</strong>
+        <h1>AFU-Trainer</h1>
         <span class="label">{settings.begruesst ? ZIELE[settings.ziel].titel : 'Amateurfunkprüfung'}</span>
       </div>
     </div>
@@ -90,7 +90,7 @@
     padding-top: max(0.6rem, env(safe-area-inset-top));
   }
   .brand { display: flex; gap: 0.6rem; align-items: center; }
-  .brand strong { display: block; font-size: 1.1rem; line-height: 1.15; letter-spacing: 0.02em; }
+  .brand h1 { display: block; margin: 0; font-size: 1.1rem; line-height: 1.15; letter-spacing: 0.02em; }
   .brand .label { font-size: 0.66rem; letter-spacing: 0.18em; }
 
   main {

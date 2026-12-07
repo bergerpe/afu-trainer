@@ -1,6 +1,6 @@
 # Typprüfung, Tests und Build bei jedem Push und Pull Request.
-# Veröffentlichung (GitHub Pages, trainer.oe2pdr.org) kommt erst in Arbeitsschritt M5 dazu,
-# wenn der Trainer fertig ist und das Repository öffentlich wird.
+# Veröffentlichung auf GitHub Pages (trainer.oe2pdr.org, Datei public/CNAME) nur von main und nur,
+# wenn das Repository öffentlich ist – wie bei Anyway.
 name: Build
 
 on:
@@ -30,3 +30,20 @@ jobs:
       - run: npm test
       - run: npm run abdeckung
       - run: npm run build
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: dist
+
+  deploy:
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request' && !github.event.repository.private
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v5

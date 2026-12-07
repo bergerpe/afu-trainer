@@ -12,7 +12,8 @@
   --accent-soft: #fff4ec;
   --note-bg: #fff8f1;
   --note-border: #f5c9a6;
-  --ok: #16a34a;
+  --ok: #15803d;
+  --bad: #dc2626;
   --off: #9aa1ab;
   --radius: 6px;
   --mono: 'JetBrains Mono Variable', 'JetBrains Mono', ui-monospace, 'Cascadia Mono', 'DejaVu Sans Mono', monospace;
@@ -39,6 +40,8 @@
   --note-bg: #22170e;
   --note-border: #6b3a15;
   --off: #5b636e;
+  --ok: #22c55e;
+  --bad: #f87171;
 }
 
 @media (prefers-color-scheme: dark) {
@@ -56,6 +59,8 @@
     --note-bg: #22170e;
     --note-border: #6b3a15;
     --off: #5b636e;
+    --ok: #22c55e;
+    --bad: #f87171;
   }
 }
 

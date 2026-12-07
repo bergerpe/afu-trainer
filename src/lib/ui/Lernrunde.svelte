@@ -78,7 +78,7 @@
   .frage { text-align: center; }
   .drei { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.5rem; }
   .drei button { min-height: 56px; line-height: 1.2; font-weight: 600; }
-  .nicht { border-color: color-mix(in srgb, #dc2626 50%, var(--border)); }
+  .nicht { border-color: color-mix(in srgb, var(--bad) 50%, var(--border)); }
   .teil { border-color: var(--accent-line); }
   .gewusst { border-color: color-mix(in srgb, var(--ok) 60%, var(--border)); color: var(--ok); }
   @media (min-width: 900px) { .aktionen { bottom: 0; } }
