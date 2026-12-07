@@ -5,10 +5,12 @@
   import Fortschritt from './lib/ui/Fortschritt.svelte';
   import Einstellungen from './lib/ui/Einstellungen.svelte';
   import { persistSettings, settings } from './lib/settings.svelte';
+  import { persistFortschritt } from './lib/fortschritt.svelte';
   import { ZIELE } from './lib/katalog';
   import { update } from './lib/update.svelte';
 
   persistSettings();
+  persistFortschritt();
 
   type Page = 'lernen' | 'pruefung' | 'fortschritt' | 'einstellungen';
   let page = $state<Page>('lernen');

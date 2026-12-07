@@ -1,8 +1,9 @@
 <script lang="ts">
   // Lernstand als S-Meter: 0 … 1 wird auf S0 … S9 abgebildet, ab 1 (alles sicher) „S9+“.
-  let { wert, titel }: { wert: number; titel: string } = $props();
+  let { wert, titel, info = '' }: { wert: number; titel: string; info?: string } = $props();
   const v = $derived(Math.max(0, Math.min(1, wert)));
-  const s = $derived(v >= 1 ? 'S9+' : `S${Math.floor(v * 9)}`);
+  // Jeder Fortschritt zeigt mindestens S1 – passend zum ersten leuchtenden Segment
+  const s = $derived(v >= 1 ? 'S9+' : v > 0 ? `S${Math.max(1, Math.floor(v * 9))}` : 'S0');
   const segmente = 10;
 </script>
 
@@ -14,6 +15,7 @@
     {/each}
   </div>
   <div class="skala label"><span>1</span><span>3</span><span>5</span><span>7</span><span>9</span><span>+</span></div>
+  {#if info}<span class="info">{info}</span>{/if}
 </div>
 
 <style>
@@ -25,4 +27,5 @@
   .balken i.an { background: var(--accent-line); }
   .balken i.plus.an { background: var(--accent); }
   .skala { display: flex; justify-content: space-between; font-size: 0.65rem; }
+  .info { font-size: 0.78rem; color: var(--muted); }
 </style>

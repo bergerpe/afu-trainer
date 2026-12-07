@@ -30,7 +30,8 @@ export function kopfdaten(text) {
     const k = z.match(/^(\w+):\s*(.*?)\s*(#.*)?$/);
     if (!k) continue;
     const v = k[2];
-    d[k[1]] = v.startsWith('[') ? v.slice(1, -1).split(',').map((s) => s.trim()).filter(Boolean) : v;
+    // Liste: Komma + Leerzeichen trennt, „7,6 MHz“ bleibt ganz (gleiche Regel wie src/lib/karten.ts)
+    d[k[1]] = v.startsWith('[') ? v.slice(1, -1).split(/,\s+/).map((s) => s.trim()).filter(Boolean) : v;
   }
   return d;
 }

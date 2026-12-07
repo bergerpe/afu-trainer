@@ -2,6 +2,35 @@
   import ZielWahl from './ZielWahl.svelte';
   import { settings, type Theme } from '../settings.svelte';
   import { clearAll } from '../storage';
+  import { leseSicherung, sicherung, uebernehme } from '../fortschritt.svelte';
+
+  let meldung = $state<{ text: string; fehler?: boolean } | null>(null);
+
+  function exportieren() {
+    const blob = new Blob([JSON.stringify(sicherung(), null, 1)], { type: 'application/json' });
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(blob);
+    a.download = `afu-trainer-sicherung-${new Date().toISOString().slice(0, 10)}.json`;
+    a.click();
+    setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+    meldung = { text: 'Sicherung gespeichert. Auf dem anderen Gerät hier „Sicherung laden“ wählen.' };
+  }
+
+  async function importieren(e: Event) {
+    const input = e.currentTarget as HTMLInputElement;
+    const datei = input.files?.[0];
+    input.value = '';
+    if (!datei) return;
+    try {
+      const s = leseSicherung(await datei.text());
+      const n = Object.keys(s.stand).length;
+      if (!confirm(`Sicherung vom ${s.exportiert.slice(0, 10) || 'unbekannten Datum'} mit ${n} gelernten Karten laden? Der Stand auf diesem Gerät wird ersetzt.`)) return;
+      uebernehme(s);
+      meldung = { text: `Sicherung geladen: ${n} Karten.` };
+    } catch (err) {
+      meldung = { text: (err as Error).message, fehler: true };
+    }
+  }
 
   const themes: { id: Theme; titel: string }[] = [
     { id: 'light', titel: 'Hell' },
@@ -36,8 +65,13 @@
     <h2>Deine Daten</h2>
     <p>Lernfortschritt und Einstellungen liegen <strong>nur im Browser dieses Geräts</strong>. Es gibt kein Konto und
       keinen Server, der etwas speichert; es werden keine Cookies und keine Statistikdienste verwendet.</p>
-    <p class="hint">Sichern und auf ein anderes Gerät übertragen: kommt in Arbeitsschritt M2.</p>
-    <button onclick={allesLoeschen}>Alles auf diesem Gerät löschen</button>
+    <p>Zum Sichern oder Übertragen auf ein anderes Gerät speicherst du den Stand als Datei und lädst ihn dort wieder.</p>
+    <div class="knoepfe">
+      <button onclick={exportieren}>Sicherung speichern</button>
+      <label class="knopf">Sicherung laden<input type="file" accept=".json,application/json" onchange={importieren} /></label>
+    </div>
+    {#if meldung}<p class="note" class:fehler={meldung.fehler} role="status">{meldung.text}</p>{/if}
+    <button class="loeschen" onclick={allesLoeschen}>Alles auf diesem Gerät löschen</button>
   </section>
 
   <section class="card">
@@ -51,6 +85,16 @@
 </div>
 
 <style>
+  .knoepfe { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 0.6rem; }
+  .knopf {
+    display: inline-flex; align-items: center; min-height: 44px; padding: 0.45em 1em; cursor: pointer;
+    border: 1px solid var(--border); border-radius: var(--radius); background: var(--bg);
+  }
+  .knopf:hover { border-color: var(--accent-line); }
+  .knopf:has(input:focus-visible) { outline: 2px solid var(--accent-line); outline-offset: 2px; }
+  .knopf input { position: absolute; width: 1px; height: 1px; opacity: 0; }
+  .fehler { border-left-color: #dc2626; }
+  .loeschen { margin-top: 0.8rem; color: var(--muted); }
   fieldset { border: 0; padding: 0; margin: 0; }
   legend { margin-bottom: 0.6rem; }
   .seg { display: grid; grid-template-columns: repeat(3, 1fr); border: 1px solid var(--border); border-radius: var(--radius); overflow: hidden; }
