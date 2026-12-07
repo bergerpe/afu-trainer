@@ -1,0 +1,26 @@
+---
+id: lesbarkeit
+katalog: [B14-68]
+gegenstand: betrieb
+thema: betriebstechnik
+kernbegriffe: [schwaches Signal, Rauschen, Fading, QRM, QRN, Übermodulation, Splatter, Brumm, falsche Frequenz, Empfängerübersteuerung, schlechtes Mikrofon, zu schnelles Sprechen]
+quelle: Betriebstechnik
+status: entwurf
+---
+## Prüfungsantwort
+Die **Lesbarkeit** verschlechtert sich durch:
+- **Ausbreitung**: zu **schwaches** Signal, **Fading** (QSB), **Rauschen**
+- **Störungen**: **QRM** (andere Stationen, Geräte), **QRN** (atmosphärisch, Gewitter)
+- **Sender**: **Übermodulation**/Splatter, **Brumm**, schlechtes oder falsch eingestelltes **Mikrofon**, zu viel
+  **Kompression**, **Frequenzabweichung** (SSB nicht genau abgestimmt), zu geringer **FM-Hub**
+- **Empfänger**: falsche **Abstimmung**, falsches **Seitenband**, **Übersteuerung** durch starke Nachbarsignale,
+  zu breites oder zu schmales Filter
+- **Bediener**: zu **schnelles** oder undeutliches Sprechen, Nebengeräusche
+
+## Wozu?
+Der R-Wert im RST-Rapport sagt der Gegenstation genau das. Wer die Ursachen kennt, kann gezielt helfen: „Dein Signal
+ist laut, aber verzerrt – nimm bitte die Mikrofonverstärkung zurück.“
+
+## Hintergrund
+Viele Probleme lassen sich am Empfänger lösen: Filter verengen, Rauschunterdrückung, Abschwächer gegen
+Übersteuerung, Antenne drehen. Am Sender hilft eine Aufnahme der eigenen Aussendung über einen zweiten Empfänger.

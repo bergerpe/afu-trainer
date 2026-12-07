@@ -3,6 +3,12 @@
 Automatisch erzeugt mit `npm run pruefliste` aus den Abschnitten „Zu prüfen“ der Lernkarten.
 Allgemeine Fragen, die keine einzelne Karte betreffen: `docs/offene-fragen.md`.
 
+## atv-sstv (B3-34, B14-64, B14-67)
+
+Datei: `inhalte/betrieb/atv-sstv.md`
+
+- B3-34: Ist analoges ATV auf 70 cm in Österreich noch üblich, und gibt es empfohlene Frequenzen (früher 434,25 MHz)?
+
 ## buchstabieralphabet (B3-13, B14-51)
 
 Datei: `inhalte/betrieb/buchstabieralphabet.md`
@@ -14,6 +20,12 @@ Datei: `inhalte/betrieb/buchstabieralphabet.md`
 Datei: `inhalte/betrieb/frequenzablage.md`
 
 - 70-cm-Ablage in Österreich 7,6 MHz – gilt das für alle Relais, oder gibt es Ausnahmen?
+
+## notfunk (B3-08, B14-33, B14-34, B14-35, B14-47)
+
+Datei: `inhalte/betrieb/notfunk.md`
+
+- B14-35: Erwarten Prüfer die Frequenzliste aus § 21 AFV oder die IARU-Notfunk-Aktivitätsfrequenzen?
 
 ## q-gruppen (B3-27, B3-28, B3-29, B14-03, B14-04)
 
@@ -28,14 +40,29 @@ Datei: `inhalte/betrieb/rst.md`
 
 - S9-Bezugswerte (50 µV KW, 5 µV UKW) als Hintergrund richtig und nötig?
 
-## rufzeichen (B3-03, B3-04, B14-50, B14-55)
+## rufzeichen (B3-03, B3-04, B14-50, B14-53, B14-55)
 
 Datei: `inhalte/betrieb/rufzeichen.md`
 
-- Welche Rufzeichenzusätze sind nach AFV zulässig (/p, /m, /am, /mm)?
-- B14-53 nennt „/1“: Zusatz für Betrieb in einem anderen Bundesland – Regel und Beispiel ergänzen.
-- Gibt es einen eigenen Rufzeichenaufbau für Klasse 3 (früher eigene Suffixbereiche)?
-- OE0 (z. B. Sonderrufzeichen) erwähnen?
+- Gibt es für Klasse-3- und Klasse-4-Rufzeichen eigene Suffixbereiche? Die AFV nennt keine.
+
+## selbstbau (B3-37, B14-73)
+
+Datei: `inhalte/betrieb/selbstbau.md`
+
+- Gilt die Einschränkung auch für Bausätze kommerzieller Hersteller und für Endstufen?
+
+## sonnenaktivitaet (B14-24, B14-25)
+
+Datei: `inhalte/betrieb/sonnenaktivitaet.md`
+
+- Zeitangabe zum Zyklus 25 vor Veröffentlichung aktualisieren.
+
+## standortangabe (B3-36, B14-70)
+
+Datei: `inhalte/betrieb/standortangabe.md`
+
+- Beispiel-Locator JN67MT (Stadt Salzburg) nachrechnen lassen.
 
 ## cept-lizenz (R-38, R-39, R-60)
 
