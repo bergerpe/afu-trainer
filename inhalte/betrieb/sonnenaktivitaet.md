@@ -17,6 +17,8 @@ status: entwurf
 **Zyklen**: der **11-Jahres-Sonnenfleckenzyklus**, die **27-tägige Sonnenrotation** (aktive Gebiete kehren wieder),
 der **Jahreszyklus** (Sommer/Winter) und der **Tageszyklus** (Tag/Nacht).
 
+::bild sonnenzyklus | Im Sonnenfleckenmaximum gehen die hohen Kurzwellenbänder weltweit.
+
 ## Wozu?
 Bei einem Solar Flux über 150 lohnt es sich, auf 10 m zu rufen; bei 70 bleibt das Band meist leer. Die Werte findest
 du täglich im Internet.

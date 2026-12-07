@@ -13,6 +13,8 @@ Bei **Annäherung** ist die empfangene Frequenz **höher**, bei **Entfernung tie
 Im Amateurfunk betrifft das vor allem den **Satellitenfunk** (niedrig fliegende Satelliten, ISS): Die Frequenz
 muss während des Überflugs **laufend nachgestimmt** werden.
 
+::bild doppler | Bei Annäherung höher, bei Entfernung tiefer – am stärksten ändert sich die Frequenz, wenn der Satellit am höchsten steht.
+
 ## Wozu?
 Ein Satellit auf 70 cm „wandert“ bei einem Überflug um rund ±10 kHz. Ohne Nachstimmen verlierst du das Signal –
 Programme wie gpredict steuern das Funkgerät automatisch.

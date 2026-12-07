@@ -26,3 +26,6 @@ z. B. auf 144,800 MHz) weiter.
 ## Hintergrund
 Weil alle Stationen auf einer Frequenz senden, hört jede vorher, ob der Kanal frei ist (CSMA). Mehrere
 Verbindungen teilen sich so eine Frequenz – aber je mehr Stationen, desto langsamer.
+
+::bild paket | Die Prüfsumme verrät Übertragungsfehler – das Paket wird dann neu gesendet.
+

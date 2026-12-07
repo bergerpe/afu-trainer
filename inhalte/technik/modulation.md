@@ -14,6 +14,8 @@ indem man eine ihrer Eigenschaften verändert: die **Amplitude** (AM, SSB), die 
 **Analog** heißt: Das Signal kann jeden Wert annehmen (z. B. Sprache bei FM). **Digital** heißt: Es werden nur
 wenige feste Zustände übertragen, die Bits darstellen (z. B. DMR, FT8, Packet Radio).
 
+::bild modulation-zeit | Dieselbe Nachricht (oben) auf zwei Arten aufgeprägt: bei AM in der Höhe, bei FM in der Dichte der Schwingungen.
+
 ## Wozu?
 Sprache selbst lässt sich nicht abstrahlen – Antennen für Tonfrequenzen müssten kilometerlang sein, und alle
 Sender lägen auf denselben Frequenzen. Erst die Modulation auf verschiedene Träger macht Funk möglich.

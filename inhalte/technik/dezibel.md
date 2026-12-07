@@ -17,6 +17,8 @@ Für Leistungen gilt:
 Negative Werte bedeuten eine Verringerung (−3 dB = halbe Leistung). Gewinne und Verluste in dB werden einfach
 **addiert**.
 
+::bild dezibel | Mit diesen fünf Zeilen lässt sich fast jede Prüfungsrechnung im Kopf lösen.
+
 ## Wozu?
 Antennengewinn, Kabeldämpfung, Verstärkung und S-Meter – alles wird in dB angegeben. Statt zu multiplizieren,
 rechnest du in dB einfach plus und minus: Sender + Antennengewinn − Kabeldämpfung.

@@ -30,3 +30,6 @@ höflicher, kurzer Betrieb fällt auf, schlechter auch.
 Relais dürfen nur Vereine und im öffentlichen Interesse tätige Organisationen betreiben. Der Sender muss sich bei
 einer Empfangspause innerhalb von **zehn Sekunden abschalten**. Die Strahlungsleistung ist begrenzt (2 m: 15 W ERP,
 70 cm: 50 W ERP). Rufzeichen von Relais und Baken tragen ein **X** (z. B. OE2XAA).
+
+::bild frequenzablage | Beim Relais sendest du auf der Eingabe und hörst auf der Ausgabe.
+

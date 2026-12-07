@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 226" role="img" aria-labelledby="t-trafo">
+  <title id="t-trafo">Transformator: zwei Spulen auf einem gemeinsamen Kern. Links N1 Windungen mit der Spannung U1, rechts N2 Windungen mit U2. Die Spannungen verhalten sich wie die Windungszahlen, die Impedanz mit dem Quadrat des Verhältnisses.</title>
+  <rect class="flaeche" x="104" y="30" width="92" height="120" rx="4"/>
+  <rect class="hg" x="124" y="50" width="52" height="80"/>
+  <g class="akzent">
+    <path d="M60,46 H104 M60,134 H104"/>
+    <path d="M104,52 h-12 a6,6 0 0 0 0,12 h12 M104,68 h-12 a6,6 0 0 0 0,12 h12 M104,84 h-12 a6,6 0 0 0 0,12 h12 M104,100 h-12 a6,6 0 0 0 0,12 h12"/>
+  </g>
+  <g class="ok">
+    <path d="M196,46 H240 M196,134 H240"/>
+    <path d="M196,64 h12 a6,6 0 0 1 0,12 h-12 M196,104 h12 a6,6 0 0 1 0,12 h-12"/>
+  </g>
+  <text x="56" y="96" text-anchor="end" class="a">U1</text>
+  <text x="244" y="96" class="ok-t">U2</text>
+  <text x="60" y="170" text-anchor="middle" class="klein">N1 = 4</text>
+  <text x="240" y="170" text-anchor="middle" class="klein">N2 = 2</text>
+  <text x="150" y="196" text-anchor="middle" class="fett">U1 / U2 = N1 / N2</text>
+  <text x="150" y="218" text-anchor="middle" class="klein">Impedanz: (N1/N2)²</text>
+</svg>

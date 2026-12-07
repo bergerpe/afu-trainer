@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 210" role="img" aria-labelledby="t-eme">
+  <title id="t-eme">EME, Erde–Mond–Erde: Das Signal läuft von der Erde zum Mond, wird dort reflektiert und kommt nach etwa 2,5 Sekunden sehr schwach zurück. Man braucht große Richtantennen, die dem Mond folgen.</title>
+  <circle cx="50" cy="150" r="44" class="flaeche"/>
+  <text x="50" y="155" text-anchor="middle" class="fett">Erde</text>
+  <circle cx="256" cy="46" r="22" class="flaeche-a"/>
+  <text x="256" y="90" text-anchor="middle" class="fett">Mond</text>
+  <path class="akzent" d="M80,118 L236,58"/>
+  <path class="ok" stroke-dasharray="6 4" d="M236,64 L86,128"/>
+  <text x="120" y="70" class="a">hin</text>
+  <text x="150" y="132" class="ok-t">zurück, schwach</text>
+  <text x="290" y="174" text-anchor="end">≈ 2,5 s</text>
+  <text x="290" y="196" text-anchor="end" class="klein">große Richtantenne</text>
+</svg>

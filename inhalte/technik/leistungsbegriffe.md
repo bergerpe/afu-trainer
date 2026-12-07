@@ -24,3 +24,6 @@ Wattmeter (mittlere Leistung) weniger an, als der Sender in den Spitzen tatsäch
 Die VO Funk unterscheidet **Spitzenleistung**, **mittlere Leistung** (über längere Zeit gemittelt) und
 **Trägerleistung** (ohne Modulation). Bei SSB gibt es ohne Sprache gar keinen Träger – nur die Spitzenleistung
 beschreibt den Sender sinnvoll.
+
+::bild pep | Bei SSB liegt die mittlere Leistung weit unter der Spitzenleistung.
+

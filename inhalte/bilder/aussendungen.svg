@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 220" role="img" aria-labelledby="t-aus">
+  <title id="t-aus">Spektrum eines Senders: In der Mitte die notwendige Bandbreite mit der Nachricht. Gleich daneben Außerbandaussendungen, etwa Splatter durch Übermodulation. Weiter weg Nebenaussendungen wie die Oberwelle bei der doppelten Frequenz. Alles außerhalb der notwendigen Bandbreite ist unerwünscht.</title>
+  <line class="linie" x1="10" y1="150" x2="290" y2="150"/>
+  <path class="flaeche-a" d="M70,150 L70,50 L120,50 L120,150 Z"/>
+  <path class="rot" d="M40,150 C52,140 60,118 70,110 M120,110 C130,118 138,140 150,150"/>
+  <line class="rot" x1="240" y1="150" x2="240" y2="116" stroke-width="4"/>
+  <text x="95" y="40" text-anchor="middle" class="a">notwendig</text>
+  <text x="95" y="174" text-anchor="middle" class="klein">f</text>
+  <text x="240" y="174" text-anchor="middle" class="klein">2f</text>
+  <text x="152" y="138" class="rot-t">Splatter</text>
+  <text x="240" y="86" text-anchor="middle" class="rot-t">Ober-</text>
+  <text x="240" y="104" text-anchor="middle" class="rot-t">welle</text>
+  <text x="150" y="204" text-anchor="middle" class="klein">außerhalb = unerwünscht</text>
+  </svg>

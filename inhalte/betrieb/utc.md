@@ -13,6 +13,8 @@ QSL-Karten und bei Verabredungen.
 In Österreich gilt: **MEZ (Winterzeit) = UTC + 1 Stunde**, **MESZ (Sommerzeit) = UTC + 2 Stunden**.
 Beispiel: 14:00 Uhr Sommerzeit = 12:00 UTC.
 
+::bild utc | Im Log und auf der QSL-Karte steht immer UTC.
+
 ## Wozu?
 Wenn du mit Japan um „20 Uhr“ verabredest, weiß keiner, welche 20 Uhr gemeint ist. Mit UTC gibt es nur eine Zeit.
 

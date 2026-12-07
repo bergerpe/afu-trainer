@@ -14,6 +14,8 @@ Die **Verlustleistung** ist die Differenz zwischen **aufgenommener** und **abgeg
 **Wärme** umgewandelt.
 Das Verhältnis ist der **Wirkungsgrad**: η = Ausgangsleistung / aufgenommene Leistung.
 
+::bild wirkungsgrad | Was nicht als HF herauskommt, wird zu Wärme – deshalb brauchen Endstufen Kühlkörper.
+
 ## Wozu?
 Ein 100-W-Kurzwellengerät nimmt beim Senden rund 200 W auf – die Hälfte wird zu Wärme. Deshalb Lüftungsschlitze
 frei halten, bei Dauerbetrieb (FT8, Digimodes) die Leistung reduzieren und das Netzteil ausreichend dimensionieren.

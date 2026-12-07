@@ -31,3 +31,6 @@ weiß, warum, nutzt die Chance – und stört nicht unbeabsichtigt fremde Relais
 ## Hintergrund
 Inversionen erkennt man an Hochnebel und Dunst in Tälern. Ausbreitungsvorhersagen für Tropo (z. B. die Karten von
 F5LEN/Hepburn) zeigen sie Tage im Voraus.
+
+::bild duct | Bei Hochdruckwetter wirkt die Inversion wie ein Kanal für UKW.
+

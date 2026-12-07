@@ -25,3 +25,6 @@ Weil die Information in der Frequenz steckt, kann der Empfänger die Amplitude e
 Störungen abschneiden. FM zeigt den **Capture-Effekt**: Von zwei Stationen auf derselben Frequenz setzt sich die
 stärkere fast vollständig durch – angenehm, solange man die stärkere hören will.
 Lautstärke wird bei FM in **Hub** übersetzt, nicht in Leistung: Ein FM-Sender sendet immer mit voller Leistung.
+
+::bild modulation-zeit | Bei FM bleibt die Höhe gleich – deshalb stören Amplitudenstörungen kaum.
+

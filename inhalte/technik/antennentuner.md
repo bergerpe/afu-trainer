@@ -13,6 +13,8 @@ Sender und Antenne. Er **transformiert die Impedanz** der Antennenanlage auf die
 Sender ein **gutes SWR „sieht“** und seine volle Leistung abgeben kann.
 Er macht die **Antenne selbst nicht besser**: Das SWR auf der Leitung zwischen Tuner und Antenne bleibt.
 
+::bild antennentuner | Der Tuner passt nur für den Sender an – zwischen Tuner und Antenne bleibt das SWR, wie es ist.
+
 ## Wozu?
 Mit einem Tuner kannst du einen Draht auf mehreren Bändern betreiben. Viele Geräte haben einen automatischen
 Tuner eingebaut – er gleicht aber meist nur leichte Fehlanpassungen aus (bis SWR etwa 3).

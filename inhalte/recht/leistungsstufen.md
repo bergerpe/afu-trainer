@@ -21,6 +21,8 @@ Eine Überschreitung um **bis zu 20 %** gilt als Messabweichung. **Klasse 3 und 
 - **Stufe D**: nur für **Amateurfunkvereine** und **im öffentlichen Interesse tätige Organisationen**; kann von einem
   **Probebetrieb** (befristet auf **sechs Monate**) abhängig gemacht werden.
 
+::bild leistungsstufen | Die Balken sind maßstäblich: Stufe D ist zehnmal so viel wie Stufe A.
+
 ## Wozu?
 Für dich als Klasse 3/4 heißt das: 100 W PEP sind das Maximum – das reicht mit einer guten Antenne für die ganze Welt.
 

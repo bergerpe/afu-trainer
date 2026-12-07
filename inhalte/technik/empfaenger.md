@@ -15,6 +15,8 @@ Beim heute üblichen **Überlagerungsempfänger** liegen dazwischen **Mischer**,
 Wichtige Eigenschaften: **Empfindlichkeit** (schwache Signale hören) und **Trennschärfe/Selektivität** (nur die
 gewünschte Station hören).
 
+::bild superhet | So ist ein Überlagerungsempfänger aufgebaut – fast jedes heutige Gerät.
+
 ## Wozu?
 Die Kette erklärt typische Fehler: Rauschen ohne Signal → Antenne oder Vorstufe; Signal da, aber unverständlich →
 falsche Betriebsart am Demodulator; leise → NF-Teil oder Lautstärke.

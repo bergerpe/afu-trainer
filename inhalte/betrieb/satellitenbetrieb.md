@@ -18,6 +18,8 @@ status: entwurf
 - **QO-100**: **geostationärer** Satellit, Uplink 2,4 GHz, Downlink 10,489 GHz – rund um die Uhr erreichbar (mit
   Klasse 3/4 aber nicht nutzbar, weil die Frequenzen außerhalb dieser Bänder liegen).
 
+::bild satellit | Der Satellit setzt vom Uplink auf den Downlink um – wie ein Relais im Orbit.
+
 ## Wozu?
 Ein Handfunkgerät und eine kleine Handantenne reichen für die ersten Verbindungen über FM-Satelliten – mit
 Klasse 3 auf 2 m und 70 cm.

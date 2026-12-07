@@ -15,6 +15,8 @@ Kenngrößen: Frequenzbereich, Gewinn, SWR, Bandbreite, Belastbarkeit.
 **Montageort**: möglichst **hoch und mittig auf dem Dach** (gutes Gegengewicht, Abstand zu Personen);
 Befestigung mit Magnetfuß, Klemm- oder Bohrfuß – **sicher befestigt**.
 
+::bild mobilantenne | Mittig auf dem Dach hat die Antenne das beste Gegengewicht.
+
 ## Wozu?
 Eine Antenne in Dachmitte strahlt gleichmäßig rundum und hält die Strahlung von den Insassen fern. Eine schlecht
 befestigte Antenne kann sich während der Fahrt lösen.

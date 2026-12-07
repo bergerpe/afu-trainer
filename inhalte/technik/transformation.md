@@ -13,6 +13,8 @@ einem **Transformator** (zwei gekoppelte Spulen). Das **Windungsverhältnis** be
 U₁/U₂ = N₁/N₂. Die **Impedanz** wird mit dem **Quadrat** des Windungsverhältnisses übersetzt.
 Funktioniert nur mit **Wechselspannung**.
 
+::bild trafo | Doppelt so viele Windungen links wie rechts: rechts kommt die halbe Spannung heraus.
+
 ## Wozu?
 Im Netzteil setzt ein Transformator 230 V auf eine niedrige Spannung herab. In der Antennentechnik passt ein
 **Übertrager/Balun** Impedanzen an – zum Beispiel eine Antenne mit 200 Ω an ein 50-Ω-Kabel (Verhältnis 4:1,

@@ -27,3 +27,6 @@ Ob CW, SSB, FM, FT8 oder DMR – du darfst alles ausprobieren, solange die Bandb
 Früher waren Sendearten einzeln aufgezählt; heute regelt nur noch die Bandbreite. Die Leistungsstufen B (200 W),
 C (400 W) und D (1000 W) gibt es nur für Klasse 1; Klasse 3 und 4 dürfen außerdem nur kommerziell gefertigte,
 unveränderte Sender verwenden.
+
+::bild pep | Die Leistungsgrenze gilt für die Spitzenleistung (PEP).
+

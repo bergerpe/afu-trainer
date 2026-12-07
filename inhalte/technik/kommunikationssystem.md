@@ -13,6 +13,8 @@ Ein **Kommunikationssystem** besteht aus:
 **moduliert** damit eine Trägerschwingung) → **Übertragungsweg** (die Funkstrecke, auf der **Störungen** und
 Dämpfung dazukommen) → **Empfänger** (filtert, verstärkt, **demoduliert**) → **Nachrichtensenke** (z. B. das Ohr).
 
+::bild kommunikation | Auf der Funkstrecke kommen Störungen und Dämpfung dazu – dagegen helfen gute Antennen und Empfänger.
+
 ## Wozu?
 Dieses Schema hilft bei jeder Fehlersuche: Liegt das Problem beim Sender, auf dem Weg (Ausbreitung, Störungen)
 oder beim Empfänger? Und es erklärt, warum ein Rapport wie „59“ etwas über die ganze Kette aussagt.

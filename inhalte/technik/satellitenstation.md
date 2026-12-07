@@ -24,3 +24,6 @@ Handyagi – sobald du weißt, wann der Satellit über den Horizont kommt.
 Niedrig fliegende Satelliten (LEO) sind nur etwa 10–15 Minuten je Überflug sichtbar. Weil sie sich drehen, wechselt
 die Polarisation ständig – deshalb zirkular polarisierte Antennen. Wer im Vollduplex seinen eigenen Downlink hört,
 kann seine Frequenz und Aussteuerung kontrollieren.
+
+::bild satellit | Uplink und Downlink liegen meist in verschiedenen Bändern – so kann man den eigenen Downlink mithören.
+

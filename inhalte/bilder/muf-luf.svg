@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 244" role="img" aria-labelledby="t-muf">
+  <title id="t-muf">Brauchbares Frequenzfenster auf Kurzwelle für eine bestimmte Strecke und Zeit: Über der MUF geht die Welle durch die Ionosphäre hindurch. Unter der LUF wird sie zu stark gedämpft. Dazwischen ist Funkverkehr möglich, am besten knapp unter der MUF.</title>
+  <line class="linie" x1="60" y1="230" x2="60" y2="14"/>
+  <text x="54" y="24" text-anchor="end" class="klein">f</text>
+  <rect class="flaeche" x="66" y="14" width="224" height="50" rx="4"/>
+  <text x="178" y="36" text-anchor="middle">geht durch</text>
+  <text x="178" y="54" text-anchor="middle" class="klein">Ionosphäre</text>
+  <line class="rot" x1="60" y1="66" x2="290" y2="66"/>
+  <text x="54" y="71" text-anchor="end" class="rot-t">MUF</text>
+  <rect class="flaeche-a" x="66" y="70" width="224" height="100" rx="4"/>
+  <text x="178" y="98" text-anchor="middle" class="ok-t">knapp darunter:</text>
+  <text x="178" y="116" text-anchor="middle" class="ok-t">am besten</text>
+  <text x="178" y="152" text-anchor="middle" class="fett">brauchbar</text>
+  <line class="rot" x1="60" y1="174" x2="290" y2="174"/>
+  <text x="54" y="179" text-anchor="end" class="rot-t">LUF</text>
+  <rect class="flaeche" x="66" y="178" width="224" height="50" rx="4"/>
+  <text x="178" y="200" text-anchor="middle">zu stark</text>
+  <text x="178" y="218" text-anchor="middle" class="klein">gedämpft (D)</text>
+</svg>

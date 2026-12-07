@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 166" role="img" aria-labelledby="t-utc">
+  <title id="t-utc">Umrechnung in Österreich: Im Winter gilt MEZ gleich UTC plus 1 Stunde, im Sommer MESZ gleich UTC plus 2 Stunden. Beispiel: 12:00 UTC sind im Winter 13:00 und im Sommer 14:00 Uhr.</title>
+  <rect class="flaeche-a" x="10" y="10" width="280" height="44" rx="4"/>
+  <text x="24" y="38" class="a">UTC</text>
+  <text x="280" y="40" text-anchor="end" class="fett gross">12:00</text>
+  <rect class="flaeche" x="10" y="62" width="280" height="44" rx="4"/>
+  <text x="24" y="82">MEZ</text>
+  <text x="24" y="98" class="klein">Winter, +1</text>
+  <text x="280" y="92" text-anchor="end" class="gross">13:00</text>
+  <rect class="flaeche" x="10" y="114" width="280" height="44" rx="4"/>
+  <text x="24" y="134">MESZ</text>
+  <text x="24" y="150" class="klein">Sommer, +2</text>
+  <text x="280" y="144" text-anchor="end" class="gross">14:00</text>
+</svg>

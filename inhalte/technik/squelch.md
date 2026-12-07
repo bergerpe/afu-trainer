@@ -12,6 +12,8 @@ Der **Squelch** ist die **Rauschsperre** des Empfängers. Er schaltet den Lautsp
 Signal empfangen wird, und öffnet erst, wenn ein Signal eine einstellbare **Schwelle** überschreitet. So hört
 man nicht ständig das **Rauschen**, sondern nur die Aussendungen.
 
+::bild squelch | Die Schwelle so einstellen, dass das Rauschen gerade verstummt – dann öffnet auch ein schwaches Signal.
+
 ## Wozu?
 Ohne Squelch würde ein FM-Funkgerät im Standby dauernd laut rauschen. Stellst du die Schwelle zu hoch ein,
 überhörst du aber schwache Stationen – deshalb öffnet man den Squelch, wenn man auf leise Signale wartet.

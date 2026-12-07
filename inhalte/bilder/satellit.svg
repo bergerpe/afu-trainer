@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 236" role="img" aria-labelledby="t-sat">
+  <title id="t-sat">Satellitenverbindung: Die Bodenstation sendet im Uplink, zum Beispiel auf 2 Meter, zum Satelliten. Der Satellit setzt das Signal um und sendet es im Downlink, zum Beispiel auf 70 Zentimeter, zurück zur Erde. Man hört dabei den eigenen Downlink mit.</title>
+  <defs>
+    <marker id="sat-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" class="akzent-f"/></marker>
+    <marker id="sat-o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" class="ok-f"/></marker>
+  </defs>
+  <rect class="flaeche-a" x="136" y="22" width="28" height="22" rx="3"/>
+  <rect class="flaeche" x="96" y="27" width="36" height="12"/><rect class="flaeche" x="168" y="27" width="36" height="12"/>
+  <text x="150" y="16" text-anchor="middle" class="klein">Satellit</text>
+  <path class="flaeche" d="M0,200 Q150,170 300,200 L300,236 L0,236 Z"/>
+  <path class="linie" d="M60,190 L60,166 M48,166 L60,178 L72,166"/>
+  <path class="linie" d="M240,190 L240,166 M228,166 L240,178 L252,166"/>
+  <line class="akzent" x1="66" y1="160" x2="134" y2="52" marker-end="url(#sat-a)"/>
+  <line class="ok" x1="166" y1="52" x2="234" y2="160" marker-end="url(#sat-o)"/>
+  <text x="6" y="62" class="a">Uplink</text>
+  <text x="6" y="80" class="klein">z. B. 2 m</text>
+  <text x="294" y="62" text-anchor="end" class="ok-t">Downlink</text>
+  <text x="294" y="80" text-anchor="end" class="klein">z. B. 70 cm</text>
+  <text x="150" y="226" text-anchor="middle" class="klein">Doppler nachstimmen</text>
+</svg>

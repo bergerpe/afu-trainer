@@ -20,6 +20,8 @@ mehr als jede Leistungserhöhung.
 **Empfängerempfindlichkeit**, **Betriebsart** (CW/SSB weiter als FM) und **Ausbreitungsbedingungen** (Inversion,
 Überreichweiten). 70 cm wird durch Hindernisse und Bewuchs **stärker gedämpft** als 2 m.
 
+::bild fresnel | Freie Sicht reicht nicht: Auch die Fresnelzone sollte frei sein.
+
 ## Wozu?
 Ein Handfunkgerät auf dem Gipfel erreicht mehr als eine Feststation im Tal. Vor einer Bergtour mit Funk lohnt ein
 Blick auf das Geländeprofil.

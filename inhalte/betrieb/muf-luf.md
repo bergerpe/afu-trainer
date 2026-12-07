@@ -19,6 +19,8 @@ status: entwurf
 F2 bis etwa **4000 km**), dem **Abstrahlwinkel** der Antenne (flach = weit), der **Zahl der Sprünge** (jeder kostet
 Dämpfung), der **Frequenz relativ zu MUF/LUF**, Leistung, Antennengewinn und Störpegel.
 
+::bild muf-luf | Das Fenster zwischen LUF und MUF wandert mit Tageszeit, Jahreszeit und Sonnenaktivität.
+
 ## Wozu?
 Liegt die MUF nach Nordamerika heute bei 18 MHz, ist 10 m für diese Strecke tot und 17 m das beste Band.
 Ausbreitungsvorhersagen geben genau diese Werte an.

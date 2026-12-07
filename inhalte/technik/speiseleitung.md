@@ -16,6 +16,8 @@ Kenngrößen:
 - **Belastbarkeit** (höchste Leistung)
 - **Verkürzungsfaktor** (Wellen sind im Kabel langsamer als im freien Raum, z. B. 0,66)
 
+::bild speiseleitung | Im Querschnitt: Koax mit Innenleiter und Schirm, Zweidrahtleitung mit zwei gleichen Leitern.
+
 ## Wozu?
 Ein dünnes Kabel, das auf Kurzwelle kaum dämpft, kann auf 70 cm die Hälfte deiner Leistung verheizen. Für UKW
 gilt: Kabel kurz halten und hochwertiges, dickes Koax nehmen.

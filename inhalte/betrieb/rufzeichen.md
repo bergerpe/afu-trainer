@@ -19,6 +19,8 @@ oder **/M** (mobil) bzw. **/P** (portabel); **/MM** auf einem Seeschiff außerha
 Das Rufzeichen ist **zu Beginn, vor dem Ende und wiederholt** während der Verbindung **vollständig** zu senden,
 bei längeren Aussendungen **mindestens alle zehn Minuten**.
 
+::bild rufzeichen | Die Ziffer zeigt das Bundesland des festen Standorts.
+
 ## Wozu?
 Das Rufzeichen ist deine Identität am Funk. Am Rufzeichen erkennst du sofort, woher eine Station kommt – und andere
 erkennen es an deinem. Der Zusatz sagt der Gegenstation, wo du wirklich bist.

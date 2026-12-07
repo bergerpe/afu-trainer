@@ -161,6 +161,7 @@ input[type='text'], input[type='number'], select { font-size: 16px; }
   main { padding-left: 0.6rem !important; padding-right: 0.6rem !important; }
   .card { padding: 0.8rem; }
   .card figure.abb { margin-inline: calc(-0.8rem - 1px); }
+  .card figure.abb figcaption { padding-inline: calc(0.8rem + 1px); }
 }
 
 /* Abbildungen in Lernkarten (inhalte/bilder/*.svg). Die SVGs verwenden nur diese Klassen,
@@ -184,6 +185,7 @@ figure.abb figcaption { font-size: 0.85em; color: var(--muted); margin-top: 0.4r
 .abb .rot { stroke: var(--bad); fill: none; stroke-width: 2; }
 .abb .rot-f { fill: var(--bad); }
 .abb .dunkel-f { fill: var(--text); }
+.abb .hg { fill: var(--bg); stroke: var(--muted); stroke-width: 1; }
 .abb text { fill: var(--text); font-size: 15px; }
 .abb text.klein { fill: var(--muted); font-size: 14px; }
 .abb text.a { fill: var(--accent); font-weight: 700; }

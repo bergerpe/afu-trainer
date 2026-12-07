@@ -18,6 +18,8 @@ status: entwurf
   **schatten ab**, **reflektieren** (Mehrwegeempfang, „Flattern“) und **beugen** die Wellen an Kanten etwas um das
   Hindernis herum.
 
+::bild em-welle | E- und H-Feld schwingen gleichzeitig, senkrecht zueinander und zur Ausbreitungsrichtung.
+
 ## Wozu?
 Darum steht ein UKW-Relais auf einem Berg und darum hilft auf 2 m ein Standortwechsel oft mehr als mehr Leistung.
 

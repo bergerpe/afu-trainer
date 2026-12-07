@@ -13,6 +13,8 @@ Ein **Oszillator** erzeugt eine **ungedämpfte Schwingung** bestimmter Frequenz.
 Eingang zurückgeführt. Ein **frequenzbestimmendes Glied** – ein **LC-Schwingkreis** oder ein **Quarz** – legt fest,
 auf welcher Frequenz er schwingt. Schwingbedingung: Die Verstärkung gleicht die Verluste aus.
 
+::bild oszillator | Der Verstärker gleicht die Verluste aus, das Schwingkreis- oder Quarzglied legt die Frequenz fest.
+
 ## Wozu?
 Jeder Sender und jeder Überlagerungsempfänger braucht Oszillatoren. Ihre **Frequenzstabilität** entscheidet, ob
 du auf der richtigen Frequenz sendest – ein driftender Oszillator lässt dich langsam aus dem Kanal wandern.

@@ -29,3 +29,6 @@ dafür eine kleine Yagi und eine Software genügen.
 Für EME und Meteorscatter auf 2 m und 70 cm erlaubt die FNV der Klasse 1 auf Antrag erhöhte Leistung, wenn
 Richtantennen mit mindestens 15 dBd Gewinn verwendet werden. Klasse 3 und 4 sind auf 100 W begrenzt – für
 Meteorscatter reicht das, für EME wird es schwierig.
+
+::bild eme | Der Mond ist ein schlechter Spiegel und rund 384 000 km weit weg – deshalb ist das Echo sehr schwach.
+

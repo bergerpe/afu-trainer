@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 160" role="img" aria-labelledby="t-pk">
+  <title id="t-pk">Ein Packet-Radio-Paket nach AX.25: Adressfeld mit Ziel- und Absenderrufzeichen, dann die Daten, am Ende die Prüfsumme. Kommt ein Paket fehlerhaft an, wird es automatisch wiederholt.</title>
+  <rect class="flaeche-a" x="6" y="30" width="94" height="50" rx="3"/>
+  <rect class="flaeche" x="100" y="30" width="130" height="50" rx="3"/>
+  <rect class="flaeche-a" x="230" y="30" width="64" height="50" rx="3"/>
+  <text x="53" y="52" text-anchor="middle" class="klein">Ziel +</text>
+  <text x="53" y="70" text-anchor="middle" class="klein">Absender</text>
+  <text x="165" y="60" text-anchor="middle">Daten</text>
+  <text x="262" y="60" text-anchor="middle" class="klein">Prüf.</text>
+  <text x="53" y="20" text-anchor="middle" class="a">Adresse</text>
+  <text x="262" y="20" text-anchor="middle" class="a">Summe</text>
+  <text x="150" y="112" text-anchor="middle" class="fett">Fehler? → Wiederholung</text>
+  <text x="150" y="140" text-anchor="middle" class="klein">Rufzeichen im Adressfeld</text>
+</svg>

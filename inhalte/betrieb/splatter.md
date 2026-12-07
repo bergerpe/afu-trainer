@@ -23,3 +23,6 @@ geringstmögliche Maß zu beschränken. Ein freundlicher Hinweis eines anderen F
 ## Hintergrund
 Bei SSB ist die Amplitude direkt an die Sprache gekoppelt; laute Silben übersteuern die Endstufe, die dann
 verzerrt und breite Störprodukte erzeugt. Moderne Geräte zeigen ein Spektrum der eigenen Aussendung an.
+
+::bild aussendungen | Splatter verbreitert das Signal über die notwendige Bandbreite hinaus.
+

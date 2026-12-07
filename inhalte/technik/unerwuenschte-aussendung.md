@@ -14,6 +14,8 @@ status: entwurf
 - **Nebenaussendungen**: weiter entfernt; ihr Pegel kann verringert werden, ohne die Nachricht zu beeinträchtigen –
   z. B. **Oberwellen**, Mischprodukte, wilde Schwingungen.
 
+::bild aussendungen | Alles außerhalb der notwendigen Bandbreite ist unerwünscht: Splatter daneben, Oberwellen weiter weg.
+
 ## Wozu?
 Unerwünschte Aussendungen stören andere – im schlimmsten Fall Flugfunk oder Notrufdienste. Die AFV verlangt, sie
 auf das **geringstmögliche Maß** zu beschränken und nennt Grenzwerte (auf 2 m und 70 cm z. B. 60 dB unter der

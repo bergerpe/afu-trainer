@@ -24,3 +24,6 @@ Sonderrufzeichen wie OE75… zu Jubiläen sind begehrt – sie fallen auf und br
 ## Hintergrund
 Wer nach dem Erlöschen der Bewilligung innerhalb von fünf Jahren wieder eine Bewilligung bekommt, erhält auf Wunsch
 sein altes Rufzeichen zurück.
+
+::bild rufzeichen | Aufbau des Rufzeichens; der Zusatz zeigt, wo und wie man gerade funkt.
+

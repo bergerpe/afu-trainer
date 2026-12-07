@@ -14,6 +14,8 @@ Eigenschaften: **sehr hoher Gewinn**, **sehr schmaler Öffnungswinkel**; sinnvol
 (Mikrowellen), weil der Spiegel **mehrere Wellenlängen Durchmesser** haben muss.
 Kenngrößen: Durchmesser, Gewinn, Öffnungswinkel, Wirkungsgrad der Ausleuchtung.
 
+::bild parabol | Alles, was vom Erreger im Brennpunkt kommt, verlässt den Spiegel parallel.
+
 ## Wozu?
 Für QO-100 (geostationärer Amateurfunksatellit) reicht eine Satellitenschüssel mit 60–90 cm – genau wie beim
 Satellitenfernsehen.

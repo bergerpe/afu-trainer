@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 220" role="img" aria-labelledby="t-osz">
+  <title id="t-osz">Oszillator: ein Verstärker, dessen Ausgang über ein frequenzbestimmendes Glied – Schwingkreis oder Quarz – phasenrichtig auf den Eingang zurückgeführt wird. Diese Mitkopplung hält die Schwingung aufrecht.</title>
+  <defs><marker id="osz-p" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" class="akzent-f"/></marker></defs>
+  <path class="flaeche-a" d="M110,30 L110,100 L180,65 Z"/>
+  <text x="128" y="71" class="fett">V</text>
+  <text x="145" y="20" text-anchor="middle" class="klein">Verstärker</text>
+  <line class="akzent" x1="180" y1="65" x2="288" y2="65" marker-end="url(#osz-p)"/>
+  <text x="288" y="52" text-anchor="end" class="a">HF</text>
+  <path class="akzent" d="M230,65 L230,160 L200,160" marker-end="url(#osz-p)"/>
+  <rect class="flaeche" x="96" y="140" width="104" height="40" rx="4"/>
+  <text x="148" y="165" text-anchor="middle">LC/Quarz</text>
+  <path class="akzent" d="M96,160 L60,160 L60,65 L108,65" marker-end="url(#osz-p)"/>
+  <text x="148" y="206" text-anchor="middle" class="klein">bestimmt die Frequenz</text>
+  <text x="70" y="126" class="ok-t">Mitkopplung</text>
+</svg>

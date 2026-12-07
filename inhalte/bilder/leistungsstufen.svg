@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 200" role="img" aria-labelledby="t-ls">
+  <title id="t-ls">Leistungsstufen als maßstäbliche Balken: A 100 Watt, B 200 Watt, C 400 Watt, D 1000 Watt Spitzenleistung. Klasse 3 und 4 dürfen nur Stufe A.</title>
+  <!-- 0,22 px je W -->
+  <text x="10" y="32" class="a">A</text><rect class="flaeche-a" x="36" y="16" width="22" height="24"/><text x="66" y="34" class="fett">100 W</text>
+  <text x="10" y="72" class="fett">B</text><rect class="flaeche" x="36" y="56" width="44" height="24"/><text x="88" y="74">200 W</text>
+  <text x="10" y="112" class="fett">C</text><rect class="flaeche" x="36" y="96" width="88" height="24"/><text x="132" y="114">400 W</text>
+  <text x="10" y="152" class="fett">D</text><rect class="flaeche" x="36" y="136" width="220" height="24"/><text x="252" y="154" text-anchor="end">1000 W</text>
+  <text x="10" y="192" class="a">Klasse 3 und 4: nur A</text>
+</svg>
