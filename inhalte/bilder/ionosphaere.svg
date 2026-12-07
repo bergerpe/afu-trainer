@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 268" role="img" aria-labelledby="t-iono">
+  <title id="t-iono">Schichten der Ionosphäre, links am Tag, rechts in der Nacht. Am Tag: D-Schicht 60 bis 90 Kilometer, E-Schicht um 110 Kilometer, F1 und F2 zwischen 200 und 400 Kilometer. In der Nacht verschwinden D und E weitgehend, F1 und F2 verschmelzen zu einer F-Schicht.</title>
+  <text x="105" y="16" text-anchor="middle" class="fett">Tag</text>
+  <text x="235" y="16" text-anchor="middle" class="fett">Nacht</text>
+  <line class="duenn" x1="170" y1="24" x2="170" y2="236" stroke-dasharray="3 3"/>
+  <!-- Höhenachse: y = 236 - km/2 -->
+  <line class="duenn" x1="44" y1="236" x2="44" y2="24"/>
+  <text x="38" y="241" text-anchor="end" class="klein">0</text>
+  <text x="38" y="141" text-anchor="end" class="klein">200</text>
+  <text x="38" y="41" text-anchor="end" class="klein">400</text>
+  <text x="4" y="262" class="klein">Höhe in km</text>
+  <!-- Tag -->
+  <rect class="flaeche-a" x="52" y="36" width="110" height="34" rx="6"/>
+  <text x="107" y="58" text-anchor="middle" class="fett">F2</text>
+  <rect class="flaeche-a" x="52" y="96" width="110" height="26" rx="6"/>
+  <text x="107" y="114" text-anchor="middle" class="fett">F1</text>
+  <rect class="flaeche" x="52" y="166" width="110" height="22" rx="5"/>
+  <text x="107" y="182" text-anchor="middle" class="klein">E</text>
+  <rect class="flaeche" x="52" y="192" width="110" height="22" rx="5" stroke-dasharray="4 3"/>
+  <text x="107" y="208" text-anchor="middle" class="klein">D dämpft</text>
+  <!-- Nacht -->
+  <rect class="flaeche-a" x="180" y="46" width="110" height="50" rx="6"/>
+  <text x="235" y="76" text-anchor="middle" class="fett">F</text>
+  <rect class="flaeche" x="180" y="166" width="110" height="22" rx="5" opacity="0.5"/>
+  <text x="235" y="182" text-anchor="middle" class="klein">E schwach</text>
+  <text x="235" y="208" text-anchor="middle" class="klein">D weg</text>
+  <!-- Erde -->
+  <line class="linie" x1="44" y1="236" x2="296" y2="236"/>
+</svg>

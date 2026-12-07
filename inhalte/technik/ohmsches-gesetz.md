@@ -24,5 +24,7 @@ wie ein **enges Rohr**. Mehr Druck → mehr Wasser; engeres Rohr → weniger Was
 Umgestellt: I = U / R und R = U / I. Beispiel: An 12 V liegt ein Widerstand von 4 Ω → I = 12 V / 4 Ω = 3 A,
 P = 12 V · 3 A = 36 W – die werden im Widerstand zu Wärme.
 
+::bild ohm | Im Dreieck zudecken, was gesucht ist: Was übrig bleibt, ist die Formel.
+
 ## Merkhilfe
 **URI** – „U = R mal I“ (wie der Schweizer Kanton Uri).

@@ -16,6 +16,8 @@ Fußpunktwiderstand, Bandbreite.
 zusammengeschaltet („gestockt“). Das **erhöht den Gewinn** und **bündelt** die Abstrahlung – die Zeile in der
 waagrechten Ebene, die Spalte in der senkrechten.
 
+::bild yagi | Reflektor hinten, Direktoren vorne: Die Yagi strahlt in Richtung der kürzeren Elemente.
+
 ## Wozu?
 Mit einer Yagi hörst und erreichst du Stationen in eine Richtung deutlich besser und blendest Störungen von hinten
 aus. Für Satelliten, EME und Contest werden mehrere Yagis gestockt.

@@ -29,3 +29,6 @@ mittags und nachts völlig unterschiedlich klingt.
 ## Hintergrund
 Die Ionisierung hängt am UV- und Röntgenlicht der Sonne. Nach Sonnenuntergang rekombinieren Ionen und Elektronen –
 die unteren Schichten zuerst, weil dort die Luft dichter ist. Die F2-Schicht hält sich bis tief in die Nacht.
+
+::bild ionosphaere | Nachts verschwindet die dämpfende D-Schicht – deshalb gehen 160 m und 80 m nachts weit.
+

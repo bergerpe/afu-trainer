@@ -13,6 +13,8 @@ Prinzipieller Aufbau eines Senders:
 **Mischer** auf die Sendefrequenz → **Treiber- und Endstufe** (verstärken auf die Sendeleistung) →
 **Filter (Tiefpass)** (unterdrückt Oberwellen und Nebenaussendungen) → **Antenne**.
 
+::bild sender | Der Weg vom Mikrofon zur Antenne. Den Tiefpass nach der Endstufe hat jeder Sender.
+
 ## Wozu?
 Wer die Stufen kennt, versteht die Bedienelemente: Mikrofonverstärkung (Modulator), Leistungsregler (Endstufe),
 und warum ein fehlendes oder defektes Filter andere Funkdienste stören kann.

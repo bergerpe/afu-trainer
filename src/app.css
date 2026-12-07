@@ -168,6 +168,8 @@ input[type='text'], input[type='number'], select { font-size: 16px; }
    Regel: viewBox 300 Einheiten breit (Handybreite) – so wird die Schrift am Handy nicht kleiner als der
    übrige Text (15 px, klein 14 px). Am großen Bildschirm höchstens 1,4-fach. */
 figure.abb { margin: 0.8rem 0 1rem; overflow-x: auto; }
+/* Raster-Elemente dürfen schmaler werden als ihr Inhalt (sonst schiebt eine Abbildung die Seite breiter) */
+.card { min-width: 0; }
 /* nie schmaler als die Zeichenbreite: sonst würde die Schrift kleiner als der Fließtext */
 figure.abb svg { display: block; width: 100%; min-width: 300px; height: auto; max-width: 420px; font-family: var(--mono); }
 figure.abb figcaption { font-size: 0.85em; color: var(--muted); margin-top: 0.4rem; }
@@ -179,11 +181,14 @@ figure.abb figcaption { font-size: 0.85em; color: var(--muted); margin-top: 0.4r
 .abb .flaeche-a { fill: var(--accent-soft); stroke: var(--accent-line); stroke-width: 1.5; }
 .abb .ok { stroke: var(--ok); fill: none; stroke-width: 2.5; }
 .abb .ok-f { fill: var(--ok); }
+.abb .rot { stroke: var(--bad); fill: none; stroke-width: 2; }
 .abb text { fill: var(--text); font-size: 15px; }
 .abb text.klein { fill: var(--muted); font-size: 14px; }
 .abb text.a { fill: var(--accent); font-weight: 700; }
 .abb text.ok-t { fill: var(--ok); font-weight: 700; }
+.abb text.rot-t { fill: var(--bad); font-weight: 700; }
 .abb text.fett { font-weight: 700; }
+.abb text.gross { font-size: 24px; }
 
 /* Tabellen in Lernkarten: umbrechen statt abschneiden, notfalls waagrecht scrollen */
 .md table { display: block; overflow-x: auto; margin: 0.6rem 0; }

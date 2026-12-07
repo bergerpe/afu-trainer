@@ -15,6 +15,8 @@ Auf der festen ZF können **hochwertige Filter** und Verstärker arbeiten; das b
 **Empfindlichkeit**. Danach folgen Demodulator und NF-Verstärker.
 Beispiel: Empfang 145,500 MHz, Oszillator 134,800 MHz → ZF = Differenz = **10,7 MHz**.
 
+::bild superhet | Abgestimmt wird am Oszillator – die ZF bleibt immer 10,7 MHz, deshalb können dort feste, gute Filter sitzen.
+
 ## Wozu?
 Fast jedes Funkgerät ist ein Superhet. Die Bandbreite der ZF-Filter bestimmt, wie nahe zwei Stationen
 nebeneinander liegen dürfen – deshalb kann man bei manchen Geräten schmale Filter für CW zuschalten.

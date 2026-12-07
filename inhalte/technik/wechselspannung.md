@@ -24,5 +24,7 @@ Der Effektivwert ist die Gleichspannung, die in einem Widerstand **dieselbe Wär
 rechnet man mit ihm Leistung aus. Der Strom durch den Körper hängt vom Körperwiderstand ab (feuchte Haut: viel
 kleiner) und vom Weg (Hand–Hand oder Hand–Fuß geht durchs Herz). Der FI-Schalter löst bei 30 mA Fehlerstrom aus.
 
+::bild sinus | Der Effektivwert 230 V ist der Spitzenwert 325 V geteilt durch 1,41.
+
 ## Zu prüfen
 - Grenzwerte 50 V AC / 120 V DC und 30 mA als Prüfungsantwort ausreichend?

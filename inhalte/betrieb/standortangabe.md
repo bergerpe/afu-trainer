@@ -22,5 +22,7 @@ und Richtung** – und die Punkte im Contest.
 Der Locator teilt die Erde in ein Gitter: 18 × 18 Großfelder (20° × 10°), darin 10 × 10 Mittelfelder (2° × 1°),
 darin 24 × 24 Kleinfelder. Ganz Österreich liegt im Großfeld **JN**.
 
+::bild locator | Jede Stufe des Locators teilt das Feld weiter: Großfeld, Mittelfeld, Kleinfeld.
+
 ## Zu prüfen
 - Beispiel-Locator JN67MT (Stadt Salzburg) nachrechnen lassen.

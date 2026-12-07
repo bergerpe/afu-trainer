@@ -15,6 +15,8 @@ status: entwurf
 - **Short Skip**: ungewöhnlich **kurze Sprünge** (einige 100 bis etwa 2000 km), meist durch Reflexion an der
   niedrigeren **E-Schicht** (Sporadic-E); auf 10 m und 6 m werden so plötzlich Stationen aus Europa hörbar.
 
+::bild tote-zone | Zwischen dem Ende der Bodenwelle und dem Auftreffen der Raumwelle hört man die Station nicht.
+
 ## Wozu?
 Hörst du eine Station nicht, die andere gut hören, liegst du vielleicht in ihrer toten Zone – nicht ihr Sender ist
 schlecht. Darum zuerst fragen, ob die Frequenz frei ist.

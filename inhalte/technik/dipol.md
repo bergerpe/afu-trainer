@@ -26,5 +26,7 @@ Der Dipol ist die einfachste gute Antenne und die Bezugsgröße für alle andere
 Faustformel für die Länge: λ/2 in Metern ≈ 142,5 / f in MHz (mit Verkürzung durch Drahtdicke und Enden). Für 7,1 MHz
 ergibt das rund 20 m. Ist der Dipol zu lang, liegt die Resonanz zu tief – dann kürzt man ihn.
 
+::bild dipol | In der Mitte großer Strom und kleine Spannung (73 Ω), an den Enden umgekehrt. Abgestrahlt wird quer zum Draht.
+
 ## Merkhilfe
 **Lang = tief**: Längere Antenne, niedrigere Resonanzfrequenz.

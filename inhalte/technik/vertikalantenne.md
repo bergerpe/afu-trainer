@@ -23,3 +23,6 @@ Auf Kurzwelle braucht sie wenig Platz und ist trotzdem DX-tauglich.
 ## Hintergrund
 Die Radials ersetzen die zweite Hälfte des Dipols: Die Erde „spiegelt“ den λ/4-Strahler zu einem λ/2-Dipol.
 Ein schlechtes Gegengewicht bedeutet hohe Erdverluste – ein Teil der Leistung heizt dann den Boden.
+
+::bild groundplane | Die Radials ersetzen die untere Hälfte des Dipols.
+

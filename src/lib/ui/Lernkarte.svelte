@@ -8,6 +8,10 @@
 
   /** frage: nur diese Katalogfrage zeigen (Prüfungssimulation), ohne „Auch gefragt als“ */
   let { karte, aufgedeckt, frage }: { karte: Karte; aufgedeckt: boolean; frage?: KatalogFrage } = $props();
+  // Abbildungen der Prüfungsantwort stehen unter dem orangen Antwortblock (volle Kartenbreite)
+  const BILD = /^::bild .*$/gm;
+  const antwortText = $derived(karte.antwort.replace(BILD, '').replace(/\n{3,}/g, '\n\n').trim());
+  const antwortBilder = $derived((karte.antwort.match(BILD) ?? []).join('\n\n'));
   const fragen = $derived(frage ? [frage] : fragenDerKarte(karte, settings.ziel));
   const meldeLink = $derived(
     `mailto:${KONTAKT}?subject=${encodeURIComponent(`AFU-Trainer: Karte ${karte.id} (${karte.katalog.join(', ')})`)}`
@@ -33,8 +37,9 @@
   {:else}
     <section class="antwort">
       <span class="label">Prüfungsantwort</span>
-      <div class="md">{@html md(karte.antwort)}</div>
+      <div class="md">{@html md(antwortText)}</div>
     </section>
+    {#if antwortBilder}<div class="md">{@html md(antwortBilder)}</div>{/if}
     <details>
       <summary>Wozu brauche ich das?</summary>
       <div class="md">{@html md(karte.wozu)}</div>
@@ -54,6 +59,7 @@
 
 <style>
   .karte { display: grid; gap: 0.9rem; }
+  .karte > * { min-width: 0; }
   .kopf { display: flex; justify-content: space-between; gap: 1rem; font-size: 0.68rem; }
   .entwurf { color: var(--accent); }
   .frage { font-size: 1.1rem; margin: 0; }

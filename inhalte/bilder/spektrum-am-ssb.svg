@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 306" role="img" aria-labelledby="t-spek">
+  <title id="t-spek">Spektrum von AM und SSB. Bei AM: Träger in der Mitte, links das untere und rechts das obere Seitenband, zusammen 6 Kilohertz breit. Bei SSB (hier USB): nur das obere Seitenband, etwa 2,7 Kilohertz breit; Träger und unteres Seitenband fehlen.</title>
+  <!-- AM -->
+  <text x="10" y="22" class="fett">AM</text>
+  <line class="linie" x1="10" y1="120" x2="290" y2="120"/>
+  <line class="akzent" x1="150" y1="36" x2="150" y2="120"/>
+  <text x="158" y="44" class="a">Träger</text>
+  <path class="flaeche" d="M60,120 L60,84 L142,96 L142,120 Z"/>
+  <path class="flaeche" d="M158,120 L158,96 L240,84 L240,120 Z"/>
+  <text x="101" y="114" text-anchor="middle" class="klein">LSB</text>
+  <text x="199" y="114" text-anchor="middle" class="klein">USB</text>
+  <path class="duenn" d="M60,128 L60,144 M240,128 L240,144 M60,136 L240,136"/>
+  <text x="150" y="158" text-anchor="middle">6 kHz</text>
+  <!-- SSB -->
+  <text x="10" y="188" class="fett">SSB (USB)</text>
+  <line class="linie" x1="10" y1="260" x2="290" y2="260"/>
+  <line class="duenn" stroke-dasharray="4 4" x1="150" y1="200" x2="150" y2="260"/>
+  <text x="142" y="212" text-anchor="end" class="klein">kein Träger</text>
+  <path class="flaeche-a" d="M158,260 L158,236 L240,222 L240,260 Z"/>
+  <text x="199" y="254" text-anchor="middle" class="klein">USB</text>
+  <path class="duenn" d="M158,268 L158,284 M240,268 L240,284 M158,276 L240,276"/>
+  <text x="199" y="298" text-anchor="middle">2,7 kHz</text>
+  <text x="290" y="132" text-anchor="end" class="klein">f</text>
+</svg>

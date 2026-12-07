@@ -22,3 +22,6 @@ du auf 80 m LSB und auf 10 m oder 15 m USB arbeiten. Falsches Seitenband → die
 Weil der Träger fehlt, muss ihn der Empfänger selbst wieder erzeugen (BFO). Liegt der nicht genau richtig, klingt
 die Stimme zu hoch oder zu tief – deshalb muss man SSB genau abstimmen. Die Regel LSB/USB hat historische
 Gründe aus der Schaltungstechnik früher Geräte und ist heute reine Konvention.
+
+::bild spektrum-am-ssb | Bei SSB fehlen Träger und ein Seitenband – die ganze Leistung steckt in der Information.
+

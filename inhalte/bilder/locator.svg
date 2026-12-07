@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 252" role="img" aria-labelledby="t-loc">
+  <title id="t-loc">Aufbau des Locators JN67MT: JN ist das Großfeld (20 Grad Länge mal 10 Grad Breite), 67 das Mittelfeld (2 mal 1 Grad), MT das Kleinfeld (etwa 5 mal 4 Kilometer). Jede Stufe teilt das Feld weiter auf.</title>
+  <text x="150" y="32" text-anchor="middle" class="a gross">JN 67 MT</text>
+  <path class="duenn" d="M92,40 L66,70 M150,40 L150,70 M208,40 L234,70"/>
+  <!-- Großfeld -->
+  <rect class="flaeche" x="16" y="76" width="84" height="84"/>
+  <rect class="flaeche-a" x="58" y="118" width="8.4" height="8.4"/>
+  <!-- Mittelfeld -->
+  <rect class="flaeche" x="108" y="76" width="84" height="84"/>
+  <g class="duenn">
+    <path d="M128,76 V160 M148,76 V160 M168,76 V160 M108,96 H192 M108,116 H192 M108,136 H192"/>
+  </g>
+  <rect class="flaeche-a" x="148" y="116" width="20" height="20"/>
+  <!-- Kleinfeld -->
+  <rect class="flaeche" x="200" y="76" width="84" height="84"/>
+  <g class="duenn"><path d="M221,76 V160 M242,76 V160 M263,76 V160 M200,97 H284 M200,118 H284 M200,139 H284"/></g>
+  <rect class="flaeche-a" x="242" y="97" width="21" height="21"/>
+  <text x="58" y="182" text-anchor="middle" class="fett">JN</text>
+  <text x="150" y="182" text-anchor="middle" class="fett">67</text>
+  <text x="242" y="182" text-anchor="middle" class="fett">MT</text>
+  <text x="58" y="202" text-anchor="middle" class="klein">20°×10°</text>
+  <text x="150" y="202" text-anchor="middle" class="klein">2°×1°</text>
+  <text x="242" y="202" text-anchor="middle" class="klein">5×4 km</text>
+  <text x="150" y="240" text-anchor="middle" class="klein">Stadt Salzburg = JN67MT</text>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 240" role="img" aria-labelledby="t-sinus">
+  <title id="t-sinus">Netzspannung als Sinus: Spitzenwert 325 Volt, Effektivwert 230 Volt (Spitzenwert geteilt durch 1,41). Eine Periode dauert bei 50 Hertz 20 Millisekunden.</title>
+  <!-- Achsen: Mitte y=110, Spitze ±75 -->
+  <line class="duenn" x1="40" y1="110" x2="292" y2="110"/>
+  <line class="duenn" x1="40" y1="20" x2="40" y2="200"/>
+  <path class="akzent" d="M40,110 C65,10 95,10 120,110 C145,210 175,210 200,110 C225,10 255,10 280,110"/>
+  <!-- Spitzenwert -->
+  <line class="duenn" stroke-dasharray="3 3" x1="40" y1="35" x2="292" y2="35"/>
+  <text x="34" y="40" text-anchor="end" class="klein">325</text>
+  <!-- Effektivwert -->
+  <line class="ok" stroke-dasharray="6 4" x1="40" y1="57" x2="292" y2="57"/>
+  <text x="34" y="62" text-anchor="end" class="ok-t">230</text>
+  <text x="166" y="78" class="ok-t">Ueff</text>
+  <text x="166" y="28" class="klein">Spitze</text>
+  <text x="34" y="115" text-anchor="end" class="klein">0</text>
+  <text x="4" y="16" class="klein">V</text>
+  <!-- Periode -->
+  <path class="duenn" d="M40,206 L40,222 M200,206 L200,222 M40,214 L200,214"/>
+  <text x="120" y="232" text-anchor="middle">20 ms = 1/50 Hz</text>
+</svg>

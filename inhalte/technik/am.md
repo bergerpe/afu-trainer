@@ -24,3 +24,6 @@ AM verschwendet Leistung: Der Träger enthält bei 100 % Modulation **zwei Dritt
 **keine Information**; beide Seitenbänder enthalten dieselbe Information. Lässt man Träger und ein Seitenband weg,
 erhält man **SSB** – mit halber Bandbreite und viel besserer Leistungsausnutzung.
 AM ist außerdem störanfällig, weil Störungen (Zündfunken, Gewitter) ebenfalls die Amplitude verändern.
+
+::bild spektrum-am-ssb | Oben AM mit Träger und zwei Seitenbändern, unten SSB: nur ein Seitenband, weniger als die halbe Bandbreite.
+

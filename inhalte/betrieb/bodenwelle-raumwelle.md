@@ -29,5 +29,7 @@ Tagsüber dämpft die D-Schicht die unteren Bänder stark, nachts verschwindet s
 nachts weit. Die oberen Bänder brauchen eine stark ionisierte F-Schicht, die es nur tagsüber und bei vielen
 Sonnenflecken gibt.
 
+::bild tote-zone | Bodenwelle und Raumwelle – dazwischen liegt die tote Zone.
+
 ## Merkhilfe
 **Tiefe Bänder – Nachtbänder, hohe Bänder – Tagbänder.**

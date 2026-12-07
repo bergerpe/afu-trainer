@@ -17,6 +17,8 @@ Beispiele:
 - **USB** an der **oberen** Grenze 29,7 MHz: Das Signal liegt **oberhalb** der Anzeige – nicht über etwa **29,697 MHz**.
 - **FM** auf 2 m: halbe Kanalbandbreite Abstand zur Grenze.
 
+::bild bandgrenze-lsb | Bei LSB liegt das Signal unter der angezeigten Frequenz – an der unteren Bandgrenze also Abstand halten.
+
 ## Wozu?
 Die Anzeige zeigt die Trägerfrequenz, nicht die Breite deines Signals. Wer auf 3500,0 kHz in LSB spricht, sendet
 fast vollständig außerhalb des Bandes.

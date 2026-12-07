@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 214" role="img" aria-labelledby="t-bg">
+  <title id="t-bg">LSB an der unteren Bandgrenze des 80-m-Bands: Das Signal liegt unterhalb der angezeigten Frequenz. Bei Anzeige 3503 Kilohertz reicht es bis etwa 3500 Kilohertz und bleibt im Band. Bei Anzeige 3500 Kilohertz läge es außerhalb des Bandes.</title>
+  <!-- Band ab x=100 (3500 kHz), 40 px je kHz -->
+  <rect class="flaeche" x="100" y="20" width="196" height="146" opacity="0.6"/>
+  <line class="linie" x1="100" y1="12" x2="100" y2="170" stroke-width="2.5"/>
+  <text x="96" y="30" text-anchor="end" class="klein">außerhalb</text>
+  <text x="106" y="30" class="ok-t">im Band</text>
+  <!-- richtig -->
+  <path class="flaeche-a" d="M101,80 L101,62 L218,50 L218,80 Z"/>
+  <line class="ok" x1="220" y1="40" x2="220" y2="82"/>
+  <text x="226" y="72" class="ok-t">3503</text>
+  <text x="226" y="54" class="klein">Anzeige</text>
+  <!-- falsch -->
+  <path class="flaeche" d="M-18,150 L-18,132 L98,120 L98,150 Z"/>
+  <path class="rot" d="M-18,150 L-18,132 L98,120 L98,150 Z"/>
+  <line class="linie" x1="100" y1="110" x2="100" y2="152"/>
+  <text x="108" y="140" class="rot-t">3500 falsch</text>
+  <line class="linie" x1="20" y1="170" x2="296" y2="170"/>
+  <text x="100" y="190" text-anchor="middle">3500 kHz</text>
+  <text x="296" y="190" text-anchor="end" class="klein">f →</text>
+  <text x="150" y="210" text-anchor="middle" class="klein">LSB liegt unter der Anzeige</text>
+</svg>
