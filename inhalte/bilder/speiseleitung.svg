@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 214" role="img" aria-labelledby="t-sp">
+  <title id="t-sp">Bauformen der Speiseleitung im Querschnitt. Links das Koaxialkabel: Innenleiter, Isolierung, Schirm und Mantel, unsymmetrisch, meist 50 Ohm. Rechts die Zweidrahtleitung: zwei parallele Leiter, symmetrisch, 240 bis 600 Ohm.</title>
+  <!-- Koax -->
+  <circle cx="75" cy="80" r="54" class="flaeche"/>
+  <circle cx="75" cy="80" r="46" class="ok" fill="none" stroke-dasharray="3 2"/>
+  <circle cx="75" cy="80" r="40" class="flaeche-a"/>
+  <circle cx="75" cy="80" r="8" class="dunkel-f"/>
+  <text x="75" y="160" text-anchor="middle" class="fett">Koax</text>
+  <text x="75" y="180" text-anchor="middle" class="klein">unsymm.</text>
+  <text x="75" y="200" text-anchor="middle" class="a">50 Ω</text>
+  <!-- Zweidraht -->
+  <rect class="flaeche" x="168" y="74" width="110" height="12" rx="6"/>
+  <circle cx="178" cy="80" r="8" class="dunkel-f"/>
+  <circle cx="268" cy="80" r="8" class="dunkel-f"/>
+  <text x="223" y="160" text-anchor="middle" class="fett">Zweidraht</text>
+  <text x="223" y="180" text-anchor="middle" class="klein">symmetrisch</text>
+  <text x="223" y="200" text-anchor="middle" class="a">240–600 Ω</text>
+  <text x="140" y="20" class="klein">Schirm</text>
+  <path class="duenn" d="M138,16 L112,44"/>
+</svg>

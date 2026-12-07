@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 392" role="img" aria-labelledby="t-superhet">
+  <title id="t-superhet">Blockschaltbild Überlagerungsempfänger: Antenne, Vorselektion, Mischer, ZF-Filter, Demodulator, NF-Verstärker, Lautsprecher. Der Oszillator speist den Mischer. Beispiel: 145,5 MHz minus 134,8 MHz ergibt die Zwischenfrequenz 10,7 MHz.</title>
+  <defs><marker id="sh-p" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" class="akzent-f"/></marker></defs>
+  <!-- Antenne -->
+  <path class="linie" d="M100,40 L100,12 M88,12 L100,26 L112,12"/>
+  <g class="akzent">
+    <line x1="100" y1="40" x2="100" y2="52" marker-end="url(#sh-p)"/>
+    <line x1="100" y1="88" x2="100" y2="108" marker-end="url(#sh-p)"/>
+    <line x1="100" y1="144" x2="100" y2="164" marker-end="url(#sh-p)"/>
+    <line x1="100" y1="200" x2="100" y2="220" marker-end="url(#sh-p)"/>
+    <line x1="100" y1="256" x2="100" y2="276" marker-end="url(#sh-p)"/>
+    <line x1="100" y1="312" x2="100" y2="332" marker-end="url(#sh-p)"/>
+    <line x1="196" y1="126" x2="182" y2="126" marker-end="url(#sh-p)"/>
+  </g>
+  <rect class="flaeche" x="20" y="54" width="160" height="34" rx="4"/>
+  <text x="100" y="76" text-anchor="middle">Vorselektion</text>
+  <rect class="flaeche" x="20" y="110" width="160" height="34" rx="4"/>
+  <text x="100" y="132" text-anchor="middle" class="fett">Mischer</text>
+  <rect class="flaeche-a" x="20" y="166" width="160" height="34" rx="4"/>
+  <text x="100" y="188" text-anchor="middle" class="fett">ZF-Filter</text>
+  <rect class="flaeche" x="20" y="222" width="160" height="34" rx="4"/>
+  <text x="100" y="244" text-anchor="middle">Demodulator</text>
+  <rect class="flaeche" x="20" y="278" width="160" height="34" rx="4"/>
+  <text x="100" y="300" text-anchor="middle">NF-Verstärker</text>
+  <!-- Lautsprecher -->
+  <path class="linie" d="M92,338 L100,338 L112,328 L112,366 L100,356 L92,356 Z"/>
+  <path class="duenn" d="M120,338 a14,14 0 0 1 0,18 M126,332 a22,22 0 0 1 0,30"/>
+  <!-- Oszillator -->
+  <rect class="flaeche" x="198" y="110" width="98" height="34" rx="4"/>
+  <text x="247" y="132" text-anchor="middle">Oszill.</text>
+  <text x="247" y="162" text-anchor="middle" class="klein">134,8 MHz</text>
+  <!-- Frequenzen -->
+  <text x="110" y="104" class="klein">145,5 MHz</text>
+  <text x="196" y="188" class="a">10,7 MHz</text>
+  <text x="196" y="206" class="klein">immer gleich</text>
+</svg>

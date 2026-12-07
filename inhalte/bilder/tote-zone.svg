@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 246" role="img" aria-labelledby="t-tz">
+  <title id="t-tz">Bodenwelle und Raumwelle: Die Bodenwelle folgt der Erdoberfläche und reicht nicht weit. Die Raumwelle wird an der Ionosphäre reflektiert und kommt erst in großer Entfernung wieder herunter. Dazwischen liegt die tote Zone, in der man die Station nicht hört. Die überbrückte Strecke heißt Sprung oder Skip.</title>
+  <!-- Ionosphäre -->
+  <path class="flaeche-a" d="M0,30 Q150,6 300,30 L300,52 Q150,28 0,52 Z"/>
+  <text x="296" y="74" text-anchor="end" class="klein">Ionosphäre</text>
+  <!-- Erde -->
+  <path class="flaeche" d="M0,170 Q150,140 300,170 L300,200 L0,200 Z"/>
+  <!-- Sender -->
+  <path class="linie" d="M30,164 L30,140 M24,140 L30,148 L36,140"/>
+  <!-- Bodenwelle -->
+  <path class="ok" d="M36,156 Q60,150 90,148"/>
+  <!-- Raumwelle -->
+  <path class="akzent" d="M34,150 L150,40 L268,150"/>
+  <circle cx="268" cy="150" r="4" class="akzent-f"/>
+  <text x="36" y="192" class="ok-t">Bodenwelle</text>
+  <text x="166" y="132" text-anchor="middle" class="fett">tote</text>
+  <text x="166" y="150" text-anchor="middle" class="fett">Zone</text>
+  <text x="62" y="96" text-anchor="end" class="a">Raum-</text>
+  <text x="62" y="114" text-anchor="end" class="a">welle</text>
+  <!-- Sprungdistanz -->
+  <path class="duenn" d="M30,206 L30,222 M268,206 L268,222 M30,214 L268,214"/>
+  <text x="150" y="240" text-anchor="middle">Sprung (Skip)</text>
+  <path class="duenn" stroke-dasharray="3 3" d="M92,140 L92,180 M240,140 L240,180"/>
+</svg>

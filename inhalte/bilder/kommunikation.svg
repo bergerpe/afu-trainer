@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" role="img" aria-labelledby="t-kom">
+  <title id="t-kom">Kommunikationssystem: Nachrichtenquelle, Sender mit Modulation, Übertragungsweg, auf dem Störungen und Dämpfung dazukommen, Empfänger mit Demodulation, Nachrichtensenke.</title>
+  <defs><marker id="kom-p" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" class="akzent-f"/></marker></defs>
+  <g class="akzent">
+    <line x1="95" y1="44" x2="95" y2="62" marker-end="url(#kom-p)"/><line x1="95" y1="100" x2="95" y2="118" marker-end="url(#kom-p)"/>
+    <line x1="95" y1="156" x2="95" y2="174" marker-end="url(#kom-p)"/><line x1="95" y1="212" x2="95" y2="230" marker-end="url(#kom-p)"/>
+  </g>
+  <rect class="flaeche" x="20" y="10" width="150" height="34" rx="4"/><text x="95" y="32" text-anchor="middle">Quelle</text>
+  <rect class="flaeche" x="20" y="64" width="150" height="36" rx="4"/><text x="95" y="87" text-anchor="middle">Sender</text>
+  <rect class="flaeche-a" x="20" y="120" width="150" height="36" rx="4"/><text x="95" y="143" text-anchor="middle" class="fett">Funkstrecke</text>
+  <rect class="flaeche" x="20" y="176" width="150" height="36" rx="4"/><text x="95" y="199" text-anchor="middle">Empfänger</text>
+  <rect class="flaeche" x="20" y="232" width="150" height="34" rx="4"/><text x="95" y="254" text-anchor="middle">Senke</text>
+  <text x="180" y="32" class="klein">Sprache</text>
+  <text x="180" y="87" class="klein">moduliert</text>
+  <text x="180" y="137" class="rot-t">Störungen</text>
+  <text x="180" y="153" class="klein">Dämpfung</text>
+  <text x="180" y="199" class="klein">demoduliert</text>
+  <text x="180" y="254" class="klein">Ohr</text>
+  <path class="rot" d="M176,120 l6,-8 l6,8 l6,-8 l6,8"/>
+</svg>

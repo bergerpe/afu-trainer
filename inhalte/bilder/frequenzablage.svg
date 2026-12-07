@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 262" role="img" aria-labelledby="t-ablage">
+  <title id="t-ablage">Relaisbetrieb im 2-m-Band: Du sendest auf der Eingabe 145,050 MHz, das Relais sendet auf der Ausgabe 145,650 MHz. Der Abstand ist die Ablage von 600 kHz.</title>
+  <defs>
+    <marker id="pfeil-a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" class="akzent-f"/></marker>
+    <marker id="pfeil-ok" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" class="ok-f"/></marker>
+  </defs>
+  <!-- Relais -->
+  <path class="linie" d="M139,92 L150,30 L161,92 M143,72 L157,72 M146,52 L154,52"/>
+  <path class="duenn" d="M138,26 a12,12 0 0 0 0,15 M162,26 a12,12 0 0 1 0,15 M132,20 a20,20 0 0 0 0,27 M168,20 a20,20 0 0 1 0,27"/>
+  <text x="150" y="112" text-anchor="middle" class="fett">Relais</text>
+  <!-- Wege -->
+  <path class="akzent" d="M30,100 Q50,36 124,36" marker-end="url(#pfeil-a)"/>
+  <path class="ok" d="M176,36 Q250,36 270,100" marker-end="url(#pfeil-ok)"/>
+  <!-- Beschriftung -->
+  <text x="8" y="128" class="a">Eingabe</text>
+  <text x="8" y="146">145,050</text>
+  <text x="8" y="162" class="klein">du sendest</text>
+  <text x="292" y="128" text-anchor="end" class="ok-t">Ausgabe</text>
+  <text x="292" y="146" text-anchor="end">145,650</text>
+  <text x="292" y="162" text-anchor="end" class="klein">du hörst</text>
+  <!-- Frequenzachse 144,95 … 145,75 MHz (350 px/MHz) -->
+  <line class="linie" x1="10" y1="200" x2="290" y2="200"/>
+  <g class="duenn">
+    <line x1="27.5" y1="196" x2="27.5" y2="204"/><line x1="97.5" y1="196" x2="97.5" y2="204"/>
+    <line x1="167.5" y1="196" x2="167.5" y2="204"/><line x1="237.5" y1="196" x2="237.5" y2="204"/>
+  </g>
+  <text x="27.5" y="220" text-anchor="middle" class="klein">145,0</text>
+  <text x="97.5" y="220" text-anchor="middle" class="klein">145,2</text>
+  <text x="167.5" y="220" text-anchor="middle" class="klein">145,4</text>
+  <text x="237.5" y="220" text-anchor="middle" class="klein">145,6</text>
+  <line class="akzent" x1="45" y1="172" x2="45" y2="200"/>
+  <circle cx="45" cy="200" r="4" class="akzent-f"/>
+  <line class="ok" x1="255" y1="172" x2="255" y2="200"/>
+  <circle cx="255" cy="200" r="4" class="ok-f"/>
+  <!-- Ablage -->
+  <path class="akzent" d="M45,228 L45,236 L255,236 L255,228"/>
+  <text x="150" y="256" text-anchor="middle" class="a">Ablage 600 kHz</text>
+</svg>

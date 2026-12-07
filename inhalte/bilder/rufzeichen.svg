@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 236" role="img" aria-labelledby="t-rz">
+  <title id="t-rz">Aufbau eines österreichischen Rufzeichens am Beispiel OE2PDR: OE steht für Österreich, die Ziffer 2 für das Bundesland Salzburg, PDR ist das Suffix. Die Ziffern: 1 Wien, 2 Salzburg, 3 Niederösterreich, 4 Burgenland, 5 Oberösterreich, 6 Steiermark, 7 Tirol, 8 Kärnten, 9 Vorarlberg.</title>
+  <text x="74" y="44" text-anchor="middle" class="a gross">OE</text>
+  <text x="150" y="44" text-anchor="middle" class="a gross">2</text>
+  <text x="226" y="44" text-anchor="middle" class="a gross">PDR</text>
+  <path class="duenn" d="M50,56 L98,56 M138,56 L162,56 M196,56 L256,56"/>
+  <text x="74" y="78" text-anchor="middle" class="klein">Österreich</text>
+  <text x="150" y="78" text-anchor="middle" class="klein">Land</text>
+  <text x="226" y="78" text-anchor="middle" class="klein">Suffix</text>
+  <g>
+    <text x="10" y="114">1 Wien</text><text x="110" y="114">4 Bgld.</text><text x="210" y="114">7 Tirol</text>
+    <text x="10" y="136" class="a">2 Sbg.</text><text x="110" y="136">5 OÖ</text><text x="210" y="136">8 Ktn.</text>
+    <text x="10" y="158">3 NÖ</text><text x="110" y="158">6 Stmk.</text><text x="210" y="158">9 Vbg.</text>
+  </g>
+  <text x="10" y="196" class="fett">Zusätze:</text>
+  <text x="10" y="218" class="klein">/7 in Tirol · /M mobil · /P portabel</text>
+</svg>

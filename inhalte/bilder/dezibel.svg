@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 250" role="img" aria-labelledby="t-db">
+  <title id="t-db">Dezibel und Leistungsfaktor: 3 dB ist das Doppelte, 6 dB das Vierfache, 10 dB das Zehnfache, 20 dB das Hundertfache, 30 dB das Tausendfache. Beispiel 10 Watt plus 10 dB ergibt 100 Watt.</title>
+  <text x="20" y="22" class="klein">dB</text>
+  <text x="110" y="22" class="klein">Faktor</text>
+  <text x="200" y="22" class="klein">aus 10 W</text>
+  <g>
+    <rect class="flaeche" x="10" y="32" width="280" height="34" rx="4"/>
+    <text x="20" y="54" class="a">+3</text><text x="110" y="54" class="fett">× 2</text><text x="200" y="54">20 W</text>
+    <rect class="flaeche" x="10" y="72" width="280" height="34" rx="4"/>
+    <text x="20" y="94" class="a">+6</text><text x="110" y="94" class="fett">× 4</text><text x="200" y="94">40 W</text>
+    <rect class="flaeche-a" x="10" y="112" width="280" height="34" rx="4"/>
+    <text x="20" y="134" class="a">+10</text><text x="110" y="134" class="fett">× 10</text><text x="200" y="134">100 W</text>
+    <rect class="flaeche" x="10" y="152" width="280" height="34" rx="4"/>
+    <text x="20" y="174" class="a">+20</text><text x="110" y="174" class="fett">× 100</text><text x="200" y="174">1000 W</text>
+    <rect class="flaeche" x="10" y="192" width="280" height="34" rx="4"/>
+    <text x="20" y="214" class="a">−3</text><text x="110" y="214" class="fett">× ½</text><text x="200" y="214">5 W</text>
+  </g>
+  <text x="150" y="246" text-anchor="middle" class="klein">dB addieren = Faktoren malnehmen</text>
+</svg>

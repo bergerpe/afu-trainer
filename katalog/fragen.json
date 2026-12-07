@@ -1,0 +1,1521 @@
+{
+ "quelle": {
+  "titel": "Fragenkatalog Amateurfunk 2009",
+  "herausgeber": "Fernmeldebüro (damals BMVIT)",
+  "url": "https://www.fb.gv.at/Pruefungen/fragenkataloge.html",
+  "abgerufen": "2026-12-07",
+  "hinweis": "Wortlaut übernommen; nur die Teile für die Bewilligungsklassen 3 und 4. Erzeugt mit tools/katalog_parse.py."
+ },
+ "fragen": [
+  {
+   "id": "R-01",
+   "teil": "R",
+   "nr": 1,
+   "frage": "Welche gesetzlichen Bestimmungen sind für den Amateurfunk maßgeblich?"
+  },
+  {
+   "id": "R-02",
+   "teil": "R",
+   "nr": 2,
+   "frage": "Was ist die ITU?"
+  },
+  {
+   "id": "R-03",
+   "teil": "R",
+   "nr": 3,
+   "frage": "Welche Zwecke verfolgt der internationale Fernmeldevertrag?"
+  },
+  {
+   "id": "R-04",
+   "teil": "R",
+   "nr": 4,
+   "frage": "Welche Aufgaben hat das Radiocommunication Bureau?"
+  },
+  {
+   "id": "R-05",
+   "teil": "R",
+   "nr": 5,
+   "frage": "Was ist die CEPT und welche Bedeutung hat sie?"
+  },
+  {
+   "id": "R-06",
+   "teil": "R",
+   "nr": 6,
+   "frage": "Was ist die VO Funk (Radio Regulations) und was regelt sie?"
+  },
+  {
+   "id": "R-07",
+   "teil": "R",
+   "nr": 7,
+   "frage": "Definieren Sie den Begriff „Funkanlage“ im Sinne des TKG."
+  },
+  {
+   "id": "R-08",
+   "teil": "R",
+   "nr": 8,
+   "frage": "Erläutern Sie den Unterschied zwischen einem Telekommunikationsdienst und dem Amateurfunkdienst?"
+  },
+  {
+   "id": "R-09",
+   "teil": "R",
+   "nr": 9,
+   "frage": "Wann erlischt eine Bewilligung?"
+  },
+  {
+   "id": "R-10",
+   "teil": "R",
+   "nr": 10,
+   "frage": "Was kann passieren, wenn Sie ohne oder ohne entsprechende Amateurfunkbewilligung Amateurfunk betreiben?"
+  },
+  {
+   "id": "R-11",
+   "teil": "R",
+   "nr": 11,
+   "frage": "Welche Funkanlagen sind bewilligungspflichtig, welche Art der Bewilligungen gibt es?"
+  },
+  {
+   "id": "R-12",
+   "teil": "R",
+   "nr": 12,
+   "frage": "Sie ändern den Standort Ihrer Funkanlage – was haben Sie zu tun?"
+  },
+  {
+   "id": "R-13",
+   "teil": "R",
+   "nr": 13,
+   "frage": "Was versteht man unter dem Aufsichtsrecht der Fernmeldebehörden über Telekommunikationsanlagen?"
+  },
+  {
+   "id": "R-14",
+   "teil": "R",
+   "nr": 14,
+   "frage": "Ein Organ der Fernmeldebehörde will ihre Funkanlage überprüfen, was haben Sie zu tun?"
+  },
+  {
+   "id": "R-15",
+   "teil": "R",
+   "nr": 15,
+   "frage": "Welche Geheimhaltungspflichten treffen Sie als Funkamateur?"
+  },
+  {
+   "id": "R-16",
+   "teil": "R",
+   "nr": 16,
+   "frage": "Was kann die Fernmeldebehörde machen, falls Sie einen anderen Funkdienst stören?"
+  },
+  {
+   "id": "R-17",
+   "teil": "R",
+   "nr": 17,
+   "frage": "Welche Gebühren müssen als Funkamateur entrichtet werden?"
+  },
+  {
+   "id": "R-18",
+   "teil": "R",
+   "nr": 18,
+   "frage": "Definieren Sie den Begriff Amateurfunkdienst?"
+  },
+  {
+   "id": "R-19",
+   "teil": "R",
+   "nr": 19,
+   "frage": "Definieren Sie den Begriff Funkamateure?"
+  },
+  {
+   "id": "R-20",
+   "teil": "R",
+   "nr": 20,
+   "frage": "Definieren Sie den Begriff Amateurfunkstelle?"
+  },
+  {
+   "id": "R-21",
+   "teil": "R",
+   "nr": 21,
+   "frage": "Definieren Sie den Begriff Stationsverantwortlicher?"
+  },
+  {
+   "id": "R-22",
+   "teil": "R",
+   "nr": 22,
+   "frage": "Definieren Sie den Begriff Klubfunkstelle?"
+  },
+  {
+   "id": "R-23",
+   "teil": "R",
+   "nr": 23,
+   "frage": "Definieren Sie den Begriff Bakensender?"
+  },
+  {
+   "id": "R-24",
+   "teil": "R",
+   "nr": 24,
+   "frage": "Definieren Sie den Begriff Relaisfunkstelle?"
+  },
+  {
+   "id": "R-25",
+   "teil": "R",
+   "nr": 25,
+   "frage": "Darf Amateurfunk von Nichtamateuren abgehört werden?"
+  },
+  {
+   "id": "R-26",
+   "teil": "R",
+   "nr": 26,
+   "frage": "Voraussetzungen zur Erlangung einer Amateurfunkbewilligung?"
+  },
+  {
+   "id": "R-27",
+   "teil": "R",
+   "nr": 27,
+   "frage": "Wie und wo ist ein Antrag auf Erteilung einer Amateurfunkbewilligung zu stellen?"
+  },
+  {
+   "id": "R-28",
+   "teil": "R",
+   "nr": 28,
+   "frage": "Rufzeichen und Sonderrufzeichen?"
+  },
+  {
+   "id": "R-29",
+   "teil": "R",
+   "nr": 29,
+   "frage": "Wozu berechtigt eine Amateurfunkbewilligung?"
+  },
+  {
+   "id": "R-30",
+   "teil": "R",
+   "nr": 30,
+   "frage": "Unter welchen Voraussetzungen dürfen Aussendungen durchgeführt werden?"
+  },
+  {
+   "id": "R-31",
+   "teil": "R",
+   "nr": 31,
+   "frage": "Wie ist der Amateurfunkverkehr abzuwickeln?"
+  },
+  {
+   "id": "R-32",
+   "teil": "R",
+   "nr": 32,
+   "frage": "Definieren Sie den Begriff Not- und Katastrophenfunkverkehr?"
+  },
+  {
+   "id": "R-33",
+   "teil": "R",
+   "nr": 33,
+   "frage": "Wo können Sie erfahren, unter welchen technischen Parametern (Sendeart, Leistungsstufe, Einschränkungen, etc.) Sie mit Ihrer Lizenzklasse in welchem Frequenzband Amateurfunk betreiben dürfen?"
+  },
+  {
+   "id": "R-34",
+   "teil": "R",
+   "nr": 34,
+   "frage": "Was ist ein und wozu gibt es ein Funktagebuch?"
+  },
+  {
+   "id": "R-35",
+   "teil": "R",
+   "nr": 35,
+   "frage": "In welchem Umfang ist Mitbenutzung einer Amateurfunkstelle möglich?"
+  },
+  {
+   "id": "R-36",
+   "teil": "R",
+   "nr": 36,
+   "frage": "Wer ist für Amtshandlungen nach dem Amateurfunkgesetz zuständig?"
+  },
+  {
+   "id": "R-37",
+   "teil": "R",
+   "nr": 37,
+   "frage": "Nennen Sie einige Verwaltungsstrafbestimmungen in Bezug auf den Amateurfunk?"
+  },
+  {
+   "id": "R-38",
+   "teil": "R",
+   "nr": 38,
+   "frage": "Was ist eine CEPT - Lizenz? (oder CEPT - Novizen - Lizenz)"
+  },
+  {
+   "id": "R-39",
+   "teil": "R",
+   "nr": 39,
+   "frage": "Was darf ein ausländischer CEPT - Lizenz Inhaber oder CEPT – Novizen - Lizenz in Österreich ohne eigene österreichische Bewilligung?"
+  },
+  {
+   "id": "R-40",
+   "teil": "R",
+   "nr": 40,
+   "frage": "Was bedeutet der Begriff Reziprozität und nennen Sie ein Beispiel?"
+  },
+  {
+   "id": "R-41",
+   "teil": "R",
+   "nr": 41,
+   "frage": "Nennen Sie die Bewilligungsklassen und wozu berechtigen diese?"
+  },
+  {
+   "id": "R-42",
+   "teil": "R",
+   "nr": 42,
+   "frage": "Welche Leistungsstufen kennen Sie und nennen Sie deren Merkmale?"
+  },
+  {
+   "id": "R-43",
+   "teil": "R",
+   "nr": 43,
+   "frage": "Unter welchen Voraussetzungen kann eine Amateurfunkbewilligung für die Leistungsstufe C erteilt werden?"
+  },
+  {
+   "id": "R-44",
+   "teil": "R",
+   "nr": 44,
+   "frage": "Unter welchen Voraussetzungen kann eine Amateurfunkbewilligung für die Leistungsstufe D erteilt werden?"
+  },
+  {
+   "id": "R-45",
+   "teil": "R",
+   "nr": 45,
+   "frage": "Was bedeutet der Status eines Funkdienstes (Primär, Primär/Exklusiv(Pex), Sekundär, ISM)?"
+  },
+  {
+   "id": "R-46",
+   "teil": "R",
+   "nr": 46,
+   "frage": "Ist die Verwendung der Betriebsart Telegraphie an eine bestimmte Voraussetzungen gebunden?"
+  },
+  {
+   "id": "R-47",
+   "teil": "R",
+   "nr": 47,
+   "frage": "Wann wird eine schädliche Störung als solche behandelt?"
+  },
+  {
+   "id": "R-48",
+   "teil": "R",
+   "nr": 48,
+   "frage": "Was gilt für einen Amateurfunkbetrieb auf Schiffen und in Flugzeugen?"
+  },
+  {
+   "id": "R-49",
+   "teil": "R",
+   "nr": 49,
+   "frage": "Welche Aussendungen dürfen von einer Amateurfunkstelle empfangen werden?"
+  },
+  {
+   "id": "R-50",
+   "teil": "R",
+   "nr": 50,
+   "frage": "Was darf der Nachrichteninhalt einer Amateurfunkaussendung sein?"
+  },
+  {
+   "id": "R-51",
+   "teil": "R",
+   "nr": 51,
+   "frage": "Gibt es eine Möglichkeit, dass ein Funkamateur, der die Prüfungskategorie 3 erfolgreich abgelegt hat, auf anderen Frequenzen als dem 2m / 70cm-Band Funkverkehr haben darf?"
+  },
+  {
+   "id": "R-52",
+   "teil": "R",
+   "nr": 52,
+   "frage": "Wer darf eine Relaisfunkstelle errichten / betreiben / benutzen und wie ist deren Rufzeichen auszusenden?"
+  },
+  {
+   "id": "R-53",
+   "teil": "R",
+   "nr": 53,
+   "frage": "Was haben Sie zu tun, wenn Sie Funkverkehr mit einer nicht bewilligten Amateurfunkstelle haben und mit wem dürfen Sie keinen Amateurfunkverkehr haben?"
+  },
+  {
+   "id": "R-54",
+   "teil": "R",
+   "nr": 54,
+   "frage": "Welche besonderen Aufgaben hat die ITU in Bezug auf Funkdienste und welche Ausschüsse sind dafür zuständig?"
+  },
+  {
+   "id": "R-55",
+   "teil": "R",
+   "nr": 55,
+   "frage": "Was bedeutet missbräuchliche Verwendung von Funkanlagen?"
+  },
+  {
+   "id": "R-56",
+   "teil": "R",
+   "nr": 56,
+   "frage": "Was hat der Inhaber einer Amateurfunkstelle zu tun, wenn er nicht bei dieser Stelle anwesend ist?"
+  },
+  {
+   "id": "R-57",
+   "teil": "R",
+   "nr": 57,
+   "frage": "Welche Bestimmungen sind beim Betrieb einer Amateurfunkstelle im Ausland zu beachten?"
+  },
+  {
+   "id": "R-58",
+   "teil": "R",
+   "nr": 58,
+   "frage": "Unter welchen Voraussetzungen darf der Inhaber einer Amateurfunkbewilligung der Bewilligungsklasse 3 im Ausland Amateurfunkbetrieb durchführen?"
+  },
+  {
+   "id": "R-59",
+   "teil": "R",
+   "nr": 59,
+   "frage": "Wozu berechtigt eine Amateurfunkbewilligung der Klasse 4?"
+  },
+  {
+   "id": "R-60",
+   "teil": "R",
+   "nr": 60,
+   "frage": "Aufgrund welcher internationalen Regelung dürfen Funkamateure aus bestimmten Ländern auch ohne individuelle Gastzulassung vorübergehend in Österreich Amateurfunk ausüben?"
+  },
+  {
+   "id": "R-61",
+   "teil": "R",
+   "nr": 61,
+   "frage": "Unter welchen Voraussetzungen ist die Verbindung von Amateurfunkstellen mittels Internettechnologie zulässig?"
+  },
+  {
+   "id": "B14-01",
+   "teil": "B14",
+   "nr": 1,
+   "frage": "Wie eröffnen Sie einen Funkverkehr in Phonie, wie in Telegraphie?"
+  },
+  {
+   "id": "B14-02",
+   "teil": "B14",
+   "nr": 2,
+   "frage": "Was ist das gebräuchliche Minimum einer Amateurfunkverbindung?"
+  },
+  {
+   "id": "B14-03",
+   "teil": "B14",
+   "nr": 3,
+   "frage": "Welche Bedeutung haben die Q-Gruppen im allgemeinen? Beispiele:",
+   "liste": [
+    {
+     "kuerzel": "QRM",
+     "bedeutung": "ich werde gestört (Fremdstörungen)"
+    },
+    {
+     "kuerzel": "QSO",
+     "bedeutung": "ich habe Verbindung mit... (im Amateurgebrauch auch Bezeichnung für eine Funkverbindung)"
+    },
+    {
+     "kuerzel": "QSY",
+     "bedeutung": "wechseln Sie auf die Frequenz... kHz (im Amateurgebrauch statt einer Frequenz oft das Amateurband)"
+    },
+    {
+     "kuerzel": "QSL",
+     "bedeutung": "ich werde Ihnen eine Empfangsbestätigung geben (im Amateurgebrauch allgemeiner Hinweis, dass eine Meldung verstanden wurde und Bezeichnung für die „Funkbestätigungskarte/QSL-Karte“)"
+    },
+    {
+     "kuerzel": "QRP",
+     "bedeutung": "vermindern Sie die Sendeleistung (im Amateurgebrauch auch Hinweis, dass mit geringer Sendeleistung gearbeitet wird)"
+    },
+    {
+     "kuerzel": "QTR",
+     "bedeutung": "es ist...... Uhr GMT (UTC)"
+    },
+    {
+     "kuerzel": "QRS",
+     "bedeutung": "geben Sie langsamer (eventuell gefolgt von der erwünschten Anzahl Worte pro Minute = WPM)"
+    },
+    {
+     "kuerzel": "QRX",
+     "bedeutung": "ich werde Sie um... Uhr auf... kHz wieder rufen (im Amateurgebrauch als allgemeiner Hinweis, dass man später gerufen wird, derzeit aber warten soll)"
+    },
+    {
+     "kuerzel": "QRO",
+     "bedeutung": "erhöhen Sie Ihre Sendeleistung"
+    },
+    {
+     "kuerzel": "QRV",
+     "bedeutung": "ich bin betriebsbereit"
+    },
+    {
+     "kuerzel": "QSP",
+     "bedeutung": "ich werde an.... weiterübermitteln"
+    },
+    {
+     "kuerzel": "QRG",
+     "bedeutung": "Ihre genaue Frequenz ist.... kHz"
+    },
+    {
+     "kuerzel": "QRT",
+     "bedeutung": "stellen Sie die Aussendung(en) ein (im Amateurgebrauch auch für „ ich stelle den Funkbetrieb ein!“)"
+    },
+    {
+     "kuerzel": "QRU",
+     "bedeutung": "ich habe nichts für Sie vorliegen (im Amateurgebrauch die Mitteilung, dass alle Informationen übermittelt wurden; wird am Ende eines QSOs verwendet)"
+    },
+    {
+     "kuerzel": "QRN",
+     "bedeutung": "ich habe atmosphärische Störungen (1 = keine, 2 = schwach, 3 = mäßige, 4 = starke, 5 = sehr starke)"
+    },
+    {
+     "kuerzel": "QRB",
+     "bedeutung": "die Entfernung zwischen unseren beiden Stationen ist....km"
+    },
+    {
+     "kuerzel": "QTH",
+     "bedeutung": "mein Standort ist....."
+    },
+    {
+     "kuerzel": "QSB",
+     "bedeutung": "Ihre Zeichen weisen Fading auf (= die Empfangsfeldstärke schwankt)."
+    }
+   ]
+  },
+  {
+   "id": "B14-04",
+   "teil": "B14",
+   "nr": 4,
+   "frage": "Sie wollen, dass Ihre Gegenstation die Sendeleistung vermindert - welche Q-Gruppe verwenden Sie?"
+  },
+  {
+   "id": "B14-05",
+   "teil": "B14",
+   "nr": 5,
+   "frage": "Was bedeuten die Hinweise „5 UP’ bzw. “10 DOWN\"?"
+  },
+  {
+   "id": "B14-06",
+   "teil": "B14",
+   "nr": 6,
+   "frage": "Sie wollen in einen bestehenden Funkverkehr einsteigen - wie führen Sie das durch?"
+  },
+  {
+   "id": "B14-07",
+   "teil": "B14",
+   "nr": 7,
+   "frage": "Welche betrieblichen Auswirkungen haben die besonderen Ausbreitungsbedingungen auf Kurzwelle?"
+  },
+  {
+   "id": "B14-08",
+   "teil": "B14",
+   "nr": 8,
+   "frage": "Welche betriebliche Auswirkung hat die Bodenwellen-Ausbreitung?"
+  },
+  {
+   "id": "B14-09",
+   "teil": "B14",
+   "nr": 9,
+   "frage": "Welche betriebliche Auswirkung hat die Raumwellen-Ausbreitung, in welchem Frequenzbereich ist sie von Bedeutung?"
+  },
+  {
+   "id": "B14-10",
+   "teil": "B14",
+   "nr": 10,
+   "frage": "Welche betriebliche Bedeutung hat die kritische Frequenz?"
+  },
+  {
+   "id": "B14-11",
+   "teil": "B14",
+   "nr": 11,
+   "frage": "Welche betriebliche Bedeutung haben die Begriffe “MUF” und “LUF”?"
+  },
+  {
+   "id": "B14-12",
+   "teil": "B14",
+   "nr": 12,
+   "frage": "Was versteht man unter Fading auf Kurzwelle, wodurch entsteht Fading und wie reagieren Sie, um den Funkverkehr aufrecht zu erhalten?"
+  },
+  {
+   "id": "B14-13",
+   "teil": "B14",
+   "nr": 13,
+   "frage": "Ausbreitung von Funkwellen - Ausbreitungsmerkmale in den verschiedenen Amateurfunk Frequenzbereichen?"
+  },
+  {
+   "id": "B14-14",
+   "teil": "B14",
+   "nr": 14,
+   "frage": "Welchen Einfluß hat die Ionosphäre auf die Ausbreitung. von Funkwellen über 30 MHz?"
+  },
+  {
+   "id": "B14-15",
+   "teil": "B14",
+   "nr": 15,
+   "frage": "Erklären Sie die Begriffe Fresnelzone, Geländeschnitt"
+  },
+  {
+   "id": "B14-16",
+   "teil": "B14",
+   "nr": 16,
+   "frage": "Was ist die tote Zone, was ein Skip?"
+  },
+  {
+   "id": "B14-17",
+   "teil": "B14",
+   "nr": 17,
+   "frage": "Wovon hängt die maximal erzielbare Reichweite auf Kurzwelle ab?"
+  },
+  {
+   "id": "B14-18",
+   "teil": "B14",
+   "nr": 18,
+   "frage": "Was verstehen Sie unter kurzem - was unter langem Weg?"
+  },
+  {
+   "id": "B14-19",
+   "teil": "B14",
+   "nr": 19,
+   "frage": "Was verstehen Sie unter dem Dämmerungseffekt?"
+  },
+  {
+   "id": "B14-20",
+   "teil": "B14",
+   "nr": 20,
+   "frage": "Was verstehen Sie unter der „Grey-Line“, welche Besonderheiten in der Funkausbreitung können auftreten?"
+  },
+  {
+   "id": "B14-21",
+   "teil": "B14",
+   "nr": 21,
+   "frage": "Beschreiben Sie den Aufbau der lonosphäre und welche betriebliche Konsequenzen ergeben sich daraus?"
+  },
+  {
+   "id": "B14-22",
+   "teil": "B14",
+   "nr": 22,
+   "frage": "Wie verhalten sich die lonosphärenschichten im Tagesverlauf bzw. im Jahresverlauf?"
+  },
+  {
+   "id": "B14-23",
+   "teil": "B14",
+   "nr": 23,
+   "frage": "Welchen Einfluss hat die geographische Breite auf die Kurzwellenausbreitung?"
+  },
+  {
+   "id": "B14-24",
+   "teil": "B14",
+   "nr": 24,
+   "frage": "Was versteht man unter Sonnenaktivität, unter der Sonnenfleckenrelativzahl, unter dem „Solar- Flux“? - welchen Einfluss hat sie auf die Kurzwellenausbreitung?"
+  },
+  {
+   "id": "B14-25",
+   "teil": "B14",
+   "nr": 25,
+   "frage": "Welchen Zyklen unterliegen die Ausbreitungsbedingungen auf Kurzwelle?"
+  },
+  {
+   "id": "B14-26",
+   "teil": "B14",
+   "nr": 26,
+   "frage": "Beschreiben Sie das charakteristische Ausbreitungsverhalten in den dem Amateurfunkdienst zugewiesenen Frequenzbändern unter 30 MHz?"
+  },
+  {
+   "id": "B14-27",
+   "teil": "B14",
+   "nr": 27,
+   "frage": "Was versteht man unter einem Mögel-Dellinger-Effekt und welche betriebliche Auswirkungen hat er?"
+  },
+  {
+   "id": "B14-28",
+   "teil": "B14",
+   "nr": 28,
+   "frage": "Welche Auswirkungen haben Polarlicht - Erscheinungen auf die Kurzwellenausbreitung?"
+  },
+  {
+   "id": "B14-29",
+   "teil": "B14",
+   "nr": 29,
+   "frage": "Welche Faktoren können den Funkbetrieb auf Kurzwelle beeinflussen?"
+  },
+  {
+   "id": "B14-30",
+   "teil": "B14",
+   "nr": 30,
+   "frage": "Wie wirkt sich die Tageszeit auf die Ausbreitung in den Kurzwellenbändern bis 40m aus? (160m /80m-/40m-Band)"
+  },
+  {
+   "id": "B14-31",
+   "teil": "B14",
+   "nr": 31,
+   "frage": "Was verstehen Sie unter „Sporadic – E - Verbindungen“?"
+  },
+  {
+   "id": "B14-32",
+   "teil": "B14",
+   "nr": 32,
+   "frage": "Was verstehen Sie unter „Short - Skips“?"
+  },
+  {
+   "id": "B14-33",
+   "teil": "B14",
+   "nr": 33,
+   "frage": "Was verstehen Sie unter einem Notverkehr, wie wird er angekündigt?"
+  },
+  {
+   "id": "B14-34",
+   "teil": "B14",
+   "nr": 34,
+   "frage": "Sie empfangen einen Notruf – woran erkennen Sie diesen und wie haben Sie sich zu verhalten?"
+  },
+  {
+   "id": "B14-35",
+   "teil": "B14",
+   "nr": 35,
+   "frage": "Auf welchen Bändern könnten Sie einen Notruf empfangen?"
+  },
+  {
+   "id": "B14-36",
+   "teil": "B14",
+   "nr": 36,
+   "frage": "Welche Sendearten sind im Kurzwellenbereich zulässig?"
+  },
+  {
+   "id": "B14-37",
+   "teil": "B14",
+   "nr": 37,
+   "frage": "Müssen Sie ein Funktagebuch führen und welche Angaben muss es enthalten?"
+  },
+  {
+   "id": "B14-38",
+   "teil": "B14",
+   "nr": 38,
+   "frage": "Was verstehen Sie im Telegraphiebetrieb unter „BK-Verkehr“?"
+  },
+  {
+   "id": "B14-39",
+   "teil": "B14",
+   "nr": 39,
+   "frage": "Was verstehen Sie unter UTC (GMT) - Zusammenhang zu Lokalzeit, Sommerzeit"
+  },
+  {
+   "id": "B14-40",
+   "teil": "B14",
+   "nr": 40,
+   "frage": "Nennen Sie die konkreten Frequenzbereiche, die dem Amateurfunkdienst in den jeweiligen Frequenzbändern zugewiesen sind (5 Beispiele)"
+  },
+  {
+   "id": "B14-41",
+   "teil": "B14",
+   "nr": 41,
+   "frage": "Wie arbeiten Sie mit ausländischen Amateurfunkstationen zusammen, die einen anderen/erweiterten Bandbereich benutzen? (Beispiele: 40m, 80m)?"
+  },
+  {
+   "id": "B14-42",
+   "teil": "B14",
+   "nr": 42,
+   "frage": "Was bedeuten die folgenden Abkürzungen? (5 Abkürzungen aus der folgenden Liste)",
+   "liste": [
+    {
+     "kuerzel": "BK",
+     "bedeutung": "engl. break (Aufforderung zur Unterbrechung)"
+    },
+    {
+     "kuerzel": "CQ",
+     "bedeutung": "an alle (Funkstellen)"
+    },
+    {
+     "kuerzel": "CW",
+     "bedeutung": "engl. continuous wave / Telegraphie"
+    },
+    {
+     "kuerzel": "DE",
+     "bedeutung": "von"
+    },
+    {
+     "kuerzel": "K",
+     "bedeutung": "kommen"
+    },
+    {
+     "kuerzel": "PSE",
+     "bedeutung": "engl. please / bitte"
+    },
+    {
+     "kuerzel": "RST",
+     "bedeutung": "Rapport (R = engl. Readability / Lesbarkeit; S = engl. Signalstrengh / Lautstärke; T = engl. Tonequality / Signalqualität, nur für CW)"
+    },
+    {
+     "kuerzel": "R",
+     "bedeutung": "engl. roger / verstanden"
+    },
+    {
+     "kuerzel": "N",
+     "bedeutung": "engl. no / nein"
+    },
+    {
+     "kuerzel": "UR",
+     "bedeutung": "engl your / dein, deine"
+    },
+    {
+     "kuerzel": "FB",
+     "bedeutung": "engl. faible / gut"
+    },
+    {
+     "kuerzel": "DX",
+     "bedeutung": "Weitverbindung"
+    },
+    {
+     "kuerzel": "RPT",
+     "bedeutung": "engl. Repeat / wiederholen"
+    },
+    {
+     "kuerzel": "HW",
+     "bedeutung": "engl. how? / wie?"
+    },
+    {
+     "kuerzel": "CL",
+     "bedeutung": "engl. close / für „ich schließe die Funkstelle“"
+    }
+   ]
+  },
+  {
+   "id": "B14-43",
+   "teil": "B14",
+   "nr": 43,
+   "frage": "Wie wirkt sich Polarisationsfading auf den Kurzwellenbetrieb aus?"
+  },
+  {
+   "id": "B14-44",
+   "teil": "B14",
+   "nr": 44,
+   "frage": "Was versteht man unter Schwund im Kurzwellenbereich und wie reagieren Sie, um den Funkverkehr aufrecht zu erhalten?"
+  },
+  {
+   "id": "B14-45",
+   "teil": "B14",
+   "nr": 45,
+   "frage": "Welche Maßnahmen ergreifen Sie, wenn Sie darauf aufmerksam gemacht werden, dass Ihre Aussendung „splattert“?"
+  },
+  {
+   "id": "B14-46",
+   "teil": "B14",
+   "nr": 46,
+   "frage": "Was ist ein „Pile-Up“ - wie verhalten Sie sich richtig?"
+  },
+  {
+   "id": "B14-47",
+   "teil": "B14",
+   "nr": 47,
+   "frage": "Was verstehen Sie unter den Begriffen MAYDAY - SECURITEE - SILENCE MAYDAY – MAYDAY RELAY?"
+  },
+  {
+   "id": "B14-48",
+   "teil": "B14",
+   "nr": 48,
+   "frage": "Welche Mess- und Kontrollgeräte sind bei einer Amateurfunkstelle vorgeschrieben?"
+  },
+  {
+   "id": "B14-49",
+   "teil": "B14",
+   "nr": 49,
+   "frage": "Was ist bei der Abstimmung des Leistungsverstärkers einer Amateurfunkstelle zu beachten?"
+  },
+  {
+   "id": "B14-50",
+   "teil": "B14",
+   "nr": 50,
+   "frage": "Wie wird ein Funkrufzeichen allgemein bzw. ein Amateurfunkrufzeichen aufgebaut – nach welcher Vorschrift?"
+  },
+  {
+   "id": "B14-51",
+   "teil": "B14",
+   "nr": 51,
+   "frage": "Buchstabieren Sie folgende Worte bzw. den folgenden Text nach dem internationalen Buchstabieralphabet (Worte oder kurzer Text nach Wahl des Prüfers)"
+  },
+  {
+   "id": "B14-52",
+   "teil": "B14",
+   "nr": 52,
+   "frage": "Was ist beim Betrieb an den Bandgrenzen zu beachten?"
+  },
+  {
+   "id": "B14-53",
+   "teil": "B14",
+   "nr": 53,
+   "frage": "Nennen Sie Beispiele österreichischer Amateurfunkrufzeichen mit Zusätzen (z.B.: am, mm, /1)."
+  },
+  {
+   "id": "B14-54",
+   "teil": "B14",
+   "nr": 54,
+   "frage": "Nennen Sie die Landeskenner von fünf Nachbarländern und von fünf weiteren Ländern."
+  },
+  {
+   "id": "B14-55",
+   "teil": "B14",
+   "nr": 55,
+   "frage": "Was bedeuten die Ziffern im österreichischen Amateurfunkrufzeichen, welche Rufzeichenzusätze sind zulässig?"
+  },
+  {
+   "id": "B14-56",
+   "teil": "B14",
+   "nr": 56,
+   "frage": "Welche Bestimmungen sind beim Betrieb im 160m - Band zu beachten?"
+  },
+  {
+   "id": "B14-57",
+   "teil": "B14",
+   "nr": 57,
+   "frage": "Welche Betriebsverfahren werden bei Scatter - Verbindungen verwendet?"
+  },
+  {
+   "id": "B14-58",
+   "teil": "B14",
+   "nr": 58,
+   "frage": "Welche Betriebsverfahren werden bei Meteorscatter - Verbindungen angewendet?"
+  },
+  {
+   "id": "B14-59",
+   "teil": "B14",
+   "nr": 59,
+   "frage": "Erklären Sie die Betriebsabwicklung bei Relaisbetrieb."
+  },
+  {
+   "id": "B14-60",
+   "teil": "B14",
+   "nr": 60,
+   "frage": "Was versteht man unter „EME - Verbindungen“ - welches Betriebsverfahren wird angewendet?"
+  },
+  {
+   "id": "B14-61",
+   "teil": "B14",
+   "nr": 61,
+   "frage": "Was verstehen Sie unter Packet Radio - welches Betriebsverfahren wird angewendet?"
+  },
+  {
+   "id": "B14-62",
+   "teil": "B14",
+   "nr": 62,
+   "frage": "Was verstehen Sie unter den Begriffen Mailbox, Digipeater, Netzknoten und welche betriebliche Besonderheiten sind zu beachten?"
+  },
+  {
+   "id": "B14-63",
+   "teil": "B14",
+   "nr": 63,
+   "frage": "Erklären Sie die Begriffe Relaisfunkstelle, Transponder, Bakensender und welche betrieblichen Besonderheiten sind zu beachten?"
+  },
+  {
+   "id": "B14-64",
+   "teil": "B14",
+   "nr": 64,
+   "frage": "Erklären Sie die Betriebsabwicklung bei ATV-Betrieb."
+  },
+  {
+   "id": "B14-65",
+   "teil": "B14",
+   "nr": 65,
+   "frage": "Was ist bei Überreichweitenbedingungen zu beachten?"
+  },
+  {
+   "id": "B14-66",
+   "teil": "B14",
+   "nr": 66,
+   "frage": "Welchen Einfluss hat die Wahl des Standortes für UKW-Ausbreitung?"
+  },
+  {
+   "id": "B14-67",
+   "teil": "B14",
+   "nr": 67,
+   "frage": "Erklären Sie das Betriebsverfahren SSTV."
+  },
+  {
+   "id": "B14-68",
+   "teil": "B14",
+   "nr": 68,
+   "frage": "Nennen Sie Einflüsse, die die Lesbarkeit einer Funkverbindung verschlechtern."
+  },
+  {
+   "id": "B14-69",
+   "teil": "B14",
+   "nr": 69,
+   "frage": "Wie beurteilen Sie die Aussendung Ihrer Gegenstelle und wie wird diese Beurteilung der Gegenstelle mitgeteilt?"
+  },
+  {
+   "id": "B14-70",
+   "teil": "B14",
+   "nr": 70,
+   "frage": "Wie teilen Sie der Gegenstation Ihren Standort mit?"
+  },
+  {
+   "id": "B14-71",
+   "teil": "B14",
+   "nr": 71,
+   "frage": "Was ist ein „Contest“ - wie verhalten Sie sich richtig?"
+  },
+  {
+   "id": "B14-72",
+   "teil": "B14",
+   "nr": 72,
+   "frage": "Wie gehen Sie bei der Planung einer Amateurfunkverbindung zu einem bestimmten Ort vor?"
+  },
+  {
+   "id": "B14-73",
+   "teil": "B14",
+   "nr": 73,
+   "frage": "Was ist hinsichtlich der Herstellung oder Veränderung von Amateurfunkgeräten zu beachten?"
+  },
+  {
+   "id": "B14-74",
+   "teil": "B14",
+   "nr": 74,
+   "frage": "Beschreiben Sie das typische Ausbreitungsverhalten in den Frequenzbändern 6m - 2m und 70cm."
+  },
+  {
+   "id": "B3-01",
+   "teil": "B3",
+   "nr": 1,
+   "frage": "Frequenzbereich des 70cm-Amateurfunkbandes / 2m Bandes?"
+  },
+  {
+   "id": "B3-02",
+   "teil": "B3",
+   "nr": 2,
+   "frage": "Wie eröffnen Sie einen Sprechfunkverkehr?"
+  },
+  {
+   "id": "B3-03",
+   "teil": "B3",
+   "nr": 3,
+   "frage": "Wie sind Amateurfunkrufzeichen aufgebaut?"
+  },
+  {
+   "id": "B3-04",
+   "teil": "B3",
+   "nr": 4,
+   "frage": "Welche Zusätze zu einem Amateurfunkrufzeichen sind zulässig?"
+  },
+  {
+   "id": "B3-05",
+   "teil": "B3",
+   "nr": 5,
+   "frage": "Nennen Sie mindestens 5 Landeskenner der umliegenden Länder."
+  },
+  {
+   "id": "B3-06",
+   "teil": "B3",
+   "nr": 6,
+   "frage": "Wie beurteilen Sie das Signal Ihrer Gegenstation?"
+  },
+  {
+   "id": "B3-07",
+   "teil": "B3",
+   "nr": 7,
+   "frage": "Was versteht man unter \"S-Stufe(n)“?"
+  },
+  {
+   "id": "B3-08",
+   "teil": "B3",
+   "nr": 8,
+   "frage": "Was versteht man unter Not- und Katastrophenfunkverkehr, wie wird er gekennzeichnet?"
+  },
+  {
+   "id": "B3-09",
+   "teil": "B3",
+   "nr": 9,
+   "frage": "Wie nahe dürfen Sie beim Sendebetrieb an die Bandgrenze herangehen?"
+  },
+  {
+   "id": "B3-10",
+   "teil": "B3",
+   "nr": 10,
+   "frage": "Welche Sendearten sind mit der Bewilligungsklasse 3 zulässig und mit welcher maximalen Sendeleistung?"
+  },
+  {
+   "id": "B3-11",
+   "teil": "B3",
+   "nr": 11,
+   "frage": "Was versteht man unter einem Amateurfunkrelais, wozu dient es?"
+  },
+  {
+   "id": "B3-12",
+   "teil": "B3",
+   "nr": 12,
+   "frage": "Wie wickeln Sie einen Betrieb über ein Amateurfunkrelais ab?"
+  },
+  {
+   "id": "B3-13",
+   "teil": "B3",
+   "nr": 13,
+   "frage": "Buchstabieren Sie Ihren Vor- und Zunamen nach dem internationalen Buchstabieralphabet."
+  },
+  {
+   "id": "B3-14",
+   "teil": "B3",
+   "nr": 14,
+   "frage": "Wie verhalten Sie sich beim Empfang von Signalen mit \"Doppler - Shift\"?"
+  },
+  {
+   "id": "B3-15",
+   "teil": "B3",
+   "nr": 15,
+   "frage": "Was versteht man unter “Frequenzablage \" bei Relaisbetrieb?"
+  },
+  {
+   "id": "B3-16",
+   "teil": "B3",
+   "nr": 16,
+   "frage": "Nennen Sie drei anormale Ausbreitungsmöglichkeiten im 70 cm-Band oder 2m Band."
+  },
+  {
+   "id": "B3-17",
+   "teil": "B3",
+   "nr": 17,
+   "frage": "Welche Betriebsverfahren werden im Satellitenfunkverkehr angewendet?"
+  },
+  {
+   "id": "B3-18",
+   "teil": "B3",
+   "nr": 18,
+   "frage": "Was verstehen Sie unter \"Scatter - Verbindung\"?"
+  },
+  {
+   "id": "B3-19",
+   "teil": "B3",
+   "nr": 19,
+   "frage": "Was verstehen Sie unter „EME – Verbindung“?"
+  },
+  {
+   "id": "B3-20",
+   "teil": "B3",
+   "nr": 20,
+   "frage": "Was verstehen Sie unter \"Meteor - Scatter\"?"
+  },
+  {
+   "id": "B3-21",
+   "teil": "B3",
+   "nr": 21,
+   "frage": "Was verstehen Sie unter \"Tropo - Scatter\"?"
+  },
+  {
+   "id": "B3-22",
+   "teil": "B3",
+   "nr": 22,
+   "frage": "Was verstehen Sie unter Überreichweiten, was unter dem Funkhorizont?"
+  },
+  {
+   "id": "B3-23",
+   "teil": "B3",
+   "nr": 23,
+   "frage": "Wodurch werden starke Überreichweiten im 70 cm-Band verursacht?"
+  },
+  {
+   "id": "B3-24",
+   "teil": "B3",
+   "nr": 24,
+   "frage": "Wie verhalten Sie sich bei Überreichweitenbedingungen, wenn Sie im Relaisbetrieb arbeiten?"
+  },
+  {
+   "id": "B3-25",
+   "teil": "B3",
+   "nr": 25,
+   "frage": "Wie können Sie sich über die herrschenden Ausbreitungsbedingungen informieren?"
+  },
+  {
+   "id": "B3-26",
+   "teil": "B3",
+   "nr": 26,
+   "frage": "Welche Faktoren beeinflussen die erzielbare Reichweite im 2m-Band?"
+  },
+  {
+   "id": "B3-27",
+   "teil": "B3",
+   "nr": 27,
+   "frage": "Erklären Sie die Bedeutung der auch im Sprechfunk verwendeten Q - Gruppen:"
+  },
+  {
+   "id": "B3-28",
+   "teil": "B3",
+   "nr": 28,
+   "frage": "QSO - QSY - QRL. analog : QRM - QRB - QSB"
+  },
+  {
+   "id": "B3-29",
+   "teil": "B3",
+   "nr": 29,
+   "frage": "analog : QRT - QSL."
+  },
+  {
+   "id": "B3-30",
+   "teil": "B3",
+   "nr": 30,
+   "frage": "Erklären Sie die Bedeutung der im Sprechfunk verwendeten Abkürzungen 73- 55- 88- CL."
+  },
+  {
+   "id": "B3-31",
+   "teil": "B3",
+   "nr": 31,
+   "frage": "Was versteht man unter der Betriebsart \"Packet - Radio“, welche Betriebsverfahren werden dabei angewendet?"
+  },
+  {
+   "id": "B3-32",
+   "teil": "B3",
+   "nr": 32,
+   "frage": "Welche Faktoren beeinflussen die erzielbare Reichweite im 70cm-Band?"
+  },
+  {
+   "id": "B3-33",
+   "teil": "B3",
+   "nr": 33,
+   "frage": "Was verstehen Sie unter \"Split-Betrieb“?"
+  },
+  {
+   "id": "B3-34",
+   "teil": "B3",
+   "nr": 34,
+   "frage": "Welche Verfahren werden bei ATV-Betrieb im 70 cm-Band angewendet und welche Besonderheiten sind dabei zu beachten?"
+  },
+  {
+   "id": "B3-35",
+   "teil": "B3",
+   "nr": 35,
+   "frage": "Wie gehen Sie bei der Planung einer Amateurfunkverbindung zu einem bestimmten Ort vor?"
+  },
+  {
+   "id": "B3-36",
+   "teil": "B3",
+   "nr": 36,
+   "frage": "Wie teilen Sie der Gegenstation den Standort ihrer Amateurfunkstelle mit?"
+  },
+  {
+   "id": "B3-37",
+   "teil": "B3",
+   "nr": 37,
+   "frage": "Was ist hinsichtlich der Herstellung oder Veränderung von Geräten für den Amateurfunkverkehr im 2m oder 70 cm-Band zu beachten?"
+  },
+  {
+   "id": "B3-38",
+   "teil": "B3",
+   "nr": 38,
+   "frage": "Sie haben einen abstimmbaren Leistungsverstärker - wie stimmen Sie ihn ab?"
+  },
+  {
+   "id": "T34-01",
+   "teil": "T34",
+   "nr": 1,
+   "frage": "In welchem Zusammenhang stehen die Größen Strom – Spannung - Widerstand in einem Stromkreis?"
+  },
+  {
+   "id": "T34-02",
+   "teil": "T34",
+   "nr": 2,
+   "frage": "Was versteht man unter einem Kurzschluß - wie entsteht er?"
+  },
+  {
+   "id": "T34-03",
+   "teil": "T34",
+   "nr": 3,
+   "frage": "Nennen Sie Stromquellen"
+  },
+  {
+   "id": "T34-04",
+   "teil": "T34",
+   "nr": 4,
+   "frage": "Kenngrößen einer Gleichstromquelle"
+  },
+  {
+   "id": "T34-05",
+   "teil": "T34",
+   "nr": 5,
+   "frage": "Kenngrößen einer Wechselstromquelle - Gefahrengrenze?"
+  },
+  {
+   "id": "T34-06",
+   "teil": "T34",
+   "nr": 6,
+   "frage": "Nennen Sie die wichtigsten Eigenschaften von Ohm´schen Widerständen, Induktivitäten und Kapazitäten."
+  },
+  {
+   "id": "T34-07",
+   "teil": "T34",
+   "nr": 7,
+   "frage": "Was verstehen Sie unter dem Begriff „Fehlanpassung“?"
+  },
+  {
+   "id": "T34-08",
+   "teil": "T34",
+   "nr": 8,
+   "frage": "Was verstehen Sie unter dem Begriff „Transformation“?"
+  },
+  {
+   "id": "T34-09",
+   "teil": "T34",
+   "nr": 9,
+   "frage": "Prinzipieller Aufbau eines Kommunikationssystems."
+  },
+  {
+   "id": "T34-10",
+   "teil": "T34",
+   "nr": 10,
+   "frage": "Erläutern Sie die Wirkungsweise von Mikrophon und Lautsprecher bzw. Kopfhörer."
+  },
+  {
+   "id": "T34-11",
+   "teil": "T34",
+   "nr": 11,
+   "frage": "Prinzipieller Aufbau eines Senders"
+  },
+  {
+   "id": "T34-12",
+   "teil": "T34",
+   "nr": 12,
+   "frage": "Funktionsprinzip des Oszillators"
+  },
+  {
+   "id": "T34-13",
+   "teil": "T34",
+   "nr": 13,
+   "frage": "Prinzipieller Aufbau eines Empfängers"
+  },
+  {
+   "id": "T34-14",
+   "teil": "T34",
+   "nr": 14,
+   "frage": "Prinzip des Überlagerungsempfängers"
+  },
+  {
+   "id": "T34-15",
+   "teil": "T34",
+   "nr": 15,
+   "frage": "Was verstehen Sie unter dem Begriff Zwischenfrequenz?"
+  },
+  {
+   "id": "T34-16",
+   "teil": "T34",
+   "nr": 16,
+   "frage": "Was verstehen Sie unter dem Begriff Modulation?"
+  },
+  {
+   "id": "T34-17",
+   "teil": "T34",
+   "nr": 17,
+   "frage": "Kenngrößen der Amplitudenmodulation"
+  },
+  {
+   "id": "T34-18",
+   "teil": "T34",
+   "nr": 18,
+   "frage": "Kenngrößen der Frequenzmodulation"
+  },
+  {
+   "id": "T34-19",
+   "teil": "T34",
+   "nr": 19,
+   "frage": "Definieren Sie den Begriff „belegte Bandbreite“."
+  },
+  {
+   "id": "T34-20",
+   "teil": "T34",
+   "nr": 20,
+   "frage": "Arten und Vorteile der Einseitenbandmodulation?"
+  },
+  {
+   "id": "T34-21",
+   "teil": "T34",
+   "nr": 21,
+   "frage": "Begriff Dezibel (Werte fragen: zB 3 dB, 6 dB, 10 dB, 30 dB Leistungssteigerung)"
+  },
+  {
+   "id": "T34-22",
+   "teil": "T34",
+   "nr": 22,
+   "frage": "Was ist eine Diode - Wirkungsweise, Verwendung?"
+  },
+  {
+   "id": "T34-23",
+   "teil": "T34",
+   "nr": 23,
+   "frage": "Was ist ein Transistor - Wirkungsweise, Verwendung?"
+  },
+  {
+   "id": "T34-24",
+   "teil": "T34",
+   "nr": 24,
+   "frage": "Was versteht man unter „AGC“ und „AFC“?"
+  },
+  {
+   "id": "T34-25",
+   "teil": "T34",
+   "nr": 25,
+   "frage": "Erklären Sie die Empfängerkenngrößen - Empfindlichkeit, Eigenrauschen, Empfangsmischprodukte"
+  },
+  {
+   "id": "T34-26",
+   "teil": "T34",
+   "nr": 26,
+   "frage": "Was versteht man unter dem S/N - Verhältnis?"
+  },
+  {
+   "id": "T34-27",
+   "teil": "T34",
+   "nr": 27,
+   "frage": "Erklären Sie die Begriffe „digital“ und „analog“."
+  },
+  {
+   "id": "T34-28",
+   "teil": "T34",
+   "nr": 28,
+   "frage": "Was versteht man unter der Ausgangsleistung, was unter der Verlustleistung?"
+  },
+  {
+   "id": "T34-29",
+   "teil": "T34",
+   "nr": 29,
+   "frage": "Was versteht man unter der Strahlungsleistung? (Beispiel vorgeben, zB. Sender mit 10 W Ausgangsleistung; Antennenkabel mit 3 dB Dämpfung; Antenne mit 10 dB Gewinn)"
+  },
+  {
+   "id": "T34-30",
+   "teil": "T34",
+   "nr": 30,
+   "frage": "Begriff Speiseleitung (Antennenzuleitung) - Kenngrößen?"
+  },
+  {
+   "id": "T34-31",
+   "teil": "T34",
+   "nr": 31,
+   "frage": "Auswirkung(en) des Stehwellenverhältnisses (SWR)?"
+  },
+  {
+   "id": "T34-32",
+   "teil": "T34",
+   "nr": 32,
+   "frage": "Kenngrößen einer Antenne am Beispiel des Dipols"
+  },
+  {
+   "id": "T34-33",
+   "teil": "T34",
+   "nr": 33,
+   "frage": "Vertikalantenne - Eigenschaften"
+  },
+  {
+   "id": "T34-34",
+   "teil": "T34",
+   "nr": 34,
+   "frage": "Die Yagi-Antenne - Aufbau, Eigenschaften, Kenngrößen"
+  },
+  {
+   "id": "T34-35",
+   "teil": "T34",
+   "nr": 35,
+   "frage": "Dipolkombinationen (Zeilen, Spalten)"
+  },
+  {
+   "id": "T34-36",
+   "teil": "T34",
+   "nr": 36,
+   "frage": "Die Parabolantenne - Aufbau, Eigenschaften, Kenngrößen"
+  },
+  {
+   "id": "T34-37",
+   "teil": "T34",
+   "nr": 37,
+   "frage": "Mobilantennen - Aufbau, Eigenschaften, Kenngrößen, Montageort"
+  },
+  {
+   "id": "T34-38",
+   "teil": "T34",
+   "nr": 38,
+   "frage": "Grundausrüstung einer Amateurfunkstelle für Sprechfunk (Komponenten)"
+  },
+  {
+   "id": "T34-39",
+   "teil": "T34",
+   "nr": 39,
+   "frage": "Grundausrüstung einer Amateurfunkstelle für Packet Radio"
+  },
+  {
+   "id": "T34-40",
+   "teil": "T34",
+   "nr": 40,
+   "frage": "Grundausrüstung einer Amateurfunkstelle für ATV-Betrieb"
+  },
+  {
+   "id": "T34-41",
+   "teil": "T34",
+   "nr": 41,
+   "frage": "Was versteht man unter Betriebserde- was unter Blitzschutzerde?"
+  },
+  {
+   "id": "T34-42",
+   "teil": "T34",
+   "nr": 42,
+   "frage": "Was versteht man unter BCI, TVI?"
+  },
+  {
+   "id": "T34-43",
+   "teil": "T34",
+   "nr": 43,
+   "frage": "Maßnahmen gegen BCI, TVI?"
+  },
+  {
+   "id": "T34-44",
+   "teil": "T34",
+   "nr": 44,
+   "frage": "Was versteht man unter dem \"SQUELCH“ - wozu dient er?"
+  },
+  {
+   "id": "T34-45",
+   "teil": "T34",
+   "nr": 45,
+   "frage": "Wie bestimmt man die Resonanzfrequenz einer Antenne?"
+  },
+  {
+   "id": "T34-46",
+   "teil": "T34",
+   "nr": 46,
+   "frage": "Was ist ein SWR-Meter, wo und wie wird es eingesetzt?"
+  },
+  {
+   "id": "T34-47",
+   "teil": "T34",
+   "nr": 47,
+   "frage": "Was versteht man unter einem \"Antennen-Tuner\"?"
+  },
+  {
+   "id": "T34-48",
+   "teil": "T34",
+   "nr": 48,
+   "frage": "Was versteht man unter \"Dopplershift\"?"
+  },
+  {
+   "id": "T34-49",
+   "teil": "T34",
+   "nr": 49,
+   "frage": "Komponenten einer Amateurfunkstation für Satellitenfunk"
+  },
+  {
+   "id": "T34-50",
+   "teil": "T34",
+   "nr": 50,
+   "frage": "Abstrahlung und Ausbreitung elektromagnetischer Wellen, Feldstärke?"
+  },
+  {
+   "id": "T34-51",
+   "teil": "T34",
+   "nr": 51,
+   "frage": "Was versteht man unter Freiraumausbreitung?"
+  },
+  {
+   "id": "T34-52",
+   "teil": "T34",
+   "nr": 52,
+   "frage": "Welche Einflüsse haben Hindernisse auf die UKW-Ausbreitung?"
+  },
+  {
+   "id": "T34-53",
+   "teil": "T34",
+   "nr": 53,
+   "frage": "Definieren Sie den Begriff „Schädliche Störung“?"
+  },
+  {
+   "id": "T34-54",
+   "teil": "T34",
+   "nr": 54,
+   "frage": "Definieren Sie den Begriff „Senderleistung“?"
+  },
+  {
+   "id": "T34-55",
+   "teil": "T34",
+   "nr": 55,
+   "frage": "Definieren Sie den Begriff „Spitzenleistung“?"
+  },
+  {
+   "id": "T34-56",
+   "teil": "T34",
+   "nr": 56,
+   "frage": "Definieren Sie den Begriff „unerwünschte Aussendung“?"
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 236" role="img" aria-labelledby="t-bw">
+  <title id="t-bw">Widerstand abhängig von der Frequenz: Der ohmsche Widerstand R bleibt gleich. Der Blindwiderstand der Spule X L steigt mit der Frequenz, der des Kondensators X C sinkt. Spule sperrt also Hochfrequenz, Kondensator sperrt Gleichstrom.</title>
+  <line class="linie" x1="40" y1="190" x2="290" y2="190"/>
+  <line class="linie" x1="40" y1="190" x2="40" y2="16"/>
+  <text x="290" y="210" text-anchor="end" class="klein">Frequenz →</text>
+  <text x="26" y="44" text-anchor="end" class="klein">Ω</text>
+  <text x="40" y="210" text-anchor="middle" class="klein">0</text>
+  <!-- R -->
+  <line class="duenn" stroke-width="2.5" x1="40" y1="110" x2="280" y2="110"/>
+  <text x="284" y="106" text-anchor="end" class="fett">R</text>
+  <!-- XL -->
+  <line class="akzent" x1="40" y1="190" x2="250" y2="24"/>
+  <text x="290" y="64" text-anchor="end" class="a">XL Spule</text>
+  <!-- XC -->
+  <path class="ok" d="M52,20 C62,120 100,168 280,178"/>
+  <text x="64" y="24" class="ok-t">XC Kondensator</text>
+  <text x="150" y="232" text-anchor="middle" class="klein">Spule sperrt HF, C sperrt DC</text>
+</svg>

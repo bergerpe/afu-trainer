@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 250" role="img" aria-labelledby="t-swr">
+  <title id="t-swr">Das SWR-Meter sitzt zwischen Sender und Antennenkabel. Es misst die hinlaufende Leistung zur Antenne und die von der Antenne reflektierte, rücklaufende Leistung. Darunter die Skala: 1 zu 1 ideal, bis 1 zu 1,5 gut, ab 1 zu 3 problematisch.</title>
+  <defs>
+    <marker id="swr-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" class="akzent-f"/></marker>
+    <marker id="swr-b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" class="duenn"/></marker>
+  </defs>
+  <rect class="flaeche" x="6" y="50" width="72" height="40" rx="4"/>
+  <text x="42" y="75" text-anchor="middle">Sender</text>
+  <rect class="flaeche-a" x="100" y="50" width="56" height="40" rx="4"/>
+  <text x="128" y="75" text-anchor="middle" class="fett">SWR</text>
+  <line class="linie" x1="78" y1="70" x2="100" y2="70"/>
+  <line class="linie" x1="156" y1="70" x2="262" y2="70" stroke-width="3"/>
+  <text x="208" y="88" text-anchor="middle" class="klein">Kabel</text>
+  <path class="linie" d="M270,70 L270,20 M258,20 L270,34 L282,20 M262,70 L270,70"/>
+  <line class="akzent" x1="166" y1="40" x2="252" y2="40" marker-end="url(#swr-a)"/>
+  <text x="166" y="30" class="a">hin</text>
+  <line class="duenn" stroke-width="2" stroke-dasharray="5 4" x1="252" y1="104" x2="170" y2="104" marker-end="url(#swr-b)"/>
+  <text x="290" y="126" text-anchor="end" class="klein">rück (reflektiert)</text>
+  <!-- Skala -->
+  <rect class="flaeche" x="10" y="160" width="280" height="22" rx="4"/>
+  <rect x="10" y="160" width="70" height="22" rx="4" class="ok-f" opacity="0.35"/>
+  <rect x="200" y="160" width="90" height="22" rx="4" class="rot-f" opacity="0.3"/>
+  <text x="10" y="200" class="ok-t">1:1</text>
+  <text x="80" y="200" text-anchor="middle" class="klein">1,5</text>
+  <text x="200" y="200" text-anchor="middle" class="klein">3</text>
+  <text x="10" y="222" class="klein">ideal – gut</text>
+  <text x="290" y="222" text-anchor="end" class="rot-t">zu hoch</text>
+  <text x="150" y="246" text-anchor="middle" class="klein">Stehwellenverhältnis</text>
+</svg>

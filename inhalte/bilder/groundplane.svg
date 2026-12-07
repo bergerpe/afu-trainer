@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 250" role="img" aria-labelledby="t-gp">
+  <title id="t-gp">Groundplane-Antenne: ein senkrechter Strahler von einer Viertelwellenlänge, darunter schräg nach unten geneigte Radials als Gegengewicht, gespeist über ein Koaxialkabel. Die Abstrahlung ist flach und in alle Himmelsrichtungen gleich.</title>
+  <defs><marker id="gp-p" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" class="akzent-f"/></marker></defs>
+  <line class="linie" x1="150" y1="20" x2="150" y2="130" stroke-width="3"/>
+  <path class="linie" d="M146,134 L80,170 M154,134 L220,170 M150,136 L120,182 M150,136 L180,182" stroke-width="2.5"/>
+  <line class="duenn" x1="150" y1="136" x2="150" y2="236" stroke-width="3"/>
+  <text x="160" y="232" class="klein">Koax</text>
+  <path class="duenn" d="M170,20 L180,20 M170,130 L180,130 M175,20 L175,130"/>
+  <text x="186" y="64" class="fett">λ/4</text>
+  <text x="186" y="82" class="klein">Strahler</text>
+  <text x="10" y="200" class="klein">Radials</text>
+  <text x="290" y="200" text-anchor="end" class="klein">(Gegengewicht)</text>
+  <!-- flache Abstrahlung -->
+  <line class="akzent" x1="138" y1="110" x2="20" y2="104" marker-end="url(#gp-p)"/>
+  <line class="akzent" x1="186" y1="110" x2="290" y2="104" marker-end="url(#gp-p)"/>
+  <text x="10" y="132" class="a">flach,</text>
+  <text x="290" y="132" text-anchor="end" class="a">rundum</text>
+</svg>

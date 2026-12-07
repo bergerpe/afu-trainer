@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 372" role="img" aria-labelledby="t-sender">
+  <title id="t-sender">Blockschaltbild Sender: Oszillator, Modulator mit dem Mikrofon, gegebenenfalls Mischer auf die Sendefrequenz, Treiber und Endstufe, Tiefpassfilter gegen Oberwellen, Antenne.</title>
+  <defs><marker id="tx-p" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" class="akzent-f"/></marker></defs>
+  <g class="akzent">
+    <line x1="95" y1="44" x2="95" y2="64" marker-end="url(#tx-p)"/>
+    <line x1="95" y1="100" x2="95" y2="120" marker-end="url(#tx-p)"/>
+    <line x1="95" y1="156" x2="95" y2="176" marker-end="url(#tx-p)"/>
+    <line x1="95" y1="212" x2="95" y2="232" marker-end="url(#tx-p)"/>
+    <line x1="95" y1="268" x2="95" y2="288" marker-end="url(#tx-p)"/>
+    <line x1="95" y1="324" x2="95" y2="340"/>
+    <line x1="212" y1="82" x2="172" y2="82" marker-end="url(#tx-p)"/>
+  </g>
+  <rect class="flaeche" x="20" y="10" width="150" height="34" rx="4"/>
+  <text x="95" y="32" text-anchor="middle">Oszillator</text>
+  <rect class="flaeche" x="20" y="66" width="150" height="34" rx="4"/>
+  <text x="95" y="88" text-anchor="middle">Modulator</text>
+  <rect class="flaeche" x="20" y="122" width="150" height="34" rx="4" stroke-dasharray="5 4"/>
+  <text x="95" y="144" text-anchor="middle">Mischer</text>
+  <text x="180" y="144" class="klein">ggf.</text>
+  <rect class="flaeche" x="20" y="178" width="150" height="34" rx="4"/>
+  <text x="95" y="200" text-anchor="middle">Treiber</text>
+  <rect class="flaeche-a" x="20" y="234" width="150" height="34" rx="4"/>
+  <text x="95" y="256" text-anchor="middle" class="fett">Endstufe</text>
+  <text x="180" y="256" class="klein">Leistung</text>
+  <rect class="flaeche-a" x="20" y="290" width="150" height="34" rx="4"/>
+  <text x="95" y="312" text-anchor="middle" class="fett">Tiefpass</text>
+  <text x="180" y="304" class="klein">sperrt</text>
+  <text x="180" y="320" class="klein">Oberwellen</text>
+  <!-- Mikrofon -->
+  <rect class="linie" x="226" y="62" width="16" height="26" rx="8"/>
+  <path class="linie" d="M220,80 a14,14 0 0 0 28,0 M234,94 L234,104 M224,104 L244,104"/>
+  <text x="234" y="124" text-anchor="middle" class="klein">Mikrofon</text>
+  <!-- Antenne -->
+  <path class="linie" d="M95,340 L95,366 M83,366 L95,352 L107,366" transform="rotate(180 95 353)"/>
+  <text x="115" y="362" class="klein">Antenne</text>
+</svg>

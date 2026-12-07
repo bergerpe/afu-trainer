@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 210" role="img" aria-labelledby="t-ohm">
+  <title id="t-ohm">Stromkreis: Eine Spannungsquelle U treibt den Strom I durch den Widerstand R. Daneben das Merkdreieck: U oben, R und I unten. Zudecken, was man sucht: U gleich R mal I, I gleich U durch R, R gleich U durch I.</title>
+  <defs><marker id="ohm-p" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" class="akzent-f"/></marker></defs>
+  <!-- Stromkreis -->
+  <path class="linie" d="M40,40 L140,40 L140,70 M140,130 L140,160 L40,160 L40,118 M40,82 L40,40"/>
+  <line class="linie" x1="24" y1="82" x2="56" y2="82" stroke-width="2.5"/>
+  <line class="linie" x1="31" y1="118" x2="49" y2="118" stroke-width="4"/>
+  <rect class="flaeche-a" x="128" y="70" width="24" height="60"/>
+  <text x="8" y="106" class="fett">U</text>
+  <text x="160" y="106" class="fett">R</text>
+  <line class="akzent" x1="70" y1="30" x2="110" y2="30" marker-end="url(#ohm-p)"/>
+  <text x="90" y="22" text-anchor="middle" class="a">I</text>
+  <text x="90" y="190" text-anchor="middle" class="klein">Stromkreis</text>
+  <!-- Dreieck -->
+  <path class="linie" d="M240,30 L292,150 L188,150 Z"/>
+  <line class="linie" x1="210" y1="100" x2="270" y2="100"/>
+  <line class="linie" x1="240" y1="100" x2="240" y2="150"/>
+  <text x="240" y="88" text-anchor="middle" class="a">U</text>
+  <text x="220" y="135" text-anchor="middle" class="fett">R</text>
+  <text x="260" y="135" text-anchor="middle" class="fett">I</text>
+  <text x="240" y="174" text-anchor="middle" class="klein">U = R · I</text>
+  <text x="240" y="194" text-anchor="middle" class="klein">I = U / R</text>
+</svg>

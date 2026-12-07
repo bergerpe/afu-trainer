@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 236" role="img" aria-labelledby="t-bb">
+  <title id="t-bb">Belegte Bandbreite: der Frequenzbereich, in dem 99 Prozent der Leistung liegen. Darunter und darüber darf je nur 0,5 Prozent liegen. Typische Werte: CW unter 0,2 kHz, SSB 2,7 kHz, AM 6 kHz, FM 12 kHz.</title>
+  <line class="linie" x1="10" y1="120" x2="290" y2="120"/>
+  <path class="flaeche" d="M20,120 C50,118 60,112 80,104 L80,120 Z"/>
+  <path class="flaeche" d="M220,104 C240,112 250,118 280,120 L220,120 Z"/>
+  <path class="flaeche-a" d="M80,104 C100,40 200,40 220,104 L220,120 L80,120 Z"/>
+  <text x="150" y="96" text-anchor="middle" class="a">99 %</text>
+  <text x="50" y="100" text-anchor="middle" class="klein">0,5 %</text>
+  <text x="250" y="100" text-anchor="middle" class="klein">0,5 %</text>
+  <path class="duenn" d="M80,128 L80,144 M220,128 L220,144 M80,136 L220,136"/>
+  <text x="150" y="158" text-anchor="middle" class="fett">belegte Bandbreite</text>
+  <text x="10" y="188" class="klein">CW 0,2</text>
+  <text x="104" y="188" class="klein">SSB 2,7</text>
+  <text x="206" y="188" class="klein">AM 6</text>
+  <text x="10" y="210" class="klein">FM 12</text>
+  <text x="104" y="210" class="klein">(kHz)</text>
+</svg>

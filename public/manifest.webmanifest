@@ -1,0 +1,12 @@
+{
+  "name": "AFU-Trainer – Amateurfunkprüfung",
+  "short_name": "AFU-Trainer",
+  "lang": "de-AT",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#ffffff",
+  "theme_color": "#c2410c",
+  "icons": [{ "src": "favicon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 200" role="img" aria-labelledby="t-at">
+  <title id="t-at">Antennentuner zwischen Sender und Antenne: Spulen und Kondensatoren transformieren die Impedanz der Antennenanlage auf 50 Ohm. Der Sender sieht ein gutes SWR; auf der Leitung zur Antenne bleibt die Fehlanpassung bestehen.</title>
+  <rect class="flaeche" x="6" y="50" width="70" height="40" rx="4"/>
+  <text x="41" y="75" text-anchor="middle">Sender</text>
+  <rect class="flaeche-a" x="104" y="40" width="92" height="60" rx="4"/>
+  <path class="linie" d="M116,62 h10 a5,5 0 0 1 10,0 a5,5 0 0 1 10,0 a5,5 0 0 1 10,0 h8"/>
+  <path class="linie" d="M172,62 v10 M164,72 h16 M164,78 h16 M172,78 v10"/>
+  <path class="duenn" d="M160,86 L186,68"/>
+  <text x="150" y="122" text-anchor="middle" class="fett">Tuner</text>
+  <line class="linie" x1="76" y1="70" x2="104" y2="70"/>
+  <line class="linie" x1="196" y1="70" x2="264" y2="70" stroke-width="3"/>
+  <path class="linie" d="M272,70 L272,20 M260,20 L272,34 L284,20 M264,70 L272,70"/>
+  <text x="90" y="150" text-anchor="middle" class="ok-t">SWR gut</text>
+  <text x="90" y="168" text-anchor="middle" class="klein">50 Ω</text>
+  <text x="232" y="150" text-anchor="middle" class="rot-t">SWR bleibt</text>
+  <text x="232" y="168" text-anchor="middle" class="klein">beliebig</text>
+  <text x="150" y="196" text-anchor="middle" class="klein">Die Antenne wird nicht besser</text>
+</svg>

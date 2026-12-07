@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 220" role="img" aria-labelledby="t-par">
+  <title id="t-par">Parabolantenne: Der Erreger sitzt im Brennpunkt vor dem Spiegel. Der Spiegel lenkt die Wellen parallel nach vorne – wie ein Scheinwerfer. Daraus entstehen sehr hoher Gewinn und ein schmaler Öffnungswinkel.</title>
+  <path class="linie" stroke-width="3" d="M150,20 Q-50,110 150,200"/>
+  <circle cx="70" cy="110" r="6" class="akzent-f"/>
+  <path class="duenn" d="M50,110 L64,110"/>
+  <g class="akzent" stroke-width="1.5">
+    <path d="M70,110 L86,56 L290,56"/><path d="M70,110 L58.3,84 L290,84"/>
+    <path d="M70,110 L58.3,136 L290,136"/><path d="M70,110 L86,164 L290,164"/>
+  </g>
+  <text x="96" y="106" class="a">Erreger</text>
+  <text x="96" y="124" class="klein">im Brennpunkt</text>
+  <text x="290" y="40" text-anchor="end" class="fett">gebündelt</text>
+  <text x="10" y="214" class="klein">Spiegel: viele λ groß</text>
+</svg>
