@@ -1,0 +1,631 @@
+        Fragenkatalog für den Amateurfunkdienst
+
+
+1. Rechtliche Bestimmungen
+1.1. Bewilligungsklassen 1, 3 und 4
+
+
+2. Betrieb und Fertigkeiten
+2.1. Bewilligungsklassen 1 und 4
+2.2. Bewilligungsklassen 3
+
+
+3. Technik
+3.1. Bewilligungsklassen 1
+3.2. Bewilligungsklassen 3 und 4
+LEERSEITE
+                                                     Inhaltsverzeichnis
+
+
+
+Vorwort zum Fragenkatalog Amateurfunk ....................................................................................... 4
+1.    Rechtliche Bestimmungen für alle Bewilligungsklassen ........................................................... 5
+2.    Betrieb und Fertigkeiten ........................................................................................................... 8
+      2.1      Bewilligungsklasse 1 und 4 ........................................................................................... 8
+      2.2.     Bewilligungsklasse 3 ................................................................................................... 12
+3.    Technische Grundlagen ......................................................................................................... 14
+      3.1.     Bewilligungsklasse 1 ................................................................................................... 14
+      3.1.     Bewilligungsklasse 3 und 4 ......................................................................................... 18
+
+
+
+
+Fragenkatalog Amateurfunk 2009
+                                                                                                                              Seite 3 von 20
+                                 Vorwort zum Fragenkatalog Amateurfunk
+
+In diesem Dokument werdenZur Erleichterung des Überblicks über den Prüfungsumfang die Fragen für die
+Amateurfunkprüfung aller Amateurfunk - Bewilligungsklassen (1, 3 und 4) zusammengefasst.
+
+Die Fragenspiegel wurden in Zusammenarbeit mit Funkamateuren entwickelt und beruhen auf den
+einschlägigen Vorgaben der CEPT. Die durch die Novellierung der Amateurfunkverordnung erfolgte
+Erweiterung des Berechtigungsumfanges der Bewilligungsklasse 3 sowie die Einführung der
+Bewilligungsklasse 4 sind berücksichtigt.
+
+Grundsätzlich ist anzumerken, dass die Fragen allgemein gehalten sind und vom Prüfer in Abhängigkeit
+vom Gesprächsverlauf während der Prüfung ausformuliert werden.
+
+Die untenstehende Tabelle zeigt eine Übersicht, welcher Fragenspiegel zur jeweiligen Bewilligungsklasse
+gehört.
+
+                                      Bewilligungsklasse   Bewilligungsklasse   Bewilligungsklasse
+         Prüfungsgegenstand                    1                    3                    4
+                                                             Fragenkatalog
+      Recht                                   1                    1                    1
+      Betrieb und Fertigkeiten                1                    3                    1
+      Technische Grundlagen                   1                    3                    3
+
+
+Auf Antrag kann zusätzlich eine Prüfung in Morsetelegraphie abgelegt werden. Für die Prüfung kann eine
+beliebige Morsetaste nach Wahl verwendet werden. Eine Standard Morsetaste wird vom Fernmeldebüro zur
+Verfügung gestellt. Andere Arten von Morsetasten kann der Antragsteller beistellen.
+Handelt es sich dabei um eine einfache Morsetaste, die nur einen Kontakt aufweist, können diese mittels
+Bananenstecker angeschlossen werden. Für andere Tasten hat der Antragsteller ein geeignetes Gerät zur
+Hörbarmachung der Zeichen über Lautsprecher und Kopfhörer beizustellen.
+Jedenfalls müssen die Zeichen manuell gegeben werden, Speicherienrichtungen sind unzulässig bzw.
+müssen deaktiviert werden. Die Entscheidung über die Zulässigkeit einer Morsetaste trifft der Prüfer.
+
+Wir wünschen Ihnen viel Erfolg bei der Prüfung!
+
+
+
+
+Fragenkatalog Amateurfunk 2009
+                                                                                              Seite 4 von 20
+1. Rechtliche Bestimmungen für alle Bewilligungsklassen
+
+ 01      Welche gesetzlichen Bestimmungen sind für den Amateurfunk maßgeblich?
+ 02      Was ist die ITU?
+ 03      Welche Zwecke verfolgt der internationale Fernmeldevertrag?
+ 04      Welche Aufgaben hat das Radiocommunication Bureau?
+ 05      Was ist die CEPT und welche Bedeutung hat sie?
+ 06      Was ist die VO Funk (Radio Regulations) und was regelt sie?
+ 07      Definieren Sie den Begriff „Funkanlage“ im Sinne des TKG.
+ 08      Erläutern Sie den Unterschied zwischen einem Telekommunikationsdienst und dem
+         Amateurfunkdienst?
+ 09      Wann erlischt eine Bewilligung?
+ 10      Was kann passieren, wenn Sie ohne oder ohne entsprechende Amateurfunkbewilligung Amateurfunk
+         betreiben?
+ 11      Welche Funkanlagen sind bewilligungspflichtig, welche Art der Bewilligungen gibt es?
+ 12      Sie ändern den Standort Ihrer Funkanlage – was haben Sie zu tun?
+ 13      Was versteht man unter dem Aufsichtsrecht der Fernmeldebehörden über
+         Telekommunikationsanlagen?
+ 14      Ein Organ der Fernmeldebehörde will ihre Funkanlage überprüfen, was haben Sie zu tun?
+ 15      Welche Geheimhaltungspflichten treffen Sie als Funkamateur?
+ 16      Was kann die Fernmeldebehörde machen, falls Sie einen anderen Funkdienst stören?
+ 17      Welche Gebühren müssen als Funkamateur entrichtet werden?
+ 18      Definieren Sie den Begriff Amateurfunkdienst?
+ 19      Definieren Sie den Begriff Funkamateure?
+ 20      Definieren Sie den Begriff Amateurfunkstelle?
+ 21      Definieren Sie den Begriff Stationsverantwortlicher?
+ 22      Definieren Sie den Begriff Klubfunkstelle?
+ 23      Definieren Sie den Begriff Bakensender?
+ 24      Definieren Sie den Begriff Relaisfunkstelle?
+ 25      Darf Amateurfunk von Nichtamateuren abgehört werden?
+ 26      Voraussetzungen zur Erlangung einer Amateurfunkbewilligung?
+ 27      Wie und wo ist ein Antrag auf Erteilung einer Amateurfunkbewilligung zu stellen?
+
+
+Fragenkatalog Amateurfunk 2009
+                                                                                                Seite 5 von 20
+ 28      Rufzeichen und Sonderrufzeichen?
+ 29      Wozu berechtigt eine Amateurfunkbewilligung?
+ 30      Unter welchen Voraussetzungen dürfen Aussendungen durchgeführt werden?
+ 31      Wie ist der Amateurfunkverkehr abzuwickeln?
+ 32      Definieren Sie den Begriff Not- und Katastrophenfunkverkehr?
+ 33      Wo können Sie erfahren, unter welchen technischen Parametern (Sendeart, Leistungsstufe,
+         Einschränkungen, etc.) Sie mit Ihrer Lizenzklasse in welchem Frequenzband Amateurfunk betreiben
+         dürfen?
+ 34      Was ist ein und wozu gibt es ein Funktagebuch?
+ 35      In welchem Umfang ist Mitbenutzung einer Amateurfunkstelle möglich?
+ 36      Wer ist für Amtshandlungen nach dem Amateurfunkgesetz zuständig?
+ 37      Nennen Sie einige Verwaltungsstrafbestimmungen in Bezug auf den Amateurfunk?
+ 38      Was ist eine CEPT - Lizenz? (oder CEPT - Novizen - Lizenz)
+ 39      Was darf ein ausländischer CEPT - Lizenz Inhaber oder CEPT – Novizen - Lizenz in Österreich ohne
+         eigene österreichische Bewilligung?
+ 40      Was bedeutet der Begriff Reziprozität und nennen Sie ein Beispiel?
+ 41      Nennen Sie die Bewilligungsklassen und wozu berechtigen diese?
+ 42      Welche Leistungsstufen kennen Sie und nennen Sie deren Merkmale?
+ 43      Unter welchen Voraussetzungen kann eine Amateurfunkbewilligung für die Leistungsstufe C erteilt
+         werden?
+ 44      Unter welchen Voraussetzungen kann eine Amateurfunkbewilligung für die Leistungsstufe D erteilt
+         werden?
+ 45      Was bedeutet der Status eines Funkdienstes (Primär, Primär/Exklusiv(Pex), Sekundär, ISM)?
+ 46      Ist die Verwendung der Betriebsart Telegraphie an eine bestimmte Voraussetzungen gebunden?
+ 47      Wann wird eine schädliche Störung als solche behandelt?
+ 48      Was gilt für einen Amateurfunkbetrieb auf Schiffen und in Flugzeugen?
+ 49      Welche Aussendungen dürfen von einer Amateurfunkstelle empfangen werden?
+ 50      Was darf der Nachrichteninhalt einer Amateurfunkaussendung sein?
+ 51      Gibt es eine Möglichkeit, dass ein Funkamateur, der die Prüfungskategorie 3 erfolgreich abgelegt hat,
+         auf anderen Frequenzen als dem 2m / 70cm-Band Funkverkehr haben darf?
+ 52      Wer darf eine Relaisfunkstelle errichten / betreiben / benutzen und wie ist deren Rufzeichen
+         auszusenden?
+ 53      Was haben Sie zu tun, wenn Sie Funkverkehr mit einer nicht bewilligten Amateurfunkstelle haben und
+         mit wem dürfen Sie keinen Amateurfunkverkehr haben?
+
+
+Fragenkatalog Amateurfunk 2009
+                                                                                                  Seite 6 von 20
+ 54      Welche besonderen Aufgaben hat die ITU in Bezug auf Funkdienste und welche Ausschüsse sind
+         dafür zuständig?
+ 55      Was bedeutet missbräuchliche Verwendung von Funkanlagen?
+ 56      Was hat der Inhaber einer Amateurfunkstelle zu tun, wenn er nicht bei dieser Stelle anwesend ist?
+ 57      Welche Bestimmungen sind beim Betrieb einer Amateurfunkstelle im Ausland zu beachten?
+ 58      Unter welchen Voraussetzungen darf der Inhaber einer Amateurfunkbewilligung der
+         Bewilligungsklasse 3 im Ausland Amateurfunkbetrieb durchführen?
+ 59      Wozu berechtigt eine Amateurfunkbewilligung der Klasse 4?
+ 60      Aufgrund welcher internationalen Regelung dürfen Funkamateure aus bestimmten Ländern auch
+         ohne individuelle Gastzulassung vorübergehend in Österreich Amateurfunk ausüben?
+ 61      Unter welchen Voraussetzungen ist die Verbindung von Amateurfunkstellen mittels
+         Internettechnologie zulässig?
+
+
+
+
+Fragenkatalog Amateurfunk 2009
+                                                                                                 Seite 7 von 20
+2. Betrieb und Fertigkeiten
+
+2.1     Betrieb und Fertigkeiten – Bewilligungsklasse 1 und 4
+
+ 01      Wie eröffnen Sie einen Funkverkehr in Phonie, wie in Telegraphie?
+ 02      Was ist das gebräuchliche Minimum einer Amateurfunkverbindung?
+         Welche Bedeutung haben die Q-Gruppen im allgemeinen?
+         Beispiele:
+         - QRM ich werde gestört (Fremdstörungen),
+         - QSO      ich habe Verbindung mit ... (im Amateurgebrauch auch Bezeichnung für eine
+                    Funkverbindung)
+         - QSY      wechseln Sie auf die Frequenz ... kHz (im Amateurgebrauch statt einer Frequenz oft
+                    das Amateurband),
+         - QSL      ich werde Ihnen eine Empfangsbestätigung geben (im Amateurgebrauch allgemeiner
+                    Hinweis, dass eine Meldung verstanden wurde u n d Bezeichnung für die
+                    „Funkbestätigungskarte/QSL-Karte“)
+         - QRP      vermindern Sie die Sendeleistung (im Amateurgebrauch auch Hinweis, dass mit
+                    geringer Sendeleistung gearbeitet wird)
+         - QTR      es ist ...... Uhr GMT (UTC)
+         - QRS      geben Sie langsamer (eventuell gefolgt von der erwünschten Anzahl Worte pro Minute =
+                    WPM),
+ 03
+         - QRX      ich werde Sie um ... Uhr auf ... kHz wieder rufen (im Amateurgebrauch als allgemeiner
+                    Hinweis, dass man später gerufen wird, derzeit aber warten soll),
+         - QRO      erhöhen Sie Ihre Sendeleistung
+         - QRV      ich bin betriebsbereit
+         - QSP      ich werde an .... weiterübermitteln,
+         - QRG      Ihre genaue Frequenz ist .... kHz
+         - QRT      stellen Sie die Aussendung(en) ein (im Amateurgebrauch auch für „ ich stelle den
+                    Funkbetrieb ein!“)
+         - QRU      ich habe nichts für Sie vorliegen (im Amateurgebrauch die Mitteilung, dass alle
+                    Informationen übermittelt wurden; wird am Ende eines QSOs verwendet),
+         - QRN      ich habe atmosphärische Störungen (1 = keine, 2 = schwach, 3 = mäßige, 4 = starke, 5
+                    = sehr starke),
+         - QRB      die Entfernung zwischen unseren beiden Stationen ist....km
+         - QTH      mein Standort ist .....
+         - QSB      Ihre Zeichen weisen Fading auf (= die Empfangsfeldstärke schwankt).
+         Sie wollen, dass Ihre Gegenstation die Sendeleistung vermindert - welche Q-Gruppe verwenden
+ 04
+         Sie?
+ 05      Was bedeuten die Hinweise „5 UP’ bzw. “10 DOWN"?
+
+Fragenkatalog Amateurfunk 2009
+                                                                                                Seite 8 von 20
+ 06      Sie wollen in einen bestehenden Funkverkehr einsteigen - wie führen Sie das durch?
+         Welche betrieblichen Auswirkungen haben die besonderen Ausbreitungsbedingungen auf
+ 07
+         Kurzwelle?
+ 08      Welche betriebliche Auswirkung hat die Bodenwellen-Ausbreitung?
+         Welche betriebliche Auswirkung hat die Raumwellen-Ausbreitung, in welchem Frequenzbereich ist
+ 09
+         sie von Bedeutung?
+ 10      Welche betriebliche Bedeutung hat die kritische Frequenz?
+ 11      Welche betriebliche Bedeutung haben die Begriffe “MUF” und “LUF”?
+         Was versteht man unter Fading auf Kurzwelle, wodurch entsteht Fading und wie reagieren Sie,
+ 12
+         um den Funkverkehr aufrecht zu erhalten?
+         Ausbreitung von Funkwellen - Ausbreitungsmerkmale in den verschiedenen Amateurfunk
+ 13
+         Frequenzbereichen?
+ 14      Welchen Einfluß hat die Ionosphäre auf die Ausbreitung. von Funkwellen über 30 MHz ?
+ 15      Erklären Sie die Begriffe Fresnelzone, Geländeschnitt
+ 16      Was ist die tote Zone, was ein Skip?
+ 17      Wovon hängt die maximal erzielbare Reichweite auf Kurzwelle ab?
+ 18      Was verstehen Sie unter kurzem - was unter langem Weg?
+ 19      Was verstehen Sie unter dem Dämmerungseffekt?
+         Was verstehen Sie unter der „Grey-Line“, welche Besonderheiten in der Funkausbreitung können
+ 20
+         auftreten?
+         Beschreiben Sie den Aufbau der lonosphäre und welche betriebliche Konsequenzen ergeben sich
+ 21
+         daraus?
+ 22      Wie verhalten sich die lonosphärenschichten im Tagesverlauf bzw. im Jahresverlauf?
+ 23      Welchen Einfluss hat die geographische Breite auf die Kurzwellenausbreitung?
+         Was versteht man unter Sonnenaktivität, unter der Sonnenfleckenrelativzahl, unter dem „Solar-
+ 24
+         Flux“? - welchen Einfluss hat sie auf die Kurzwellenausbreitung?
+ 25      Welchen Zyklen unterliegen die Ausbreitungsbedingungen auf Kurzwelle?
+         Beschreiben Sie das charakteristische Ausbreitungsverhalten in den dem Amateurfunkdienst
+ 26
+         zugewiesenen Frequenzbändern unter 30 MHz?
+         Was versteht man unter einem Mögel-Dellinger-Effekt und welche betriebliche Auswirkungen hat
+ 27
+         er?
+ 28      Welche Auswirkungen haben Polarlicht - Erscheinungen auf die Kurzwellenausbreitung?
+ 29      Welche Faktoren können den Funkbetrieb auf Kurzwelle beeinflussen?
+         Wie wirkt sich die Tageszeit auf die Ausbreitung in den Kurzwellenbändern bis 40m aus? (160m­
+ 30
+         /80m-/40m-Band)
+
+
+Fragenkatalog Amateurfunk 2009
+                                                                                                Seite 9 von 20
+ 31      Was verstehen Sie unter „Sporadic – E - Verbindungen“?
+ 32      Was verstehen Sie unter „Short - Skips“?
+ 33      Was verstehen Sie unter einem Notverkehr, wie wird er angekündigt?
+ 34      Sie empfangen einen Notruf – woran erkennen Sie diesen und wie haben Sie sich zu verhalten?
+ 35      Auf welchen Bändern könnten Sie einen Notruf empfangen?
+ 36      Welche Sendearten sind im Kurzwellenbereich zulässig?
+ 37      Müssen Sie ein Funktagebuch führen und welche Angaben muss es enthalten?
+ 38      Was verstehen Sie im Telegraphiebetrieb unter „BK-Verkehr“?
+ 39      Was verstehen Sie unter UTC (GMT) - Zusammenhang zu Lokalzeit, Sommerzeit
+         Nennen Sie die konkreten Frequenzbereiche, die dem Amateurfunkdienst in den jeweiligen
+ 40
+         Frequenzbändern zugewiesen sind (5 Beispiele)
+         Wie arbeiten Sie mit ausländischen Amateurfunkstationen zusammen, die einen
+ 41
+         anderen/erweiterten Bandbereich benutzen? (Beispiele: 40m, 80m) ?
+         Was bedeuten die folgenden Abkürzungen? (5 Abkürzungen aus der folgenden Liste)
+         BK      engl. break (Aufforderung zur Unterbrechung)
+         CQ      an alle (Funkstellen)
+         CW      engl. continuous wave / Telegraphie
+         DE      von
+         K       kommen
+         PSE     engl. please / bitte
+         RST     Rapport (R = engl. Readability / Lesbarkeit; S = engl. Signalstrengh / Lautstärke; T = engl.
+ 42              Tonequality / Signalqualität, nur für CW)
+         R       engl. roger / verstanden
+         N       engl. no / nein
+         UR      engl your / dein, deine
+         FB      engl. faible / gut
+         DX      Weitverbindung
+         RPT     engl. Repeat / wiederholen
+         HW      engl. how? / wie?
+         CL      engl. close / für „ich schließe die Funkstelle“
+ 43      Wie wirkt sich Polarisationsfading auf den Kurzwellenbetrieb aus?
+         Was versteht man unter Schwund im Kurzwellenbereich und wie reagieren Sie, um den
+ 44
+         Funkverkehr aufrecht zu erhalten?
+         Welche Maßnahmen ergreifen Sie, wenn Sie darauf aufmerksam gemacht werden, dass Ihre
+ 45
+         Aussendung „splattert“?
+ 46      Was ist ein „Pile-Up“ - wie verhalten Sie sich richtig?
+         Was verstehen Sie unter den Begriffen MAYDAY - SECURITEE - SILENCE MAYDAY – MAYDAY
+ 47
+         RELAY?
+ 48      Welche Mess- und Kontrollgeräte sind bei einer Amateurfunkstelle vorgeschrieben?
+
+Fragenkatalog Amateurfunk 2009
+                                                                                                  Seite 10 von 20
+ 49      Was ist bei der Abstimmung des Leistungsverstärkers einer Amateurfunkstelle zu beachten?
+         Wie wird ein Funkrufzeichen allgemein bzw. ein Amateurfunkrufzeichen aufgebaut – nach welcher
+ 50
+         Vorschrift?
+         Buchstabieren Sie folgende Worte bzw. den folgenden Text nach dem internationalen
+ 51
+         Buchstabieralphabet (Worte oder kurzer Text nach Wahl des Prüfers)
+ 52      Was ist beim Betrieb an den Bandgrenzen zu beachten?
+ 53      Nennen Sie Beispiele österreichischer Amateurfunkrufzeichen mit Zusätzen ( z.B.: am, mm, /1 ).
+ 54      Nennen Sie die Landeskenner von fünf Nachbarländern und von fünf weiteren Ländern.
+         Was bedeuten die Ziffern im österreichischen Amateurfunkrufzeichen, welche Rufzeichenzusätze
+ 55
+         sind zulässig?
+ 56      Welche Bestimmungen sind beim Betrieb im 160m - Band zu beachten?
+ 57      Welche Betriebsverfahren werden bei Scatter - Verbindungen verwendet?
+ 58      Welche Betriebsverfahren werden bei Meteorscatter - Verbindungen angewendet?
+ 59      Erklären Sie die Betriebsabwicklung bei Relaisbetrieb.
+ 60      Was versteht man unter „EME - Verbindungen“ - welches Betriebsverfahren wird angewendet?
+ 61      Was verstehen Sie unter Packet Radio - welches Betriebsverfahren wird angewendet?
+         Was verstehen Sie unter den Begriffen Mailbox, Digipeater, Netzknoten und welche betriebliche
+ 62
+         Besonderheiten sind zu beachten?
+         Erklären Sie die Begriffe Relaisfunkstelle, Transponder, Bakensender und welche betrieblichen
+ 63
+         Besonderheiten sind zu beachten?
+ 64      Erklären Sie die Betriebsabwicklung bei ATV-Betrieb.
+ 65      Was ist bei Überreichweitenbedingungen zu beachten?
+ 66      Welchen Einfluss hat die Wahl des Standortes für UKW-Ausbreitung?
+ 67      Erklären Sie das Betriebsverfahren SSTV.
+ 68      Nennen Sie Einflüsse, die die Lesbarkeit einer Funkverbindung verschlechtern.
+         Wie beurteilen Sie die Aussendung Ihrer Gegenstelle und wie wird diese Beurteilung der
+ 69
+         Gegenstelle mitgeteilt?
+ 70      Wie teilen Sie der Gegenstation Ihren Standort mit?
+ 71      Was ist ein „Contest“ - wie verhalten Sie sich richtig?
+ 72      Wie gehen Sie bei der Planung einer Amateurfunkverbindung zu einem bestimmten Ort vor?
+ 73      Was ist hinsichtlich der Herstellung oder Veränderung von Amateurfunkgeräten zu beachten?
+ 74      Beschreiben Sie das typische Ausbreitungsverhalten in den Frequenzbändern 6m - 2m und 70cm.
+
+
+
+
+Fragenkatalog Amateurfunk 2009
+                                                                                               Seite 11 von 20
+2.2.     Betrieb und Fertigkeiten – Bewilligungsklasse 3
+
+ 01      Frequenzbereich des 70cm-Amateurfunkbandes / 2m Bandes ?
+ 02      Wie eröffnen Sie einen Sprechfunkverkehr?
+ 03      Wie sind Amateurfunkrufzeichen aufgebaut?
+ 04      Welche Zusätze zu einem Amateurfunkrufzeichen sind zulässig?
+ 05      Nennen Sie mindestens 5 Landeskenner der umliegenden Länder.
+ 06      Wie beurteilen Sie das Signal Ihrer Gegenstation?
+ 07      Was versteht man unter "S-Stufe(n)“?
+ 08      Was versteht man unter Not- und Katastrophenfunkverkehr, wie wird er gekennzeichnet?
+ 09      Wie nahe dürfen Sie beim Sendebetrieb an die Bandgrenze herangehen?
+ 10      Welche Sendearten sind mit der Bewilligungsklasse 3 zulässig und mit welcher maximalen
+         Sendeleistung ?
+ 11      Was versteht man unter einem Amateurfunkrelais, wozu dient es?
+ 12      Wie wickeln Sie einen Betrieb über ein Amateurfunkrelais ab?
+ 13      Buchstabieren Sie Ihren Vor- und Zunamen nach dem internationalen Buchstabieralphabet.
+ 14       Wie verhalten Sie sich beim Empfang von Signalen mit "Doppler - Shift"?
+ 15      Was versteht man unter “Frequenzablage " bei Relaisbetrieb?
+ 16       Nennen Sie drei anormale Ausbreitungsmöglichkeiten im 70 cm-Band oder 2m Band.
+ 17      Welche Betriebsverfahren werden im Satellitenfunkverkehr angewendet?
+ 18      Was verstehen Sie unter "Scatter - Verbindung"?
+ 19      Was verstehen Sie unter „EME – Verbindung“?
+ 20      Was verstehen Sie unter "Meteor - Scatter"?
+ 21      Was verstehen Sie unter "Tropo - Scatter"?
+ 22      Was verstehen Sie unter Überreichweiten, was unter dem Funkhorizont?
+ 23      Wodurch werden starke Überreichweiten im 70 cm-Band verursacht?
+ 24      Wie verhalten Sie sich bei Überreichweitenbedingungen, wenn Sie im Relaisbetrieb arbeiten?
+ 25      Wie können Sie sich über die herrschenden Ausbreitungsbedingungen informieren?
+ 26      Welche Faktoren beeinflussen die erzielbare Reichweite im 2m-Band?
+ 27       Erklären Sie die Bedeutung der auch im Sprechfunk verwendeten Q - Gruppen:
+          QSO - QSY - QRL.
+ 28      analog : QRM - QRB - QSB
+
+
+Fragenkatalog Amateurfunk 2009
+                                                                                             Seite 12 von 20
+ 29      analog : QRT - QSL.
+ 30      Erklären Sie die Bedeutung der im Sprechfunk verwendeten Abkürzungen 73- 55- 88- CL.
+ 31      Was versteht man unter der Betriebsart "Packet - Radio“, welche Betriebsverfahren werden dabei
+         angewendet?
+ 32      Welche Faktoren beeinflussen die erzielbare Reichweite im 70cm-Band?
+ 33      Was verstehen Sie unter "Split-Betrieb“?
+ 34      Welche Verfahren werden bei ATV-Betrieb im 70 cm-Band angewendet und welche
+         Besonderheiten sind dabei zu beachten?
+ 35      Wie gehen Sie bei der Planung einer Amateurfunkverbindung zu einem bestimmten Ort vor?
+ 36      Wie teilen Sie der Gegenstation den Standort ihrer Amateurfunkstelle mit?
+ 37      Was ist hinsichtlich der Herstellung oder Veränderung von Geräten für den Amateurfunkverkehr
+         im 2m oder 70 cm-Band zu beachten?
+ 38      Sie haben einen abstimmbaren Leistungsverstärker - wie stimmen Sie ihn ab?
+
+
+
+
+Fragenkatalog Amateurfunk 2009
+                                                                                              Seite 13 von 20
+3. Technische Grundlagen
+
+3.1.     Technische Grundlagen – Bewilligungsklasse 1
+
+ 01      Ohmsches und Kirchhoff’sches Gesetz
+ 02      Begriff Leiter, Halbleiter, Nichtleiter
+ 03      Kondensator, Begriff Kapazität, Einheiten - Verhalten bei Gleich- und Wechselspannung
+ 04      Spule, Begriff Induktivität, Einheiten - Verhalten bei Gleich- und Wechselspannung
+ 05      Wärmeverhalten von elektrischen Bauelementen
+ 06      Stromquellen (Kenngrössen)
+ 07      Sinus- und nicht-sinusförmige Signale
+ 08      Was verstehen Sie unter dem Begriff Skin-Effekt ?
+ 09      Gleich- und Wechselspannung - Kenngrößen
+ 10      Was verstehen Sie unter dem Begriff Permeabilität ?
+ 11      Serien- und Parallelschaltung von R, L, C
+ 12      Was verstehen Sie unter dem Begriff Dielektrikum ?
+ 13      Wirk- Blind- und Scheinleistung bei Wechselstrom.
+ 14      Begriff elektrischer Widerstand (Schein- Wirk- und Blindwiderstand), Leitwert
+         Berechnen Sie den induktiven Blindwiderstand einer Spule mit 30 µH bei 7 MHz (Werte sind
+ 15
+         variabel)
+         Berechnen Sie den kapazitiven Blindwiderstand eines Kondensators von 500 pF bei 10 MHz (Werte
+ 16
+         sind variabel)
+ 17      Der Transformator - Prinzip und Anwendung
+ 18      Der Resonanzschwingkreis - Kenngrößen
+ 19      Der Resonanzschwingkreis - Anwendungen in der Funktechnik
+         Berechnen Sie die Resonanzfrequenz eines Schwingkreises mit folgenden Werten: L = 15 H, C =
+ 20
+         30 pF (Werte sind variabel)
+ 21      Filter – Arten, Aufbau, Verwendung und Wirkungsweise
+ 22      Was sind Halbleiter ?
+ 23      Die Diode - Aufbau, Wirkungsweise und Anwendung
+ 24      Der Transistor - Aufbau, Wirkungsweise und Anwendung
+ 25      Die Elektronenröhre - Aufbau, Wirkungsweise und Anwendung
+
+
+Fragenkatalog Amateurfunk 2009
+                                                                                                 Seite 14 von 20
+ 26      Arten von Gleichrichterschaltungen - Wirkungsweise
+ 27      Stabilisatorschaltungen
+ 28      Hochspannungsnetzteil - Aufbau, Dimensionierung und Schutzmaßnahmen
+ 29      Welche Arten von digitalen Bauteilen kennen Sie ? - Wirkungsweise
+ 30      Was sind elektronische Gatter ? - Wirkungsweise
+ 31      Messung von Spannung und Strom am Beispiel eines vorgegebenen Stromkreises
+ 32      Erklären Sie die prinzipielle Wirkungsweise eines Griddipmeters, Anwendung und Funktion
+ 33      Erklären Sie die Funktionsweise eines HF-Wattmeters
+ 34      Erklären Sie die Funktionsweise eines Oszillografen (Oszilloskop)
+ 35      Erklären Sie die Funktionsweise eines Spektrumanalysators
+ 36      Begriff Demodulation
+ 37      Zeichnen Sie das Blockschaltbild eines Überlagerungsempfängers
+ 38      Was verstehen Sie unter Spiegelfrequenz und Zwischenfrequenz ?
+         Erklären Sie die Kenngrößen eines Empfängers - Empfindlichkeit, intermodulationsfreier Bereich,
+ 39
+         Eigenrauschen
+ 40      Erklären Sie den Begriff des Rauschens. - Auswirkungen auf den Empfang.
+ 41      Mischer in Empfängern - Funktionsweise und mögliche technische Probleme
+ 42      Nichtlineare Verzerrungen - Ursachen und Auswirkungen
+ 43      Empfängerstörstrahlung - Ursachen und Auswirkungen
+ 44      Mikrofonarten - Wirkungsweise
+ 45      Prinzip, Arten und Kenngrößen der Einseitenbandmodulation
+ 46      Prinzip, Arten und Kenngrößen der Pulsmodulation
+ 47      Erklären Sie die wichtigsten Anwendungen der digitalen Modulationsverfahren
+ 48      Erklären Sie die Begriffe CRC und FEC
+ 49      Prinzip und Kenngrößen der Frequenzmodulation
+ 50      Prinzip und Kenngrößen der Amplitudenmodulation
+ 51      Erklären Sie den Begriff Modulation (analoge und digitale Verfahren)
+ 52      Oszillatoren - Grundprinzip, Arten
+ 53      Erklären Sie den Begriff VCO
+ 54      Erklären Sie den Begriff PLL
+ 55      Erklären Sie den Begriff DSP
+ 56      Erklären Sie die Begriffe sampling, anti aliasing filter, ADC/DAC
+
+
+Fragenkatalog Amateurfunk 2009
+                                                                                               Seite 15 von 20
+ 57      Merkmale, Komponenten, Baugruppen eines Senders
+ 58      Zweck von Puffer- und Vervielfacherstufen, Aufbau
+ 59      Aufbau einer Senderendstufe, Leistungsauskopplung
+         Anpassung eines Senderausganges an eine symmetrische oder unsymmetrische
+ 60
+         Antennenspeiseleitung
+ 61      Der Antennentuner, Wirkungsweise, 2 typische Beispiele
+ 62      Antennenzuleitungen - Aufbau, Kenngrößen
+ 63      Erklären Sie den Begriff Balun. Aufbau, Verwendung und Wirkungsweise
+ 64      Der Dipol - Aufbau, Kenngrößen und Eigenschaften
+ 65      Die Vertikalantenne - Aufbau, Kenngrößen und Eigenschaften
+ 66      Gekoppelte Antennen - Aufbau, Kenngrößen und Eigenschaften
+ 67      Strahlungsdiagramm einer Antenne
+ 68      Die Yagi-Antenne - Aufbau, Kenngrößen und Eigenschaften
+ 69      Breitbandantennen - Aufbau, Kenngrößen und Eigenschaften
+ 70      Die Parabolantenne - Aufbau, Kenngrößen und Eigenschaften
+ 71      Erklären Sie den Begriff Wellenwiderstand
+ 72      Stehwellen und Wanderwellen, Ursachen und Auswirkungen
+ 73      Strahlungsfeld einer Antenne, Gefahren
+ 74      Aufbau und Kenngrößen eines Koaxialkabels
+ 75      Erklären Sie den Begriff Dezibel am Beispiel der Anwendung in der Antennentechnik
+
+ 76      Was versteht man unter Richtantennen, Anwendungsmöglichkeiten
+
+ 77      Welche Kenngrößen von Antennen kennen Sie und wie können sie gemessen werden ?
+ 78      Dimensionieren Sie einen Halbwellendipol für f = 3.6 MHz ; V = 0.97 (Werte sind variabel)
+         Bestimmen Sie die effektive Strahlungsleistung bei folgenden Gegebenheiten: Senderleistung:
+ 79      200 Watt; Dämpfung der Antennenleitung: 6 dB/100m; Kabellänge : 50 m; Gewinn: 10 dB (Werte
+         sind variabel)
+         Bestimmen Sie die effektive Strahlungsleistung bei folgenden Gegebenheiten: Senderleistung:
+ 80      100 Watt; Dämpfung der Antennenleitung: 12 dB/100m; Kabellänge : 25 m; Rundstrahlantenne mit
+         einem Gesamtwirkungsgrad von 50 % (Werte sind variabel)
+ 81      Langdrahtantennen - Aufbau, Kenngrößen und Eigenschaften
+ 82      Zweck von Radials / Erdnetz bei Vertikalantennen - Dimensionierung
+ 83      Blitzschutz für Antennenanlagen
+ 84      Sicherheitsabstände bei Antennen
+
+Fragenkatalog Amateurfunk 2009
+                                                                                                Seite 16 von 20
+ 85      Erklären Sie den Begriff „elektromagnetisches Feld“, „Kenngrößen“
+
+
+         Begriff elektrisches und magnetisches Feld; Abschirmmaßnahmen für das elektrische bzw. das
+ 86
+         magnetische Feld?
+ 87      Erklären Sie den Begriff „EMV“ und dessen Bedeutung im Amateurfunk
+ 88      Erklären Sie den Begriff „EMVU“ und dessen Bedeutung im Amateurfunk
+ 89      Erklären Sie den Begriff „Trap“, Aufbau und Wirkungsweise
+ 90      Was versteht man unter einem Hohlraumresonator, Anwendung.
+ 91      Funkentstörmaßnahmen im Bereich Stromversorgung der Amateurfunkstelle
+ 92      Funkentstörmaßnahmen bei Beeinflussung durch hochfrequente Ströme und Felder
+ 93      Was sind Tastklicks, wie werden sie vermieden?
+         Erklären Sie die Begriffe: „Unerwünschte Aussendungen“, „Ausserbandaussendungen“,
+ 94
+         „Nebenaussendungen“ (spurious emissions)
+ 95      Erklären Sie den Begriff: „Splatter“ - Ursachen und Auswirkungen
+ 96      Erklären sie den Begriff „schädliche Störungen“
+ 97      Prinzipieller Aufbau einer Relaisfunkstelle und einer Bakenfunkstelle
+ 98      Definieren Sie den Begriff „Senderleistung“
+ 99      Definieren Sie den Begriff „Spitzenleistung“
+ 100     Definieren Sie den Begriff „belegte Bandbreite“
+         Definieren Sie den Begriff „Interferenz in elektronischen Anlagen“; beschreiben Sie Ursachen und
+ 101
+         Gegenmassnahmen
+ 102     Erklären Sie die Begriffe „Blocking“, „Intermodulation“
+ 103     Welche Gefahren bestehen für Personen durch den elektrischen Strom ?
+ 104     Was ist beim Betrieb von Hochspannung führenden Geräten zu beachten ?
+         Definieren Sie die Gefahren durch Gewitter für die Funkstation und das Bedienpersonal,
+ 105
+         beschreiben Sie Vorbeugemassnahmen
+
+
+
+
+Fragenkatalog Amateurfunk 2009
+                                                                                                  Seite 17 von 20
+3.1.     Technische Grundlagen – Bewilligungsklasse 3 und 4
+
+ 01      In welchem Zusammenhang stehen die Größen Strom – Spannung - Widerstand in einem
+         Stromkreis?
+ 02      Was versteht man unter einem Kurzschluß - wie entsteht er?
+ 03      Nennen Sie Stromquellen
+ 04      Kenngrößen einer Gleichstromquelle
+ 05      Kenngrößen einer Wechselstromquelle - Gefahrengrenze?
+ 06      Nennen Sie die wichtigsten Eigenschaften von Ohm´schen Widerständen, Induktivitäten und
+         Kapazitäten.
+ 07      Was verstehen Sie unter dem Begriff „Fehlanpassung“?
+ 08      Was verstehen Sie unter dem Begriff „Transformation“?
+ 09      Prinzipieller Aufbau eines Kommunikationssystems.
+ 10      Erläutern Sie die Wirkungsweise von Mikrophon und Lautsprecher bzw. Kopfhörer.
+ 11      Prinzipieller Aufbau eines Senders
+ 12      Funktionsprinzip des Oszillators
+ 13      Prinzipieller Aufbau eines Empfängers
+ 14      Prinzip des Überlagerungsempfängers
+ 15      Was verstehen Sie unter dem Begriff Zwischenfrequenz?
+ 16      Was verstehen Sie unter dem Begriff Modulation?
+ 17      Kenngrößen der Amplitudenmodulation
+ 18      Kenngrößen der Frequenzmodulation
+ 19      Definieren Sie den Begriff „belegte Bandbreite“.
+ 20      Arten und Vorteile der Einseitenbandmodulation?
+ 21      Begriff Dezibel (Werte fragen: zB 3 dB, 6 dB, 10 dB, 30 dB Leistungssteigerung)
+ 22      Was ist eine Diode - Wirkungsweise, Verwendung?
+ 23      Was ist ein Transistor - Wirkungsweise, Verwendung?
+ 24      Was versteht man unter „AGC“ und „AFC“?
+ 25      Erklären Sie die Empfängerkenngrößen - Empfindlichkeit, Eigenrauschen, Empfangsmischprodukte
+ 26      Was versteht man unter dem S/N - Verhältnis?
+ 27      Erklären Sie die Begriffe „digital“ und „analog“.
+ 28      Was versteht man unter der Ausgangsleistung, was unter der Verlustleistung?
+
+
+Fragenkatalog Amateurfunk 2009
+                                                                                            Seite 18 von 20
+ 29      Was versteht man unter der Strahlungsleistung? (Beispiel vorgeben, zB. Sender mit 10 W
+         Ausgangsleistung; Antennenkabel mit 3 dB Dämpfung; Antenne mit 10 dB Gewinn)
+ 30      Begriff Speiseleitung (Antennenzuleitung) - Kenngrößen?
+ 31      Auswirkung(en) des Stehwellenverhältnisses (SWR)?
+ 32      Kenngrößen einer Antenne am Beispiel des Dipols
+ 33      Vertikalantenne - Eigenschaften
+ 34      Die Yagi-Antenne - Aufbau, Eigenschaften, Kenngrößen
+ 35      Dipolkombinationen (Zeilen, Spalten)
+ 36      Die Parabolantenne - Aufbau, Eigenschaften, Kenngrößen
+ 37      Mobilantennen - Aufbau, Eigenschaften, Kenngrößen, Montageort
+ 38      Grundausrüstung einer Amateurfunkstelle für Sprechfunk (Komponenten)
+ 39      Grundausrüstung einer Amateurfunkstelle für Packet Radio
+ 40      Grundausrüstung einer Amateurfunkstelle für ATV-Betrieb
+ 41      Was versteht man unter Betriebserde- was unter Blitzschutzerde?
+ 42      Was versteht man unter BCI, TVI?
+ 43      Maßnahmen gegen BCI, TVI?
+ 44      Was versteht man unter dem "SQUELCH“ - wozu dient er?
+ 45      Wie bestimmt man die Resonanzfrequenz einer Antenne?
+ 46      Was ist ein SWR-Meter, wo und wie wird es eingesetzt?
+ 47      Was versteht man unter einem "Antennen-Tuner"?
+ 48      Was versteht man unter "Dopplershift"?
+ 49      Komponenten einer Amateurfunkstation für Satellitenfunk
+ 50      Abstrahlung und Ausbreitung elektromagnetischer Wellen, Feldstärke?
+ 51      Was versteht man unter Freiraumausbreitung?
+ 52      Welche Einflüsse haben Hindernisse auf die UKW-Ausbreitung?
+ 53      Definieren Sie den Begriff „Schädliche Störung“?
+ 54      Definieren Sie den Begriff „Senderleistung“?
+ 55      Definieren Sie den Begriff „Spitzenleistung“?
+ 56      Definieren Sie den Begriff „unerwünschte Aussendung“?
+
+
+
+
+Fragenkatalog Amateurfunk 2009
+                                                                                             Seite 19 von 20
+Fragenkatalog Amateurfunk 2009
+                                 Seite 20 von 20
+

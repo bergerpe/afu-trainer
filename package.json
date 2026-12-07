@@ -8,7 +8,9 @@
     "build": "vite build",
     "preview": "vite preview",
     "check": "svelte-check --tsconfig ./tsconfig.app.json && tsc -p tsconfig.node.json",
-    "test": "vitest run"
+    "test": "vitest run",
+    "abdeckung": "node tools/abdeckung.mjs",
+    "katalog": "python3 -I tools/katalog_parse.py docs/quelle/fragenkatalog-2009.txt katalog/fragen.json"
   },
   "devDependencies": {
     "@sveltejs/vite-plugin-svelte": "^7.3.1",
