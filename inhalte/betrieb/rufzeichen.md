@@ -1,36 +1,36 @@
 ---
 id: rufzeichen
-katalog: [B3-03, B3-04, B14-50, B14-55]
+katalog: [B3-03, B3-04, B14-50, B14-53, B14-55]
 gegenstand: betrieb
 thema: rufzeichen
-kernbegriffe: [Präfix, Landeskenner, Ziffer, Bundesland, Suffix, Zusatz, VO Funk]
-quelle: VO Funk Art. 19; Amateurfunkverordnung – Zusätze und Ziffern prüfen
+kernbegriffe: [Landeskenner OE, Ziffer Bundesland, ein oder drei Buchstaben, X für Klub- und Relaisstellen, /Bundeslandziffer, /M, /P, /MM, /AM, Beginn Ende alle zehn Minuten]
+quelle: AFV § 5 und § 22; TKG 2021 § 149; VO Funk Art. 19
 status: entwurf
 ---
 ## Prüfungsantwort
-Ein Amateurfunkrufzeichen besteht aus dem **Präfix** und dem **Suffix**. Das Präfix enthält den **Landeskenner**,
-den die ITU in der **VO Funk** jedem Land zuteilt – für Österreich **OE** –, und eine **Ziffer**. Das Suffix sind
-ein bis drei **Buchstaben**. Beispiel: **OE2PDR** = OE (Österreich), 2 (Salzburg), PDR.
-Die Ziffer steht in Österreich für das **Bundesland**: 1 Wien, 2 Salzburg, 3 Niederösterreich, 4 Burgenland,
-5 Oberösterreich, 6 Steiermark, 7 Tirol, 8 Kärnten, 9 Vorarlberg.
-Zulässige **Zusätze** zeigen die Betriebsart an, etwa **/p** (portabel), **/m** (mobil), **/am** (im Flugzeug),
-**/mm** (auf See), oder das Gastland vor dem Rufzeichen (z. B. I/OE2PDR).
+Ein österreichisches Rufzeichen besteht aus **OE**, einer **Ziffer** und **einem oder drei Buchstaben**.
+Beispiel: **OE2PDR** = OE (Österreich), 2 (Salzburg), PDR.
+Die Ziffer steht für das **Bundesland** des festen Standorts: 1 Wien, 2 Salzburg, 3 Niederösterreich, 4 Burgenland,
+5 Oberösterreich, 6 Steiermark, 7 Tirol, 8 Kärnten, 9 Vorarlberg. Relais-, Baken- und Klubfunkstellen haben nach der
+Ziffer ein **X** (z. B. OE2XAA).
+**Zusätze** bei beweglichem Betrieb: **/Ziffer** des Bundeslandes, in dem man gerade funkt (OE2PDR**/7** in Tirol),
+oder **/M** (mobil) bzw. **/P** (portabel); **/MM** auf einem Seeschiff außerhalb der Hoheitsgewässer,
+**/AM** an Bord eines Luftfahrzeugs.
+Das Rufzeichen ist **zu Beginn, vor dem Ende und wiederholt** während der Verbindung **vollständig** zu senden,
+bei längeren Aussendungen **mindestens alle zehn Minuten**.
 
 ## Wozu?
-Das Rufzeichen ist deine Identität am Funk: Jede Station muss es regelmäßig nennen. Am Rufzeichen erkennst du
-sofort, woher eine Station kommt – und andere erkennen es an deinem.
+Das Rufzeichen ist deine Identität am Funk. Am Rufzeichen erkennst du sofort, woher eine Station kommt – und andere
+erkennen es an deinem. Der Zusatz sagt der Gegenstation, wo du wirklich bist.
 
 ## Hintergrund
-Die Präfixe sind weltweit nach Ländern vergeben; manche Länder haben mehrere (Deutschland z. B. DA–DR).
-Die Regeln für den Aufbau stehen in Artikel 19 der VO Funk, die österreichischen Einzelheiten (Ziffern, Zusätze,
-Sonderrufzeichen) in der Amateurfunkverordnung. Sonderrufzeichen für Jubiläen oder Ereignisse können vom
-üblichen Aufbau abweichen.
+Die Landeskenner sind weltweit von der ITU vergeben (VO Funk Art. 19); manche Länder haben mehrere (Deutschland
+DA–DR). Die Ziffer **0** bekommen österreichische Stationen in Gebieten, die zu keinem Staat gehören. Bei APRS mit
+GPS-Position entfällt der Bundeslandzusatz, weil die Position ohnehin mitgesendet wird. Für besondere Anlässe kann
+das Fernmeldebüro **Sonderrufzeichen** zuweisen (TKG 2021 § 40).
 
 ## Merkhilfe
 Die Bundeshauptstadt zuerst (**1 = Wien**), das westlichste Land zuletzt (**9 = Vorarlberg**).
 
 ## Zu prüfen
-- Welche Rufzeichenzusätze sind nach AFV zulässig (/p, /m, /am, /mm)?
-- B14-53 nennt „/1“: Zusatz für Betrieb in einem anderen Bundesland – Regel und Beispiel ergänzen.
-- Gibt es einen eigenen Rufzeichenaufbau für Klasse 3 (früher eigene Suffixbereiche)?
-- OE0 (z. B. Sonderrufzeichen) erwähnen?
+- Gibt es für Klasse-3- und Klasse-4-Rufzeichen eigene Suffixbereiche? Die AFV nennt keine.
