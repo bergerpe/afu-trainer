@@ -16,6 +16,8 @@ Folgen: weniger abgestrahlte Leistung, zusätzliche Verluste im Kabel, und moder
 zurück** oder können Schaden nehmen.
 Das **SWR-Meter** wird **zwischen Sender und Antennenkabel** geschaltet und misst hin- und rücklaufende Leistung.
 
+::bild swr | Das SWR-Meter kommt zwischen Sender und Kabel. Je mehr zurückläuft, desto höher das SWR.
+
 ## Wozu?
 Bevor du eine neue Antenne benutzt oder auf ein anderes Band wechselst, prüfst du das SWR – kurz mit kleiner
 Leistung senden und ablesen. Ein plötzlich schlechtes SWR verrät einen Kabelbruch, Wasser im Stecker oder eine

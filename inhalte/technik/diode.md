@@ -24,6 +24,8 @@ Sperrschicht ohne freie Ladungsträger. Liegt Plus an der p-Seite, wird sie abge
 wird sie breiter. Diese Sperrschicht wirkt wie ein Kondensator, dessen Kapazität von der Spannung abhängt – das
 nutzt die Kapazitätsdiode, um Schwingkreise elektronisch abzustimmen.
 
+::bild diode-transistor | Das Dreieck der Diode zeigt in Durchlassrichtung; beim Transistor steuert der kleine Basisstrom den großen Kollektorstrom.
+
 ## Merkhilfe
 Das Schaltzeichen ist ein **Pfeil mit Strich**: Der Strom fließt in Pfeilrichtung und stößt am Strich an, wenn er
 von der anderen Seite kommt.

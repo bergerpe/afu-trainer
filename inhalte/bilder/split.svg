@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 220" role="img" aria-labelledby="t-split">
+  <title id="t-split">Split-Betrieb „5 UP“ auf 15 Meter: Die DX-Station sendet auf 21,295 Megahertz und hört 5 Kilohertz höher auf 21,300 Megahertz. Dort rufen die Anrufer, ihre Sendefrequenz bleibt frei.</title>
+  <!-- 30 px je kHz, 21,295 bei x=70 -->
+  <line class="linie" x1="10" y1="150" x2="290" y2="150"/>
+  <g class="duenn"><path d="M70,146 V154 M220,146 V154"/></g>
+  <text x="70" y="172" text-anchor="middle" class="klein">21,295</text>
+  <text x="220" y="172" text-anchor="middle" class="klein">21,300</text>
+  <text x="290" y="194" text-anchor="end" class="klein">MHz</text>
+  <!-- DX sendet -->
+  <rect class="flaeche-a" x="62" y="96" width="16" height="54"/>
+  <text x="70" y="40" text-anchor="middle" class="a">DX</text>
+  <text x="70" y="58" text-anchor="middle" class="klein">sendet</text>
+  <!-- Anrufer -->
+  <g class="flaeche">
+    <rect x="200" y="110" width="12" height="40"/><rect x="214" y="100" width="12" height="50"/>
+    <rect x="228" y="116" width="12" height="34"/><rect x="242" y="106" width="12" height="44"/>
+  </g>
+  <text x="228" y="40" text-anchor="middle" class="ok-t">Anrufer</text>
+  <text x="228" y="58" text-anchor="middle" class="klein">DX hört hier</text>
+  <path class="duenn" stroke-width="2" stroke-dasharray="5 4" d="M70,80 Q145,64 214,90"/>
+  <text x="145" y="214" text-anchor="middle" class="fett">„5 UP“ = 5 kHz höher</text>
+</svg>

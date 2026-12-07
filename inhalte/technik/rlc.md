@@ -15,6 +15,8 @@ status: entwurf
 - **Kapazität / Kondensator** (Einheit **Farad**): speichert Energie im **elektrischen Feld**. **Gleichstrom** wird
   **gesperrt**; ihr **Blindwiderstand sinkt mit der Frequenz** (X_C = 1/(2πfC)) – Hochfrequenz wird durchgelassen.
 
+::bild blindwiderstand | R bleibt gleich, die Spule sperrt mit steigender Frequenz immer mehr, der Kondensator immer weniger.
+
 ## Wozu?
 Aus diesen drei Bauteilen bestehen Filter, Schwingkreise, Antennenanpassungen und Weichen. Wer weiß, dass die
 Spule Hochfrequenz sperrt und der Kondensator sie durchlässt, versteht fast jede Funkschaltung im Prinzip.

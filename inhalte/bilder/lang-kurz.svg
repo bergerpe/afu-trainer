@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 224" role="img" aria-labelledby="t-lk">
+  <title id="t-lk">Zwei Orte auf einem Großkreis um die Erde. Der kurze Weg ist der kürzere Bogen zwischen ihnen, der lange Weg führt in die Gegenrichtung rund um die Erde. Für den langen Weg wird die Antenne um 180 Grad gedreht.</title>
+  <circle cx="150" cy="120" r="96" class="flaeche"/>
+  <!-- kurzer Weg: oberer Bogen von A nach B -->
+  <path class="akzent" d="M80,54 A96,96 0 0 1 220,54"/>
+  <!-- langer Weg: unten herum -->
+  <path class="ok" stroke-dasharray="7 5" d="M80,54 A96,96 0 1 0 220,54"/>
+  <circle cx="80" cy="54" r="6" class="akzent-f"/>
+  <circle cx="220" cy="54" r="6" class="akzent-f"/>
+  <text x="70" y="40" text-anchor="end" class="fett">A</text>
+  <text x="230" y="40" class="fett">B</text>
+  <text x="150" y="16" text-anchor="middle" class="a">kurzer Weg</text>
+  <text x="150" y="132" text-anchor="middle" class="ok-t">langer Weg</text>
+  <text x="150" y="150" text-anchor="middle" class="klein">Antenne +180°</text>
+  <text x="150" y="168" text-anchor="middle" class="klein">über 20 000 km</text>
+</svg>

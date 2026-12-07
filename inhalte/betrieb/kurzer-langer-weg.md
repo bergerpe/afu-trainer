@@ -14,6 +14,8 @@ Funkwellen laufen entlang eines **Großkreises** um die Erde. Zwischen zwei Orte
   20 000 km.
 Der lange Weg ist manchmal **besser**, wenn er etwa ganz auf der Nachtseite oder entlang der Grey-Line verläuft.
 
+::bild lang-kurz | Beide Wege liegen auf demselben Großkreis – nur in entgegengesetzter Richtung.
+
 ## Wozu?
 Neuseeland ist von Österreich aus manchmal morgens über den langen Weg (Richtung Westen) lauter als über den kurzen
 Weg – mit einer Richtantenne gewinnt man so Verbindungen, die sonst nicht gehen.

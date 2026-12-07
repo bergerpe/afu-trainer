@@ -29,7 +29,7 @@ SVG-Dateien in `inhalte/bilder/`, in einer Karte als eigene Zeile: `::bild name 
 
 - **Breite 300** (`viewBox="0 0 300 …"`), Hochformat erlaubt: So ist die Schrift am Handy nie kleiner als der
   übrige Text der App (geprüft bis 320 px Bildschirmbreite).
-- Nur die Klassen aus `src/app.css` verwenden (`linie`, `duenn`, `akzent`, `akzent-f`, `ok`, `ok-f`, `rot`, `flaeche`, `flaeche-a`,
+- Nur die Klassen aus `src/app.css` verwenden (`linie`, `duenn`, `akzent`, `akzent-f`, `ok`, `ok-f`, `rot`, `rot-f`, `dunkel-f`, `flaeche`, `flaeche-a`,
   Text: Standard 15 px, `klein` 14 px, `a`, `ok-t`, `rot-t`, `fett`) – keine festen Farben, damit hell und dunkel passen.
 - `<title>` mit einer Beschreibung in Worten (für Screenreader).
 - IDs (z. B. für Pfeilspitzen) mit eigenem Präfix je Datei, weil die SVGs in die Seite eingebettet werden.

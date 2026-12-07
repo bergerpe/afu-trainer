@@ -23,3 +23,6 @@ Der Bipolartransistor besteht aus drei Halbleiterschichten (NPN oder PNP). Der V
 größer der Kollektorstrom ist als der Basisstrom – oft 100 bis 300. Ein Transistor kann nicht mehr Leistung
 abgeben, als ihm die Stromversorgung liefert; er steuert sie nur. Die Differenz zwischen aufgenommener und
 abgegebener Leistung wird im Transistor zu Wärme, darum sitzen Endstufen auf Kühlkörpern.
+
+::bild diode-transistor | Beim NPN-Transistor zeigt der Pfeil am Emitter nach außen.
+

@@ -14,6 +14,8 @@ status: entwurf
   Linie** sind oft **ungewöhnliche Weitverbindungen** möglich, besonders auf **160 m, 80 m und 40 m**, mit wenig
   Dämpfung und Leistung.
 
+::bild grey-line | Die Dämmerungszone wandert mit der Sonne um die Erde.
+
 ## Wozu?
 Für seltene DX-Stationen auf den unteren Bändern planen Funkamateure ihre Zeit nach der Grey-Line: Liegen beide
 Stationen gleichzeitig in der Dämmerung, ist die Chance am größten.
