@@ -15,8 +15,8 @@
   <text x="36" y="192" class="ok-t">Bodenwelle</text>
   <text x="166" y="132" text-anchor="middle" class="fett">tote</text>
   <text x="166" y="150" text-anchor="middle" class="fett">Zone</text>
-  <text x="78" y="96" text-anchor="end" class="a">Raum-</text>
-  <text x="78" y="112" text-anchor="end" class="a">welle</text>
+  <text x="62" y="96" text-anchor="end" class="a">Raum-</text>
+  <text x="62" y="114" text-anchor="end" class="a">welle</text>
   <!-- Sprungdistanz -->
   <path class="duenn" d="M30,206 L30,222 M268,206 L268,222 M30,214 L268,214"/>
   <text x="150" y="240" text-anchor="middle">Sprung (Skip)</text>
