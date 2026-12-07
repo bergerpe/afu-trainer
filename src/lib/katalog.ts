@@ -39,6 +39,9 @@ export const ZIELE: Record<Ziel, { titel: string; text: string }> = {
 
 export const STANDARD_ZIEL: Ziel = '4';
 
+/** Rückmeldungen zu Lernkarten (Testphase): öffnet das eigene Mailprogramm, die App selbst sendet nichts. */
+export const KONTAKT = 'peter@oe2pdr.org';
+
 export function teileFuer(ziel: Ziel): Teil[] {
   switch (ziel) {
     case '4': return ['R', 'B14', 'T34'];

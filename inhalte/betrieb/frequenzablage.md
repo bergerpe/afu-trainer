@@ -24,7 +24,10 @@ als das schwache Signal, das es empfangen soll. Deshalb trennen ein Frequenzabst
 Sender und Empfänger, die an derselben Antenne hängen. Je größer die Ablage, desto leichter die Trennung –
 darum ist sie auf 70 cm größer als auf 2 m.
 
-Beispiel 2 m: Ausgabe 145,650 MHz → Eingabe 145,050 MHz.
+::bild frequenzablage | Beispiel 2 m: Du hörst das Relais auf 145,650 MHz und sendest 600 kHz tiefer auf 145,050 MHz.
 
 ## Merkhilfe
 „Hör oben, sprich unten.“
+
+## Zu prüfen
+- 70-cm-Ablage in Österreich 7,6 MHz – gilt das für alle Relais, oder gibt es Ausnahmen?

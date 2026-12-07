@@ -27,3 +27,7 @@ Anspruch auf Schutz, und wenn du einen primären Dienst störst, musst du deine 
 
 ## Merkhilfe
 **Primär** = Hausherr, **sekundär** = Gast.
+
+## Zu prüfen
+- 2 m (144–146 MHz) in Region 1 primär/exklusiv – passt das als Beispiel für „Pex“?
+- 23 cm als Beispiel für sekundär – in Österreich so im Frequenznutzungsplan?

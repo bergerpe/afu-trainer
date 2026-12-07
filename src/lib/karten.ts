@@ -15,6 +15,8 @@ export interface Karte {
   wozu: string;
   hintergrund: string;
   merkhilfe: string;
+  /** offene fachliche Fragen für die Prüfung durch erfahrene Funkamateure – wird in der App nicht angezeigt */
+  zuPruefen: string;
 }
 
 const ABSCHNITT: Record<string, keyof Karte> = {
@@ -22,6 +24,7 @@ const ABSCHNITT: Record<string, keyof Karte> = {
   'Wozu?': 'wozu',
   'Hintergrund': 'hintergrund',
   'Merkhilfe': 'merkhilfe',
+  'Zu prüfen': 'zuPruefen',
 };
 
 export function kopfdaten(text: string): { daten: Record<string, string | string[]>; rest: string } | null {
@@ -55,7 +58,7 @@ export function parseKarte(text: string): Karte {
     kernbegriffe: liste(d.kernbegriffe),
     quelle: String(d.quelle ?? ''),
     status: d.status === 'geprueft' ? 'geprueft' : 'entwurf',
-    antwort: '', wozu: '', hintergrund: '', merkhilfe: '',
+    antwort: '', wozu: '', hintergrund: '', merkhilfe: '', zuPruefen: '',
   };
   let feld: keyof Karte | null = null;
   const puffer: Partial<Record<keyof Karte, string[]>> = {};

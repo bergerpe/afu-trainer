@@ -1,7 +1,7 @@
 // Abdeckungsbericht: Welche Katalogfragen sind schon durch Lernkarten (inhalte/**/*.md) beantwortet?
 // Prüft außerdem die Kopfdaten jeder Karte. Ohne Abhängigkeiten, läuft mit `npm run abdeckung`.
 // Exit-Code 1 bei Formatfehlern (nicht bei fehlender Abdeckung – die wächst schrittweise).
-import { readdirSync, readFileSync, statSync } from 'node:fs';
+import { readdirSync, readFileSync, statSync, writeFileSync } from 'node:fs';
 import { join, relative } from 'node:path';
 
 const root = new URL('..', import.meta.url).pathname;
@@ -37,6 +37,7 @@ export function kopfdaten(text) {
 }
 
 const fehler = [];
+const pruefpunkte = []; // [Datei, Karte, Katalog, Punkte]
 const abgedeckt = new Map(); // Katalog-ID -> [Karten]
 const karten = dateien(join(root, 'inhalte'));
 const status = { entwurf: 0, geprueft: 0 };
@@ -52,6 +53,8 @@ for (const datei of karten) {
   kartenIds.add(d.id);
   if (d.status && !(d.status in status)) fehler.push(`${name}: status muss „entwurf“ oder „geprueft“ sein`);
   else if (d.status) status[d.status]++;
+  const zp = text.split(/^## Zu prüfen\s*$/m)[1];
+  if (zp) pruefpunkte.push([name, d.id, d.katalog ?? [], zp.split(/^## /m)[0].trim()]);
   for (const a of ABSCHNITTE) if (!text.includes(`## ${a}`)) fehler.push(`${name}: Abschnitt „## ${a}“ fehlt`);
   for (const k of d.katalog ?? []) {
     if (!ids.has(k)) fehler.push(`${name}: unbekannte Katalogfrage „${k}“`);
@@ -75,6 +78,19 @@ console.log(`${'Gesamt'.padEnd(17)} ${' '.repeat(20)} ${String(summe).padStart(3
 if (process.argv.includes('--offen')) {
   console.log('\nNoch ohne Lernkarte:');
   for (const f of fragen) if (!abgedeckt.has(f.id)) console.log(`  ${f.id.padEnd(7)} ${f.frage}`);
+}
+if (process.argv.includes('--pruefliste')) {
+  // Prüfliste für erfahrene Funkamateure und Prüfer: alle offenen Punkte aus den Karten
+  const zeilen = [
+    '# Prüfliste: offene fachliche Fragen zu den Lernkarten',
+    '',
+    'Automatisch erzeugt mit `npm run pruefliste` aus den Abschnitten „Zu prüfen“ der Lernkarten.',
+    'Allgemeine Fragen, die keine einzelne Karte betreffen: `docs/offene-fragen.md`.',
+    '',
+  ];
+  for (const [datei, id, kat, punkte] of pruefpunkte) zeilen.push(`## ${id} (${kat.join(', ')})`, '', `Datei: \`${datei}\``, '', punkte, '');
+  writeFileSync(join(root, 'docs/pruefliste.md'), zeilen.join('\n'));
+  console.log(`\ndocs/pruefliste.md: ${pruefpunkte.length} Karten mit offenen Punkten`);
 }
 if (fehler.length) {
   console.error(`\n${fehler.length} Fehler:\n  ` + fehler.join('\n  '));

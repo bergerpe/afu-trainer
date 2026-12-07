@@ -26,3 +26,6 @@ unterstützen.
 
 ## Merkhilfe
 Drei Zwecke: **Ausbildung – Verbindung – Technik**. Zwei Bedingungen: **Neigung, kein Geld**.
+
+## Zu prüfen
+- Wortlaut der Begriffsbestimmungen im Amateurfunkgesetz 1998 (§ 2) gegen die Prüfungsantwort abgleichen.

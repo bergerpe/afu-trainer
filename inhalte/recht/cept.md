@@ -26,3 +26,6 @@ umgesetzt haben – vor einer Reise lohnt ein Blick in die Liste der teilnehmend
 
 ## Merkhilfe
 CEPT = **Europa**, ITU = **Welt**.
+
+## Zu prüfen
+- Anzahl der Mitgliedsstaaten (derzeit rund 46) – aktuellen Stand prüfen.

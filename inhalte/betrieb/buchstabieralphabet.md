@@ -29,3 +29,6 @@ die Verwechslung mit „drei“.
 
 ## Merkhilfe
 Üben mit Autokennzeichen beim Spazierengehen: S-123-AB → Sierra Eins Zwo Drei Alfa Bravo.
+
+## Zu prüfen
+- Ziffern: „zwo“ statt „zwei“ – so in Österreich üblich und in der Prüfung erwartet?

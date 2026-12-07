@@ -26,3 +26,6 @@ Schätzung. In Contests hört man fast immer „59“, unabhängig vom tatsächl
 
 ## Merkhilfe
 **R**eadability bis **5**, **S**trength bis **9**, **T**one nur für CW.
+
+## Zu prüfen
+- S9-Bezugswerte (50 µV KW, 5 µV UKW) als Hintergrund richtig und nötig?

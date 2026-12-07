@@ -29,3 +29,6 @@ nördliches Asien), Region 2 (Amerika) und Region 3 (übriges Asien, Ozeanien). 
 
 ## Merkhilfe
 **I**nternational – **T**elekommunikation – **U**nion; Sitz in Genf, wie viele UNO-Organisationen.
+
+## Zu prüfen
+- Reicht für die Prüfung die Nennung der drei Sektoren, oder erwarten Prüfer auch die Ausschüsse (R-54 fragt nach „Ausschüssen“ – früher CCIR/IFRB)?

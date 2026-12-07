@@ -4,7 +4,7 @@ import { parseKarte, type Karte } from './karten';
 
 const karte = (id: string, katalog: string[], gegenstand: Karte['gegenstand'] = 'technik'): Karte => ({
   id, katalog, gegenstand, thema: 't', kernbegriffe: [], quelle: '', status: 'entwurf',
-  antwort: 'a', wozu: 'w', hintergrund: 'h', merkhilfe: '',
+  antwort: 'a', wozu: 'w', hintergrund: 'h', merkhilfe: '', zuPruefen: '',
 });
 
 describe('Karteikasten', () => {

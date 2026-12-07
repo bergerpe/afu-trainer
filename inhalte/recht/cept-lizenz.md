@@ -26,3 +26,8 @@ die IARP der amerikanischen Staaten.
 
 ## Merkhilfe
 Gastland **vorne**, eigenes Rufzeichen **dahinter**: I/OE2XYZ.
+
+## Zu prüfen
+- „Vorübergehend“ = bis zu 3 Monate – so in der AFV bzw. T/R 61-01?
+- Entspricht Klasse 1 der CEPT-Lizenz (T/R 61-01) und Klasse 4 der CEPT-Novizenlizenz (ECC/REC (05)06)?
+- R-39: Welche Klasse/Leistung gilt für ausländische CEPT-Gäste in Österreich genau?

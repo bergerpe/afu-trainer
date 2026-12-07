@@ -30,3 +30,7 @@ Im Katalog unter B14-03 stehen weitere Q-Gruppen, die man für Klasse 4 kennen s
 
 ## Merkhilfe
 **QRM** – **M**ensch stört (andere Sender), **QRN** – **N**atur stört (Gewitter, atmosphärisches Rauschen).
+
+## Zu prüfen
+- QRL: Bedeutung „ich bin beschäftigt“ bzw. „ist die Frequenz frei?“ – Formulierung so prüfungstauglich?
+- QRP im Amateurgebrauch bis 5 W (CW) – als Zusatzinfo passend?

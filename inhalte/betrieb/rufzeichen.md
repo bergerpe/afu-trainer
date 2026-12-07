@@ -28,3 +28,9 @@ Sonderrufzeichen) in der Amateurfunkverordnung. Sonderrufzeichen für Jubiläen 
 
 ## Merkhilfe
 Die Bundeshauptstadt zuerst (**1 = Wien**), das westlichste Land zuletzt (**9 = Vorarlberg**).
+
+## Zu prüfen
+- Welche Rufzeichenzusätze sind nach AFV zulässig (/p, /m, /am, /mm)?
+- B14-53 nennt „/1“: Zusatz für Betrieb in einem anderen Bundesland – Regel und Beispiel ergänzen.
+- Gibt es einen eigenen Rufzeichenaufbau für Klasse 3 (früher eigene Suffixbereiche)?
+- OE0 (z. B. Sonderrufzeichen) erwähnen?

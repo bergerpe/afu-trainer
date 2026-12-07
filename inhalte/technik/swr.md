@@ -30,3 +30,6 @@ nicht besser.
 
 ## Merkhilfe
 **SWR 1:1 – alles geht raus.** Je größer die zweite Zahl, desto mehr kommt zurück.
+
+## Zu prüfen
+- Grenzwerte „bis 1:1,5 gut, ab 1:3 problematisch“ als Faustregel so in Ordnung?

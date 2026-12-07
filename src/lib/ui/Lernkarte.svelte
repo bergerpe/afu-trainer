@@ -1,12 +1,16 @@
 <script lang="ts">
   // Eine Lernkarte: Frage → (selbst antworten) → Prüfungsantwort aufdecken → Wozu? / Hintergrund / Merkhilfe aufklappen
   import { fragenDerKarte, md } from '../inhalt';
-  import { GEGENSTAENDE } from '../katalog';
+  import { GEGENSTAENDE, KONTAKT } from '../katalog';
   import type { Karte } from '../karten';
   import { settings } from '../settings.svelte';
 
   let { karte, aufgedeckt }: { karte: Karte; aufgedeckt: boolean } = $props();
   const fragen = $derived(fragenDerKarte(karte, settings.ziel));
+  const meldeLink = $derived(
+    `mailto:${KONTAKT}?subject=${encodeURIComponent(`AFU-Trainer: Karte ${karte.id} (${karte.katalog.join(', ')})`)}`
+    + `&body=${encodeURIComponent('Was ist falsch oder unklar?\n\n')}`,
+  );
 </script>
 
 <article class="card karte">
@@ -40,7 +44,9 @@
     {#if karte.merkhilfe}
       <p class="note merk"><strong>Merkhilfe:</strong> {@html md(karte.merkhilfe).replace(/^<p>|<\/p>\s*$/g, '')}</p>
     {/if}
-    {#if karte.quelle}<p class="hint quelle">Quelle: {karte.quelle}</p>{/if}
+    <p class="hint quelle">
+      {#if karte.quelle}Quelle: {karte.quelle} · {/if}<a href={meldeLink}>Fehler oder Anmerkung melden</a>
+    </p>
   {/if}
 </article>
 
