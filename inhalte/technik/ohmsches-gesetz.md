@@ -28,3 +28,24 @@ P = 12 V · 3 A = 36 W – die werden im Widerstand zu Wärme.
 
 ## Merkhilfe
 **URI** – „U = R mal I“ (wie der Schweizer Kanton Uri).
+## Quiz
+- Wie lautet das Ohmsche Gesetz?
+  - [x] U = R · I
+  - [ ] U = R / I
+  - [ ] P = R · I
+  - [ ] I = U · R
+- An 12 V liegt ein Widerstand von 6 Ω. Welcher Strom fließt?
+  - [x] 2 A
+  - [ ] 72 A
+  - [ ] 0,5 A
+  - [ ] 18 A
+- Ein Gerät nimmt bei 13,8 V einen Strom von 10 A auf. Welche Leistung ist das?
+  - [x] 138 W
+  - [ ] 1,38 W
+  - [ ] 23,8 W
+  - [ ] 13,8 W
+- In welcher Einheit wird der Widerstand angegeben?
+  - [x] Ohm
+  - [ ] Ampere
+  - [ ] Volt
+  - [ ] Watt

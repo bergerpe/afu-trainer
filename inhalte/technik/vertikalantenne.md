@@ -26,3 +26,24 @@ Ein schlechtes Gegengewicht bedeutet hohe Erdverluste – ein Teil der Leistung 
 
 ::bild groundplane | Die Radials ersetzen die untere Hälfte des Dipols.
 
+## Quiz
+- Welche Richtcharakteristik hat eine Vertikalantenne in der waagrechten Ebene?
+  - [x] Rundstrahlung in alle Himmelsrichtungen
+  - [ ] eine Acht
+  - [ ] eine Keule nach vorne
+  - [ ] nur nach oben
+- Welche Polarisation hat eine Vertikalantenne?
+  - [x] vertikal
+  - [ ] horizontal
+  - [ ] zirkular
+  - [ ] keine
+- Was braucht eine Groundplane-Antenne?
+  - [x] ein gutes Gegengewicht, z. B. Radials
+  - [ ] einen Reflektor und Direktoren
+  - [ ] einen Parabolspiegel
+  - [ ] eine symmetrische Speiseleitung
+- Warum eignet sich die Vertikalantenne auf Kurzwelle gut für DX?
+  - [x] wegen ihres flachen Abstrahlwinkels
+  - [ ] wegen ihres hohen Gewinns nach oben
+  - [ ] weil sie keine Speiseleitung braucht
+  - [ ] weil sie nur eine Richtung abdeckt

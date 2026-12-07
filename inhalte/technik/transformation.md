@@ -28,3 +28,19 @@ Gleichspannung.
 
 ## Merkhilfe
 Spannung **wie** die Windungen, Impedanz **im Quadrat**.
+## Quiz
+- Ein Transformator hat 1000 Windungen primär und 100 sekundär. Primär liegen 230 V. Wie hoch ist die Sekundärspannung?
+  - [x] 23 V
+  - [ ] 2300 V
+  - [ ] 230 V
+  - [ ] 2,3 V
+- Wie wird die Impedanz mit einem Transformator übersetzt?
+  - [x] mit dem Quadrat des Windungsverhältnisses
+  - [ ] mit dem Windungsverhältnis
+  - [ ] gar nicht
+  - [ ] mit der Wurzel des Windungsverhältnisses
+- Funktioniert ein Transformator mit Gleichspannung?
+  - [x] Nein, nur mit Wechselspannung.
+  - [ ] Ja, genauso gut.
+  - [ ] Ja, aber nur bis 12 V.
+  - [ ] Nur mit Eisenkern.

@@ -33,3 +33,29 @@ Leistung**. Mit einem Bezugswert wird aus dem Verhältnis eine absolute Angabe: 
 
 ## Merkhilfe
 „**3 doppelt, 10 zehnfach**“ – alles andere lässt sich daraus zusammensetzen: 13 dB = 10 + 3 = 10 · 2 = Faktor 20.
+## Quiz
+- Welcher Leistungsfaktor entspricht 3 dB?
+  - [x] 2
+  - [ ] 3
+  - [ ] 10
+  - [ ] 1,5
+- Welcher Leistungsfaktor entspricht 10 dB?
+  - [x] 10
+  - [ ] 2
+  - [ ] 100
+  - [ ] 3
+- Welcher Leistungsfaktor entspricht 6 dB?
+  - [x] 4
+  - [ ] 6
+  - [ ] 2
+  - [ ] 60
+- Welcher Leistungsfaktor entspricht 30 dB?
+  - [x] 1000
+  - [ ] 30
+  - [ ] 100
+  - [ ] 300
+- Was bedeutet −3 dB?
+  - [x] halbe Leistung
+  - [ ] ein Drittel der Leistung
+  - [ ] doppelte Leistung
+  - [ ] drei Watt weniger

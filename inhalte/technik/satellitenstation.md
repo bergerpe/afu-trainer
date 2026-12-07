@@ -27,3 +27,19 @@ kann seine Frequenz und Aussteuerung kontrollieren.
 
 ::bild satellit | Uplink und Downlink liegen meist in verschiedenen Bändern – so kann man den eigenen Downlink mithören.
 
+## Quiz
+- Wozu braucht eine Satellitenstation einen Rotor für Azimut und Elevation?
+  - [x] um die Antenne dem Satelliten in Richtung und Höhe nachzuführen
+  - [ ] um den Dopplereffekt zu verhindern
+  - [ ] um das SWR zu verbessern
+  - [ ] um die Antenne bei Sturm einzufahren
+- Was bedeutet Vollduplex im Satellitenbetrieb?
+  - [x] gleichzeitig senden und den eigenen Downlink hören
+  - [ ] auf zwei Satelliten gleichzeitig senden
+  - [ ] mit doppelter Leistung senden
+  - [ ] senden und empfangen auf derselben Frequenz
+- Wo sitzt der rauscharme Vorverstärker am besten?
+  - [x] direkt an der Antenne
+  - [ ] im Funkgerät nach dem Demodulator
+  - [ ] am Netzteil
+  - [ ] im Computer

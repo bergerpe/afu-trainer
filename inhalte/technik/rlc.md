@@ -28,3 +28,24 @@ und her: ein **Schwingkreis**, der bei seiner **Resonanzfrequenz** f = 1/(2π√
 
 ## Merkhilfe
 **Spule** sperrt **Hochfrequenz**, **Kondensator** sperrt **Gleichstrom**.
+## Quiz
+- Wie ändert sich der Blindwiderstand einer Spule mit steigender Frequenz?
+  - [x] Er steigt.
+  - [ ] Er sinkt.
+  - [ ] Er bleibt gleich.
+  - [ ] Er wird null.
+- Wie ändert sich der Blindwiderstand eines Kondensators mit steigender Frequenz?
+  - [x] Er sinkt.
+  - [ ] Er steigt.
+  - [ ] Er bleibt gleich.
+  - [ ] Er wird unendlich.
+- Welches Bauteil sperrt Gleichstrom?
+  - [x] der Kondensator
+  - [ ] die Spule
+  - [ ] der Widerstand
+  - [ ] ein Draht
+- In welcher Einheit wird die Induktivität angegeben?
+  - [x] Henry
+  - [ ] Farad
+  - [ ] Ohm
+  - [ ] Hertz

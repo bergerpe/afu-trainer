@@ -24,3 +24,20 @@ Satellitenfernsehen.
 Der Gewinn wächst mit der Fläche: Doppelter Durchmesser bringt 6 dB mehr. Bei 10 GHz hat ein 1-m-Spiegel über
 35 dBi Gewinn. Bei Kurzwelle bräuchte man einen Spiegel von Hunderten Metern – deshalb gibt es dort keine
 Parabolantennen.
+## Quiz
+- Wo sitzt der Erreger einer Parabolantenne?
+  - [x] im Brennpunkt
+  - [ ] am Rand des Spiegels
+  - [ ] hinter dem Spiegel
+  - [ ] in der Mitte des Spiegels auf der Oberfläche
+- Ab welchen Frequenzen ist eine Parabolantenne sinnvoll?
+  - [x] etwa ab 1 GHz
+  - [ ] ab 3,5 MHz
+  - [ ] ab 144 MHz
+  - [ ] nur unter 30 MHz
+  > Der Spiegel muss mehrere Wellenlängen Durchmesser haben.
+- Was zeichnet eine Parabolantenne aus?
+  - [x] sehr hoher Gewinn und schmaler Öffnungswinkel
+  - [ ] Rundstrahlung in alle Richtungen
+  - [ ] besonders breite Bandbreite auf Kurzwelle
+  - [ ] geringes Gewicht bei 80 m

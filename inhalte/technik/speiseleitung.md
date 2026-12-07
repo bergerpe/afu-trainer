@@ -26,3 +26,24 @@ gilt: Kabel kurz halten und hochwertiges, dickes Koax nehmen.
 Der Wellenwiderstand hängt nur vom Aufbau ab (Durchmesser, Abstand, Isolierstoff), nicht von der Länge. Ist
 die Leitung mit ihrem Wellenwiderstand abgeschlossen, gibt es keine reflektierte Welle. 3 dB Dämpfung bedeutet:
 nur noch die halbe Leistung kommt an.
+## Quiz
+- Welchen Wellenwiderstand hat Koaxkabel im Amateurfunk meist?
+  - [x] 50 Ω
+  - [ ] 300 Ω
+  - [ ] 600 Ω
+  - [ ] 5 Ω
+- Wie ändert sich die Kabeldämpfung mit steigender Frequenz?
+  - [x] Sie steigt.
+  - [ ] Sie sinkt.
+  - [ ] Sie bleibt gleich.
+  - [ ] Sie wird null.
+- Was gibt der Verkürzungsfaktor eines Kabels an?
+  - [x] wie viel langsamer die Welle im Kabel ist als im freien Raum
+  - [ ] wie viel man das Kabel kürzen darf
+  - [ ] die Dämpfung pro Meter
+  - [ ] die höchste Leistung
+- Welche Speiseleitung ist symmetrisch?
+  - [x] die Zweidrahtleitung (Hühnerleiter)
+  - [ ] das Koaxkabel
+  - [ ] das Netzkabel
+  - [ ] keine

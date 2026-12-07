@@ -25,3 +25,19 @@ befestigte Antenne kann sich während der Fahrt lösen.
 Die 5/8-λ-Antenne hat gegenüber λ/4 etwa 3 dB Gewinn durch einen flacheren Abstrahlwinkel, ist aber länger. Bei
 Kurzwelle ist ein Mobilstrahler im Verhältnis zur Wellenlänge sehr kurz – Wirkungsgrade um wenige Prozent auf 80 m
 sind normal.
+## Quiz
+- Wo montiert man eine Mobilantenne am besten?
+  - [x] hoch und mittig auf dem Autodach
+  - [ ] an der Stoßstange hinten
+  - [ ] im Kofferraum
+  - [ ] hinter der Windschutzscheibe
+- Was dient bei einer Mobilantenne als Gegengewicht?
+  - [x] die Karosserie
+  - [ ] der Fahrer
+  - [ ] die Reifen
+  - [ ] das Koaxkabel
+- Was bewirkt eine Verlängerungsspule bei einer Kurzwellen-Mobilantenne?
+  - [x] Sie verlängert die Antenne elektrisch, macht sie aber schmalbandig.
+  - [ ] Sie erhöht den Gewinn stark.
+  - [ ] Sie verbessert den Wirkungsgrad.
+  - [ ] Sie macht die Antenne breitbandiger.

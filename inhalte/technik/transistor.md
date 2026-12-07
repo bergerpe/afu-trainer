@@ -26,3 +26,19 @@ abgegebener Leistung wird im Transistor zu Wärme, darum sitzen Endstufen auf K�
 
 ::bild diode-transistor | Beim NPN-Transistor zeigt der Pfeil am Emitter nach außen.
 
+## Quiz
+- Wie viele Anschlüsse hat ein Transistor?
+  - [x] drei
+  - [ ] zwei
+  - [ ] vier
+  - [ ] einen
+- Was steuert beim Bipolartransistor den Kollektorstrom?
+  - [x] ein kleiner Basisstrom
+  - [ ] die Emitterspannung allein
+  - [ ] ein Magnetfeld
+  - [ ] Licht
+- Wofür verwendet man Transistoren?
+  - [x] als Verstärker und Schalter
+  - [ ] nur als Gleichrichter
+  - [ ] als Antenne
+  - [ ] als Sicherung

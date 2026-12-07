@@ -24,3 +24,19 @@ Man kennt den Effekt von der Rückkopplung zwischen Mikrofon und Lautsprecher: D
 Oszillator. Ein **Quarz** ist sehr frequenzstabil, lässt sich aber kaum verstimmen; ein LC-Oszillator (VFO) ist
 abstimmbar, aber temperaturempfindlicher. Moderne Geräte verbinden beides: Ein **PLL**- oder **DDS**-Synthesizer
 erzeugt beliebige Frequenzen mit der Genauigkeit eines Quarzes.
+## Quiz
+- Was erzeugt ein Oszillator?
+  - [x] eine ungedämpfte Schwingung bestimmter Frequenz
+  - [ ] Gleichspannung aus Wechselspannung
+  - [ ] eine Verstärkung des Empfangssignals
+  - [ ] eine Anpassung an 50 Ω
+- Was braucht ein Oszillator, damit er schwingt?
+  - [x] einen Verstärker mit phasenrichtiger Rückkopplung
+  - [ ] eine Gegenkopplung
+  - [ ] eine Antenne
+  - [ ] einen Gleichrichter
+- Was bestimmt die Frequenz eines Oszillators?
+  - [x] ein LC-Schwingkreis oder ein Quarz
+  - [ ] die Betriebsspannung allein
+  - [ ] der Lautsprecher
+  - [ ] die Länge des Netzkabels

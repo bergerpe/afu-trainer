@@ -25,3 +25,14 @@ Dopplereffekt.
 
 ## Merkhilfe
 **G**ain = Verstärkung, **F**requency = Frequenz – beides **A**utomatisch **C**ontrolliert.
+## Quiz
+- Was macht die AGC eines Empfängers?
+  - [x] Sie regelt die Verstärkung, sodass starke und schwache Signale ähnlich laut sind.
+  - [ ] Sie stimmt die Frequenz automatisch nach.
+  - [ ] Sie schaltet bei Rauschen stumm.
+  - [ ] Sie erhöht die Sendeleistung bei schwachen Signalen.
+- Wofür steht AFC?
+  - [x] automatische Frequenznachführung
+  - [ ] automatische Filterumschaltung
+  - [ ] Antennen-Frequenz-Controller
+  - [ ] automatische Fehlerkorrektur

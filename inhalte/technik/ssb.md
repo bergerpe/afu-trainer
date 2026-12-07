@@ -25,3 +25,24 @@ Gründe aus der Schaltungstechnik früher Geräte und ist heute reine Konvention
 
 ::bild spektrum-am-ssb | Bei SSB fehlen Träger und ein Seitenband – die ganze Leistung steckt in der Information.
 
+## Quiz
+- Was wird bei SSB unterdrückt?
+  - [x] der Träger und ein Seitenband
+  - [ ] nur der Träger
+  - [ ] beide Seitenbänder
+  - [ ] die Sprache
+- Welches Seitenband verwendet man unter 10 MHz üblicherweise?
+  - [x] LSB
+  - [ ] USB
+  - [ ] beide
+  - [ ] keines – dort gibt es nur FM
+- Welches Seitenband verwendet man auf 2 m und 70 cm?
+  - [x] USB
+  - [ ] LSB
+  - [ ] beide
+  - [ ] keines
+- Was ist ein Vorteil von SSB gegenüber AM?
+  - [x] halbe Bandbreite und die ganze Leistung in der Information
+  - [ ] besserer Klang
+  - [ ] unempfindlich gegen Fading
+  - [ ] einfacherer Empfänger

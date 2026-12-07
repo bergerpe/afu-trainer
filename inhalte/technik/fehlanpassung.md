@@ -24,3 +24,19 @@ Maximale Leistung wird übertragen, wenn der Lastwiderstand gleich dem Quellwide
 (**Leistungsanpassung**). Bei Hochfrequenz kommt die Leitung dazwischen: Sie hat einen eigenen
 **Wellenwiderstand**, und nur wenn die Antenne genau diesen Wert hat, wird am Ende nichts zurückgeworfen.
 Mit einem **Antennentuner** oder einem **Transformator/Balun** kann man Impedanzen aneinander anpassen.
+## Quiz
+- Wann liegt Fehlanpassung vor?
+  - [x] wenn die Impedanzen von Sender, Leitung und Antenne nicht übereinstimmen
+  - [ ] wenn die Antenne zu hoch montiert ist
+  - [ ] wenn zwei Stationen auf derselben Frequenz senden
+  - [ ] wenn das Mikrofon zu laut eingestellt ist
+- Was ist eine Folge von Fehlanpassung?
+  - [x] Ein Teil der Leistung wird reflektiert.
+  - [ ] Die Frequenz verdoppelt sich.
+  - [ ] Die Antenne strahlt mehr ab.
+  - [ ] Der Empfänger wird empfindlicher.
+- Welche Impedanz haben Sender und Koaxkabel im Amateurfunk üblicherweise?
+  - [x] 50 Ω
+  - [ ] 75 Ω
+  - [ ] 300 Ω
+  - [ ] 600 Ω

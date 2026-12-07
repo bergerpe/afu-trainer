@@ -26,5 +26,27 @@ kleiner) und vom Weg (Hand–Hand oder Hand–Fuß geht durchs Herz). Der FI-Sch
 
 ::bild sinus | Der Effektivwert 230 V ist der Spitzenwert 325 V geteilt durch 1,41.
 
+## Quiz
+- Welche Kenngrößen hat das österreichische Stromnetz?
+  - [x] 230 V und 50 Hz
+  - [ ] 110 V und 60 Hz
+  - [ ] 400 V und 60 Hz
+  - [ ] 230 V und 60 Hz
+- Wie groß ist der Scheitelwert einer Sinusspannung von 230 V (effektiv)?
+  - [x] etwa 325 V
+  - [ ] 230 V
+  - [ ] 163 V
+  - [ ] 460 V
+- Ab welcher Berührungsspannung gilt Wechselspannung als gefährlich?
+  - [x] über 50 V
+  - [ ] über 12 V
+  - [ ] über 230 V
+  - [ ] über 1000 V
+- Ab welchem Strom durch den Körper droht Herzkammerflimmern?
+  - [x] etwa 30 mA
+  - [ ] etwa 1 A
+  - [ ] etwa 1 µA
+  - [ ] etwa 10 A
+
 ## Zu prüfen
 - Grenzwerte 50 V AC / 120 V DC und 30 mA als Prüfungsantwort ausreichend?

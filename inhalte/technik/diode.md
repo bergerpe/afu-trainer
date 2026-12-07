@@ -29,3 +29,19 @@ nutzt die Kapazitätsdiode, um Schwingkreise elektronisch abzustimmen.
 ## Merkhilfe
 Das Schaltzeichen ist ein **Pfeil mit Strich**: Der Strom fließt in Pfeilrichtung und stößt am Strich an, wenn er
 von der anderen Seite kommt.
+## Quiz
+- Was macht eine Diode?
+  - [x] Sie lässt Strom nur in einer Richtung durch.
+  - [ ] Sie verstärkt den Strom.
+  - [ ] Sie speichert Energie im Magnetfeld.
+  - [ ] Sie erzeugt eine Schwingung.
+- Ab welcher Spannung leitet eine Siliziumdiode etwa?
+  - [x] 0,7 V
+  - [ ] 0,07 V
+  - [ ] 7 V
+  - [ ] 12 V
+- Wofür verwendet man eine Diode in einem Netzteil?
+  - [x] als Gleichrichter
+  - [ ] als Oszillator
+  - [ ] als Mikrofon
+  - [ ] als Antenne

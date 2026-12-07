@@ -22,5 +22,17 @@ Beide Erdungen sollen miteinander und mit der Haupterdungsschiene verbunden sein
 gefährlichen Spannungsunterschiede entstehen. Für den Blitzschutz gelten eigene Normen; im Zweifel macht das ein
 Fachbetrieb.
 
+## Quiz
+- Wozu dient die Blitzschutzerde?
+  - [x] Sie leitet Blitz- und Überspannungen auf kurzem Weg ins Erdreich ab.
+  - [ ] Sie verbessert die Abstrahlung der Antenne.
+  - [ ] Sie unterdrückt Fading.
+  - [ ] Sie ersetzt das Netzteil.
+- Wozu dient eine Betriebserde?
+  - [x] für den Funkbetrieb, z. B. als HF-Erde oder Gegengewicht
+  - [ ] nur zum Schutz vor Blitzschlag
+  - [ ] zum Laden des Akkus
+  - [ ] zur Frequenzmessung
+
 ## Zu prüfen
 - Geltende österreichische Normen für die Antennenerdung (ÖVE/ÖNORM EN 62305, ÖVE E 8001?) benennen?

@@ -25,3 +25,19 @@ falsche Betriebsart am Demodulator; leise → NF-Teil oder Lautstärke.
 Der einfachste Empfänger ist der **Geradeausempfänger**: Schwingkreis, Diode als Demodulator, Kopfhörer – der
 Detektorempfänger aus dem Bastelkasten. Er ist aber kaum trennscharf, weil ein Schwingkreis allein Nachbarsender
 nicht ausreichend unterdrückt. Daher setzte sich der Überlagerungsempfänger durch (siehe eigene Karte).
+## Quiz
+- Welche Baugruppe gewinnt im Empfänger die Nachricht aus dem modulierten Signal zurück?
+  - [x] der Demodulator
+  - [ ] der Oszillator
+  - [ ] der NF-Verstärker
+  - [ ] die Vorselektion
+- Was bedeutet Trennschärfe (Selektivität)?
+  - [x] nur die gewünschte Station hören, Nachbarsignale unterdrücken
+  - [ ] sehr schwache Signale hören
+  - [ ] laute Wiedergabe
+  - [ ] die Frequenz genau anzeigen
+- Was steht im Signalweg eines Empfängers direkt vor dem Lautsprecher?
+  - [x] der NF-Verstärker
+  - [ ] der Mischer
+  - [ ] die Antenne
+  - [ ] der HF-Verstärker

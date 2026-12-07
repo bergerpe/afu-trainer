@@ -23,3 +23,19 @@ Tuner eingebaut – er gleicht aber meist nur leichte Fehlanpassungen aus (bis S
 Am besten sitzt der Tuner direkt an der Antenne (Fernabstimmung), dann laufen auf dem Kabel keine Verluste durch
 Fehlanpassung. Abgestimmt wird mit wenig Leistung auf einer freien Frequenz, um Endstufe und andere Stationen zu
 schonen.
+## Quiz
+- Was macht ein Antennentuner?
+  - [x] Er passt die Impedanz der Antennenanlage an die 50 Ω des Senders an.
+  - [ ] Er verbessert den Wirkungsgrad der Antenne selbst.
+  - [ ] Er verstärkt das Empfangssignal.
+  - [ ] Er ändert die Resonanzfrequenz der Antenne.
+- Was bleibt trotz Antennentuner unverändert?
+  - [x] das SWR auf der Leitung zwischen Tuner und Antenne
+  - [ ] das SWR zwischen Sender und Tuner
+  - [ ] die Ausgangsleistung des Senders
+  - [ ] gar nichts
+- Woraus besteht ein Antennentuner?
+  - [x] aus Spulen und Kondensatoren
+  - [ ] aus Transistoren und Dioden
+  - [ ] aus einem Quarz und einem Verstärker
+  - [ ] aus Widerständen

@@ -23,3 +23,19 @@ und warum ein fehlendes oder defektes Filter andere Funkdienste stören kann.
 Moderne Geräte erzeugen das Signal meist digital (DSP) und mischen es dann auf die Sendefrequenz; die Endstufe
 und das Filter danach gibt es aber in jedem Sender. Das Filter ist Pflicht: Jede Endstufe erzeugt **Oberwellen**
 (Vielfache der Sendefrequenz) – ohne Tiefpass würde ein 2-m-Sender auch auf 290 und 435 MHz senden.
+## Quiz
+- Welche Baugruppe erzeugt im Sender die Trägerfrequenz?
+  - [x] der Oszillator
+  - [ ] der Modulator
+  - [ ] die Endstufe
+  - [ ] der Tiefpass
+- Wozu dient der Tiefpass nach der Endstufe?
+  - [x] Er unterdrückt Oberwellen und Nebenaussendungen.
+  - [ ] Er erhöht die Sendeleistung.
+  - [ ] Er filtert die Sprache.
+  - [ ] Er stellt die Frequenz ein.
+- Was macht der Modulator?
+  - [x] Er prägt das NF-Signal der Trägerschwingung auf.
+  - [ ] Er verstärkt auf die Sendeleistung.
+  - [ ] Er erzeugt die Netzspannung.
+  - [ ] Er misst das SWR.

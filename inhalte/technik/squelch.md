@@ -26,3 +26,14 @@ sie nicht von Störungen oder fremden Signalen geöffnet werden.
 
 ## Merkhilfe
 Englisch *to squelch* = zum Schweigen bringen.
+## Quiz
+- Was macht der Squelch?
+  - [x] Er schaltet den Lautsprecher stumm, solange kein Signal da ist.
+  - [ ] Er regelt die Verstärkung automatisch.
+  - [ ] Er filtert Oberwellen.
+  - [ ] Er stimmt die Antenne ab.
+- Wie stellt man den Squelch richtig ein?
+  - [x] so, dass das Rauschen gerade verstummt
+  - [ ] ganz zu, damit nur starke Stationen durchkommen
+  - [ ] ganz offen, damit man alles hört
+  - [ ] so, dass die Sendeleistung sinkt

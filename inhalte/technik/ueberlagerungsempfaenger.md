@@ -7,15 +7,21 @@ kernbegriffe: [Superhet, Mischer, Oszillator, Zwischenfrequenz, feste Frequenz, 
 quelle: Grundlagen der Empfängertechnik
 status: entwurf
 ---
-## Prüfungsantwort
-Beim **Überlagerungsempfänger (Superhet)** wird das Empfangssignal in einem **Mischer** mit der Frequenz eines
-**Oszillators** gemischt. Dabei entsteht eine **Zwischenfrequenz (ZF)**, die immer **gleich** ist, egal welche
-Station man eingestellt hat – abgestimmt wird über den Oszillator.
-Auf der festen ZF können **hochwertige Filter** und Verstärker arbeiten; das bringt **Trennschärfe** und
-**Empfindlichkeit**. Danach folgen Demodulator und NF-Verstärker.
-Beispiel: Empfang 145,500 MHz, Oszillator 134,800 MHz → ZF = Differenz = **10,7 MHz**.
+## Prüfungsantwort T34-14
+Beim **Überlagerungsempfänger** (Superhet) wird das Empfangssignal in einem **Mischer** mit der Frequenz eines
+abstimmbaren **Oszillators** gemischt. Dabei entsteht eine **Zwischenfrequenz (ZF)**, die **immer gleich** ist – egal
+welche Station eingestellt ist; abgestimmt wird über den Oszillator.
+Auf der festen ZF arbeiten **hochwertige Filter** und Verstärker – das bringt **Trennschärfe** und **Empfindlichkeit**.
+Danach folgen **Demodulator** und **NF-Verstärker**.
 
 ::bild superhet | Abgestimmt wird am Oszillator – die ZF bleibt immer 10,7 MHz, deshalb können dort feste, gute Filter sitzen.
+
+## Prüfungsantwort T34-15
+Die **Zwischenfrequenz (ZF)** ist die **feste Frequenz**, auf die ein Überlagerungsempfänger jedes Empfangssignal
+**umsetzt** – meist als **Differenz** von Empfangs- und Oszillatorfrequenz. Weil sie fest ist, kann man dort **gute,
+schmale Filter** und Verstärker einsetzen.
+Beispiel: Empfang **145,500 MHz**, Oszillator **134,800 MHz** → ZF = **10,7 MHz**. Übliche ZF-Werte: 455 kHz, 9 MHz,
+10,7 MHz.
 
 ## Wozu?
 Fast jedes Funkgerät ist ein Superhet. Die Bandbreite der ZF-Filter bestimmt, wie nahe zwei Stationen
@@ -26,3 +32,24 @@ Ein Mischer erzeugt Summe und Differenz der beiden Frequenzen. Leider gibt es ei
 ebenfalls die ZF ergibt – die **Spiegelfrequenz**, im Beispiel 134,800 − 10,7 = 124,1 MHz (Flugfunk!). Die
 **Vorselektion** vor dem Mischer muss sie unterdrücken. Je höher die ZF, desto weiter liegt die Spiegelfrequenz weg
 und desto leichter geht das; deshalb haben viele Geräte zwei ZF-Stufen (Doppelsuper).
+## Quiz
+- Woran wird ein Überlagerungsempfänger abgestimmt?
+  - [x] am Oszillator
+  - [ ] am ZF-Filter
+  - [ ] am Lautsprecher
+  - [ ] am NF-Verstärker
+- Empfang 145,500 MHz, Oszillator 134,800 MHz. Wie hoch ist die ZF?
+  - [x] 10,7 MHz
+  - [ ] 280,3 MHz
+  - [ ] 145,5 MHz
+  - [ ] 9 MHz
+- Warum arbeitet man mit einer festen Zwischenfrequenz?
+  - [x] Auf ihr können feste, gute Filter für Trennschärfe sitzen.
+  - [ ] Sie spart Strom.
+  - [ ] Sie verhindert den Dopplereffekt.
+  - [ ] Sie erhöht die Sendeleistung.
+- In welcher Baugruppe entsteht die Zwischenfrequenz?
+  - [x] im Mischer
+  - [ ] im Demodulator
+  - [ ] im NF-Verstärker
+  - [ ] im Netzteil

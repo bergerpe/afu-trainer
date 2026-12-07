@@ -25,3 +25,14 @@ absichtlich schwächste Stelle: Sie unterbricht den Stromkreis, bevor die Leitun
 
 ## Merkhilfe
 Kurzschluss = **kurzer Weg** für den Strom, **ohne** Verbraucher dazwischen.
+## Quiz
+- Was passiert bei einem Kurzschluss?
+  - [x] Wegen des fast fehlenden Widerstands fließt ein sehr hoher Strom.
+  - [ ] Der Strom wird null.
+  - [ ] Die Spannung steigt stark an.
+  - [ ] Die Frequenz ändert sich.
+- Was schützt vor den Folgen eines Kurzschlusses?
+  - [x] eine Sicherung
+  - [ ] ein längeres Kabel
+  - [ ] ein Antennentuner
+  - [ ] ein SWR-Meter

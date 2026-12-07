@@ -28,3 +28,25 @@ Lautstärke wird bei FM in **Hub** übersetzt, nicht in Leistung: Ein FM-Sender 
 
 ::bild modulation-zeit | Bei FM bleibt die Höhe gleich – deshalb stören Amplitudenstörungen kaum.
 
+## Quiz
+- Was bleibt bei FM konstant?
+  - [x] die Amplitude
+  - [ ] die Frequenz
+  - [ ] die Bandbreite null
+  - [ ] gar nichts
+- Wie groß ist die FM-Bandbreite nach Carson bei 3 kHz Hub und 3 kHz höchster NF?
+  - [x] 12 kHz
+  - [ ] 6 kHz
+  - [ ] 3 kHz
+  - [ ] 9 kHz
+  > B ≈ 2 · (Hub + höchste NF-Frequenz).
+- Was ist ein Vorteil von FM?
+  - [x] Unempfindlichkeit gegen Amplitudenstörungen
+  - [ ] die kleinste Bandbreite aller Sendearten
+  - [ ] die größte Reichweite auf Kurzwelle
+  - [ ] kein Träger nötig
+- Was bestimmt den Frequenzhub bei FM?
+  - [x] die Lautstärke (Amplitude) der NF
+  - [ ] die Tonhöhe der NF allein
+  - [ ] die Länge der Antenne
+  - [ ] die Sendeleistung

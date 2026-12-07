@@ -23,5 +23,23 @@ Die Definition mit 99 % stammt aus der VO Funk der ITU. Warum nicht 100 %? Jedes
 theoretisch unendlich breite Ausläufer; man braucht eine praktische Grenze. Übermodulation, zu hohe
 Mikrofonverstärkung oder schlechte Endstufen vergrößern die belegte Bandbreite – das nennt man **Splatter**.
 
+## Quiz
+- Wie viel Prozent der Leistung liegen innerhalb der belegten Bandbreite?
+  - [x] 99 %
+  - [ ] 50 %
+  - [ ] 90 %
+  - [ ] 100 %
+  > Darunter und darüber dürfen je 0,5 % liegen.
+- Welche Sendeart braucht die kleinste Bandbreite?
+  - [x] CW
+  - [ ] SSB
+  - [ ] AM
+  - [ ] FM
+- Wie breit ist ein SSB-Signal etwa?
+  - [x] 2,7 kHz
+  - [ ] 0,2 kHz
+  - [ ] 6 kHz
+  - [ ] 12 kHz
+
 ## Zu prüfen
 - Typische Bandbreiten je Sendeart als Prüfungsantwort passend?

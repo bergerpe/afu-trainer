@@ -25,3 +25,19 @@ Spitzenleistung); Filter, richtige Mikrofonverstärkung und eine sauber abgestim
 Ein 2-m-Sender erzeugt Oberwellen auf 290 MHz und 435 MHz – Bereiche, die anderen Diensten gehören. Deshalb hat
 jeder Sender ein Tiefpassfilter. Außerbandaussendungen entstehen dagegen direkt aus dem Nutzsignal; sie lassen
 sich nur durch richtige Aussteuerung vermeiden, nicht durch ein Filter dahinter.
+## Quiz
+- Was sind unerwünschte Aussendungen?
+  - [x] alle Aussendungen außerhalb der notwendigen Bandbreite
+  - [ ] Aussendungen ohne Rufzeichen
+  - [ ] Aussendungen mit zu wenig Leistung
+  - [ ] Aussendungen von Stationen im Ausland
+- Wozu zählen Oberwellen?
+  - [x] zu den Nebenaussendungen
+  - [ ] zu den Außerbandaussendungen
+  - [ ] zur notwendigen Bandbreite
+  - [ ] zu den erwünschten Aussendungen
+- Wodurch entstehen Außerbandaussendungen typischerweise?
+  - [x] durch Übermodulation (Splatter)
+  - [ ] durch Fading
+  - [ ] durch zu lange Antennenkabel
+  - [ ] durch den Squelch

@@ -42,6 +42,7 @@ const abgedeckt = new Map(); // Katalog-ID -> [Karten]
 const karten = dateien(join(root, 'inhalte'));
 const status = { entwurf: 0, geprueft: 0 };
 const kartenIds = new Set();
+const quizFragen = new Map();
 
 for (const datei of karten) {
   const name = relative(root, datei);
@@ -56,6 +57,21 @@ for (const datei of karten) {
   const zp = text.split(/^## Zu prüfen\s*$/m)[1];
   if (zp) pruefpunkte.push([name, d.id, d.katalog ?? [], zp.split(/^## /m)[0].trim()]);
   for (const a of ABSCHNITTE) if (!text.includes(`## ${a}`)) fehler.push(`${name}: Abschnitt „## ${a}“ fehlt`);
+  // Mehrere Katalogfragen: jede braucht ihre eigene Antwort („## Prüfungsantwort B14-10“)
+  if ((d.katalog ?? []).length > 1) {
+    for (const k of d.katalog) if (!text.includes(`## Prüfungsantwort ${k}\n`)) fehler.push(`${name}: „## Prüfungsantwort ${k}“ fehlt`);
+  }
+  // Quiz: mindestens zwei Fragen, je genau eine richtige und mindestens zwei falsche Antworten
+  const quiz = text.split(/^## Quiz\s*$/m)[1]?.split(/^## /m)[0] ?? '';
+  const qs = quiz.split(/^- /m).slice(1);
+  if (qs.length < 2) fehler.push(`${name}: „## Quiz“ mit mindestens zwei Fragen fehlt`);
+  for (const q of qs) {
+    const frage = q.split('\n')[0].trim();
+    const r = (q.match(/^\s+- \[x\] /gm) ?? []).length, f = (q.match(/^\s+- \[ \] /gm) ?? []).length;
+    if (r !== 1 || f < 2) fehler.push(`${name}: Quizfrage „${frage}“ braucht genau eine richtige und mindestens zwei falsche Antworten`);
+    if (quizFragen.has(frage)) fehler.push(`${name}: Quizfrage „${frage}“ gibt es schon in ${quizFragen.get(frage)}`);
+    quizFragen.set(frage, name);
+  }
   const zeilen = text.split('\n');
   zeilen.forEach((z, i) => {
     const n = zeilen[i + 1];

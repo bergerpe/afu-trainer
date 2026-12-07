@@ -17,6 +17,24 @@ status: entwurf
 ## Wozu?
 ## Hintergrund
 ## Merkhilfe        (optional)
+## Quiz
+## Zu prüfen        (optional, wird in der App nicht gezeigt)
+```
+
+**Eine Antwort je Katalogfrage.** Gehören mehrere Katalogfragen zu einer Karte, bekommt jede ihren eigenen Abschnitt
+`## Prüfungsantwort B3-15`, `## Prüfungsantwort B14-59` … – die Antwort bezieht sich genau auf diese Frage.
+„Wozu?“, „Hintergrund“ und „Merkhilfe“ teilen sich die Fragen der Karte.
+
+**Quiz** (fürs Schnellquiz): mindestens zwei Auswahlfragen, je eine richtige und zwei bis drei sicher falsche Antworten,
+optional eine Erklärung:
+
+```markdown
+## Quiz
+- Wie groß ist die Ablage bei 2-m-Relais?
+  - [x] 600 kHz
+  - [ ] 7,6 MHz
+  - [ ] 1,6 MHz
+  > Die Eingabe liegt 600 kHz unter der Ausgabe.
 ```
 
 `status: entwurf` → von Claude geschrieben, noch nicht fachlich geprüft. `status: geprueft` → von OE2PDR freigegeben.

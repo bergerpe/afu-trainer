@@ -24,3 +24,19 @@ frei halten, bei Dauerbetrieb (FT8, Digimodes) die Leistung reduzieren und das N
 Je nach Betriebsart arbeitet eine Endstufe mit unterschiedlichem Wirkungsgrad: Lineare Endstufen für SSB erreichen
 etwa 50–60 %, für FM und CW kann man effizientere Betriebsarten der Endstufe nutzen. Die Verlustleistung
 bestimmt die Größe des Kühlkörpers – Transistoren gehen bei Überhitzung kaputt.
+## Quiz
+- Ein Sender nimmt 200 W auf und gibt 100 W HF ab. Wie groß ist der Wirkungsgrad?
+  - [x] 50 %
+  - [ ] 200 %
+  - [ ] 100 %
+  - [ ] 25 %
+- Ein Sender nimmt 200 W auf und gibt 100 W HF ab. Wie groß ist die Verlustleistung?
+  - [x] 100 W
+  - [ ] 200 W
+  - [ ] 300 W
+  - [ ] 50 W
+- Wohin geht die Verlustleistung?
+  - [x] Sie wird in Wärme umgewandelt.
+  - [ ] Sie wird zusätzlich abgestrahlt.
+  - [ ] Sie fließt ins Netz zurück.
+  - [ ] Sie wird im Akku gespeichert.

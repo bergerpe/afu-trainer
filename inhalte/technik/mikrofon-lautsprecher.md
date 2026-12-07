@@ -23,3 +23,19 @@ Zu laut ins Mikrofon gesprochen führt zu Übersteuerung und bei SSB zu Splatter
 Dynamisches Mikrofon und Lautsprecher sind im Prinzip dasselbe Bauteil – ein kleiner Lautsprecher kann als
 Mikrofon dienen, bei Gegensprechanlagen wird das genutzt. Elektretmikrofone sind klein und billig, brauchen
 aber eine Speisespannung; die meisten Handfunkgeräte enthalten eines.
+## Quiz
+- Was wandelt ein Mikrofon um?
+  - [x] Schall in eine elektrische Spannung
+  - [ ] Spannung in Schall
+  - [ ] Licht in Spannung
+  - [ ] Wärme in Schall
+- Wie erzeugt ein dynamisches Mikrofon seine Spannung?
+  - [x] Eine Spule bewegt sich im Magnetfeld – Induktion.
+  - [ ] Ein Kondensator wird geladen.
+  - [ ] Ein Kristall wird erwärmt.
+  - [ ] Eine Batterie im Mikrofon liefert sie.
+- Was bewegt beim Lautsprecher die Membran?
+  - [x] die Kraft auf die stromdurchflossene Schwingspule im Magnetfeld
+  - [ ] der Luftdruck aus dem Gerät
+  - [ ] ein kleiner Elektromotor
+  - [ ] die Wärme des Stroms

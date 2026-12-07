@@ -10,7 +10,7 @@ status: entwurf
 ## Prüfungsantwort B3-09
 Nur so nahe, dass die **gesamte belegte Bandbreite** der Aussendung – **einschließlich der Frequenztoleranz** des
 Geräts – noch **im Band** liegt. Die angezeigte Frequenz ist nicht der Rand des Signals:
-- **FM** mit 5 kHz Hub belegt etwa **±8 kHz** um die angezeigte Frequenz,
+- **FM** belegt je nach Hub etwa **±6 kHz** (Hub 3 kHz) bis **±8 kHz** (Hub 5 kHz) um die angezeigte Frequenz,
 - **SSB** liegt auf einer Seite: **USB** bis etwa **3 kHz über**, **LSB** bis etwa **3 kHz unter** der Anzeige.
 
 Diesen Abstand plus Toleranz muss man zur Bandgrenze (z. B. 144 und 146 MHz) einhalten.

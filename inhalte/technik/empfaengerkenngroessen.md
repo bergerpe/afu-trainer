@@ -7,15 +7,18 @@ kernbegriffe: [Empfindlichkeit, Eigenrauschen, Rauschzahl, Signal-Rausch-Verhäl
 quelle: Grundlagen der Empfängertechnik
 status: entwurf
 ---
-## Prüfungsantwort
-- **Empfindlichkeit**: das **schwächste Signal**, das der Empfänger noch **verständlich** aufnimmt (z. B. 0,2 µV für
-  eine bestimmte Signalqualität).
-- **Eigenrauschen**: das Rauschen, das der Empfänger **selbst erzeugt**; angegeben als **Rauschzahl**. Es begrenzt
-  die Empfindlichkeit.
-- **Empfangsmischprodukte**: **unerwünschte Signale**, die durch Mischung im Empfänger entstehen – etwa Empfang
-  auf der **Spiegelfrequenz** oder **Intermodulation** durch starke Nachbarsignale.
-- Das **S/N-Verhältnis** (Signal-Rausch-Verhältnis) gibt an, **wie viel stärker das Nutzsignal als das Rauschen**
-  ist, meist in **dB**. Je größer, desto besser die Verständlichkeit.
+## Prüfungsantwort T34-25
+- **Empfindlichkeit**: das **schwächste Signal**, das der Empfänger noch **verständlich** aufnimmt (z. B. 0,2 µV für eine
+  bestimmte Signalqualität).
+- **Eigenrauschen**: das Rauschen, das der Empfänger **selbst erzeugt**, angegeben als **Rauschzahl**. Es **begrenzt
+  die Empfindlichkeit** – schwächere Signale gehen im Rauschen unter.
+- **Empfangsmischprodukte**: **unerwünschte Signale**, die durch Mischung im Empfänger entstehen – etwa Empfang auf
+  der **Spiegelfrequenz** oder **Intermodulation** durch starke Nachbarsignale.
+
+## Prüfungsantwort T34-26
+Das **S/N-Verhältnis** (Signal-Rausch-Verhältnis, Signal to Noise) gibt an, **wie viel stärker das Nutzsignal als das
+Rauschen** ist – meist in **dB**. Je größer, desto **besser verständlich** ist das Signal; bei **0 dB** sind Signal und
+Rauschen gleich stark. Beispiel: S/N = 10 dB heißt, die Signalleistung ist zehnmal so groß wie die Rauschleistung.
 
 ## Wozu?
 Mehr Verstärkung allein macht ein schwaches Signal nicht verständlicher – sie verstärkt das Rauschen mit. Es
@@ -27,3 +30,19 @@ Ein Empfänger kann nie besser sein als das Rauschen, das von außen kommt. Auf 
 und von Menschen gemachte Rauschen so stark, dass die Empfindlichkeit kaum eine Rolle spielt – dort zählt die
 **Großsignalfestigkeit** (keine Mischprodukte bei starken Stationen). Auf UKW ist das äußere Rauschen viel
 kleiner, dort lohnt sich ein rauscharmer Empfänger.
+## Quiz
+- Was gibt das S/N-Verhältnis an?
+  - [x] wie viel stärker das Nutzsignal als das Rauschen ist
+  - [ ] das Verhältnis von Sende- zu Empfangsfrequenz
+  - [ ] wie viele Stationen empfangen werden
+  - [ ] das Stehwellenverhältnis
+- Was begrenzt die Empfindlichkeit eines Empfängers?
+  - [x] sein Eigenrauschen
+  - [ ] die Lautstärke des Lautsprechers
+  - [ ] die Länge des Netzkabels
+  - [ ] die Sendeleistung der eigenen Station
+- Was ist ein typisches Empfangsmischprodukt?
+  - [x] Empfang auf der Spiegelfrequenz
+  - [ ] Fading
+  - [ ] der Dopplereffekt
+  - [ ] eine Oberwelle des eigenen Senders

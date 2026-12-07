@@ -27,3 +27,20 @@ AM ist außerdem störanfällig, weil Störungen (Zündfunken, Gewitter) ebenfal
 
 ::bild spektrum-am-ssb | Oben AM mit Träger und zwei Seitenbändern, unten SSB: nur ein Seitenband, weniger als die halbe Bandbreite.
 
+## Quiz
+- Welche Bandbreite hat ein AM-Signal mit Sprache bis 3 kHz?
+  - [x] 6 kHz
+  - [ ] 3 kHz
+  - [ ] 2,7 kHz
+  - [ ] 12 kHz
+  > Bandbreite = 2 × höchste NF-Frequenz.
+- Woraus besteht das Spektrum eines AM-Signals?
+  - [x] aus dem Träger und zwei Seitenbändern
+  - [ ] nur aus einem Seitenband
+  - [ ] nur aus dem Träger
+  - [ ] aus vielen Trägern im Abstand des Hubs
+- Was passiert bei einem Modulationsgrad über 100 %?
+  - [x] Übermodulation mit Verzerrungen und Störungen auf Nachbarfrequenzen
+  - [ ] Die Reichweite verdoppelt sich.
+  - [ ] Der Träger verschwindet sauber.
+  - [ ] Nichts – mehr Modulation ist immer besser.
