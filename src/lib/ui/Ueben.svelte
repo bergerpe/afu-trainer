@@ -1,7 +1,7 @@
 <script lang="ts">
   // Abwechslung zu den Lernkarten: Schnellquiz aus den Karten und Minispiele
   import { abkuerzungsSpiel, bandSpiel, buchstabierSpiel, dezibelSpiel, kartenQuiz, landeskennerSpiel, type Generator } from '../quiz';
-  import { fragenDerKarte, kartenFuerZiel } from '../inhalt';
+  import { einheitenFuer } from '../inhalt';
   import { fortschritt } from '../fortschritt.svelte';
   import { settings } from '../settings.svelte';
 
@@ -9,7 +9,7 @@
 
   const spiele = $derived([
     { id: 'quiz', titel: 'Schnellquiz', text: 'Begriffe und Fragen aus deinen Lernkarten zuordnen',
-      generator: kartenQuiz(kartenFuerZiel(settings.ziel), (k) => fragenDerKarte(k, settings.ziel)[0]) },
+      generator: kartenQuiz(einheitenFuer(settings.ziel)) },
     { id: 'buchstabieren', titel: 'Buchstabieren', text: 'Alfa, Bravo, Charlie … und Rufzeichen', generator: buchstabierSpiel },
     { id: 'abkuerzungen', titel: 'Q-Gruppen und Abkürzungen', text: 'QSY, QTH, 73 …', generator: abkuerzungsSpiel },
     { id: 'landeskenner', titel: 'Landeskenner', text: 'DL, HB9, OK … woher kommt die Station?', generator: landeskennerSpiel },

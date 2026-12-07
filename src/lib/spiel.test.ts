@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { qslStand, rang, serie, themenOhneQsl } from './spiel';
-import { KARTEN } from './inhalt';
+import { EINHEITEN, KARTEN } from './inhalt';
 
 describe('Tagesserie', () => {
   it('zählt aufeinanderfolgende Tage bis heute', () => {
@@ -32,10 +32,10 @@ describe('QSL-Karten', () => {
   it('jedes Thema gehört zu einer QSL-Serie', () => {
     expect(themenOhneQsl(KARTEN)).toEqual([]);
   });
-  it('eine Serie ist fertig, wenn alle ihre Karten sicher sitzen', () => {
-    const aus = KARTEN.filter((k) => k.thema === 'ausbreitung');
-    const stand = Object.fromEntries(aus.map((k) => [k.id, { fach: 4, faellig: '2099-01-01', anzahl: 3 }]));
-    const q = qslStand(KARTEN, stand);
+  it('eine Serie ist fertig, wenn alle ihre Fragen sicher sitzen', () => {
+    const aus = EINHEITEN.filter((e) => e.karte.thema === 'ausbreitung');
+    const stand = Object.fromEntries(aus.map((e) => [e.id, { fach: 4, faellig: '2099-01-01', anzahl: 3 }]));
+    const q = qslStand(EINHEITEN, stand);
     expect(q.find((x) => x.serie.id === 'ausbreitung')?.fertig).toBe(true);
     expect(q.find((x) => x.serie.id === 'antennen')?.fertig).toBe(false);
   });

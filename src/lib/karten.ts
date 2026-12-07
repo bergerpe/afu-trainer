@@ -10,8 +10,10 @@ export interface Karte {
   kernbegriffe: string[];
   quelle: string;
   status: 'entwurf' | 'geprueft';
-  /** Markdown je Abschnitt */
+  /** Markdown je Abschnitt. `antwort` gilt für alle Katalogfragen der Karte ohne eigene Antwort. */
   antwort: string;
+  /** eigene Prüfungsantwort je Katalogfrage: Abschnitt „## Prüfungsantwort B14-10“ */
+  antworten: Record<string, string>;
   wozu: string;
   hintergrund: string;
   merkhilfe: string;
@@ -58,16 +60,25 @@ export function parseKarte(text: string): Karte {
     kernbegriffe: liste(d.kernbegriffe),
     quelle: String(d.quelle ?? ''),
     status: d.status === 'geprueft' ? 'geprueft' : 'entwurf',
-    antwort: '', wozu: '', hintergrund: '', merkhilfe: '', zuPruefen: '',
+    antwort: '', antworten: {}, wozu: '', hintergrund: '', merkhilfe: '', zuPruefen: '',
   };
-  let feld: keyof Karte | null = null;
-  const puffer: Partial<Record<keyof Karte, string[]>> = {};
+  let feld: string | null = null;
+  const puffer: Record<string, string[]> = {};
   for (const z of k.rest.split(/\r?\n/)) {
     const h = z.match(/^##\s+(.+?)\s*$/);
-    if (h) { feld = ABSCHNITT[h[1]] ?? null; if (feld) puffer[feld] = []; continue; }
-    if (feld) puffer[feld]!.push(z);
+    if (h) {
+      const je = h[1].match(/^Prüfungsantwort\s+(\S+)$/);
+      feld = je ? `frage:${je[1]}` : ABSCHNITT[h[1]] ?? null;
+      if (feld) puffer[feld] = [];
+      continue;
+    }
+    if (feld) puffer[feld].push(z);
   }
-  for (const [f, zeilen] of Object.entries(puffer)) (karte as unknown as Record<string, string>)[f] = zeilen!.join('\n').trim();
+  for (const [f, zeilen] of Object.entries(puffer)) {
+    const text = zeilen.join('\n').trim();
+    if (f.startsWith('frage:')) karte.antworten[f.slice(6)] = text;
+    else (karte as unknown as Record<string, string>)[f] = text;
+  }
   return karte;
 }
 

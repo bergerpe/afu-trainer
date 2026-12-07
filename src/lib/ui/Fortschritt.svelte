@@ -3,16 +3,16 @@
   import QslKarte from './QslKarte.svelte';
   import { qslStand, rang, serie } from '../spiel';
   import { tag } from '../lernen';
-  import { katalogMitGegenstand, kartenFuerZiel } from '../inhalt';
+  import { einheitenFuer, katalogMitGegenstand } from '../inhalt';
   import { GEGENSTAENDE, gegenstaendeFuer } from '../katalog';
   import { lernstand, MAX_FACH, sichereFragen } from '../lernen';
   import { fortschritt } from '../fortschritt.svelte';
   import { settings } from '../settings.svelte';
 
-  const karten = $derived(kartenFuerZiel(settings.ziel));
+  const einheiten = $derived(einheitenFuer(settings.ziel));
   const katalog = $derived(katalogMitGegenstand(settings.ziel));
-  const stand = $derived(lernstand(katalog, karten, fortschritt.stand));
-  const zahl = $derived(sichereFragen(katalog, karten, fortschritt.stand));
+  const stand = $derived(lernstand(katalog, fortschritt.stand));
+  const zahl = $derived(sichereFragen(katalog, fortschritt.stand));
   const reif = $derived(gegenstaendeFuer(settings.ziel).every((g) => stand[g] >= 1));
   const r = $derived(rang(fortschritt.xp, reif));
   const anteil = $derived(r.naechster && Number.isFinite(r.naechster.ab)
@@ -20,11 +20,11 @@
   const heute = $derived(tag(new Date()));
   const tage = $derived(serie(fortschritt.verlauf, heute));
   const lerntage = $derived(Object.keys(fortschritt.verlauf).length);
-  const qsl = $derived(qslStand(karten, fortschritt.stand));
+  const qsl = $derived(qslStand(einheiten, fortschritt.stand));
   const erhalten = $derived(qsl.filter((q) => fortschritt.qsl[q.serie.id]));
   const offen = $derived(qsl.filter((q) => !fortschritt.qsl[q.serie.id]));
   const faecher = $derived(
-    Array.from({ length: MAX_FACH + 1 }, (_, f) => karten.filter((k) => (fortschritt.stand[k.id]?.fach ?? 0) === f).length),
+    Array.from({ length: MAX_FACH + 1 }, (_, f) => einheiten.filter((e) => (fortschritt.stand[e.id]?.fach ?? 0) === f).length),
   );
 </script>
 
@@ -48,7 +48,7 @@
       <div><strong>{lerntage}</strong><span>Lerntage</span></div>
       <div><strong>{fortschritt.verlauf[heute] ?? 0}/{settings.tagesziel}</strong><span>heute</span></div>
     </div>
-    <p class="hint">XP gibt es für jede eingestufte Karte (+10), jede richtige Antwort im Quiz (+5) und jede
+    <p class="hint">XP gibt es für jede eingestufte Frage (+10), jede richtige Antwort im Quiz (+5) und jede
       Prüfungssimulation (+50). Ein einzelner Tag Pause unterbricht die Serie nicht.</p>
   </section>
 
@@ -72,13 +72,13 @@
         </div>
       {/each}
     </div>
-    <p class="hint">Jedes „gewusst“ schiebt eine Karte ein Fach weiter; je höher das Fach, desto seltener kommt sie.
+    <p class="hint">Jedes „gewusst“ schiebt eine Frage ein Fach weiter; je höher das Fach, desto seltener kommt sie.
       Ab Fach 4 sitzt sie sicher.</p>
   </section>
 
   <section class="card">
     <h2>QSL-Karten</h2>
-    <p class="hint">Für jedes Themengebiet, dessen Karten alle sicher sitzen (Fach 4 oder höher), bekommst du eine
+    <p class="hint">Für jedes Themengebiet, dessen Fragen alle sicher sitzen (Fach 4 oder höher), bekommst du eine
       QSL-Karte. {erhalten.length} von {qsl.length} gesammelt.</p>
     {#each erhalten as q (q.serie.id)}
       <QslKarte serie={q.serie} datum={fortschritt.qsl[q.serie.id]} />
@@ -88,8 +88,8 @@
         <li>
           <span class="kz">{q.serie.kuerzel}</span>
           <span class="titel">{q.serie.titel}</span>
-          <span class="zahl">{q.sicher}/{q.karten}</span>
-          <div class="balken"><i style:width={`${(q.sicher / q.karten) * 100}%`}></i></div>
+          <span class="zahl">{q.sicher}/{q.fragen}</span>
+          <div class="balken"><i style:width={`${(q.sicher / q.fragen) * 100}%`}></i></div>
         </li>
       {/each}
     </ul>

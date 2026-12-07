@@ -63,7 +63,7 @@
 
   <section class="card">
     <fieldset>
-      <legend class="label">Tagesziel: Karten je Tag</legend>
+      <legend class="label">Tagesziel: Fragen je Tag</legend>
       <div class="seg vier" role="radiogroup">
         {#each TAGESZIELE as n (n)}
           <label class:aktiv={settings.tagesziel === n}>
@@ -72,7 +72,7 @@
         {/each}
       </div>
     </fieldset>
-    <p class="hint">Zählt jede eingestufte Karte, auch in der Prüfungssimulation.</p>
+    <p class="hint">Zählt jede eingestufte Frage, auch in der Prüfungssimulation.</p>
   </section>
 
   <section class="card">
@@ -117,11 +117,4 @@
   .loeschen { margin-top: 0.8rem; color: var(--muted); }
   fieldset { border: 0; padding: 0; margin: 0; }
   legend { margin-bottom: 0.6rem; }
-  .seg { display: grid; grid-template-columns: repeat(3, 1fr); border: 1px solid var(--border); border-radius: var(--radius); overflow: hidden; }
-  .seg.vier { grid-template-columns: repeat(4, 1fr); }
-  .seg label { display: flex; align-items: center; justify-content: center; min-height: 44px; padding: 0 0.5rem; text-align: center; cursor: pointer; font-size: 0.9em; }
-  .seg label + label { border-left: 1px solid var(--border); }
-  .seg label.aktiv { background: var(--accent-soft); color: var(--accent); font-weight: 600; }
-  .seg input { position: absolute; opacity: 0; pointer-events: none; }
-  .seg label:has(input:focus-visible) { outline: 2px solid var(--accent-line); outline-offset: -2px; }
 </style>

@@ -1,35 +1,28 @@
 <script lang="ts">
-  // Eine Lernkarte: Frage → (selbst antworten) → Prüfungsantwort aufdecken → Wozu? / Hintergrund / Merkhilfe aufklappen
-  import { fragenDerKarte, md } from '../inhalt';
+  // Eine Katalogfrage: Frage → (selbst antworten) → Prüfungsantwort aufdecken → Wozu? / Hintergrund / Merkhilfe aufklappen
+  import { md, type Lerneinheit } from '../inhalt';
   import { GEGENSTAENDE, KONTAKT } from '../katalog';
-  import type { Karte } from '../karten';
-  import type { KatalogFrage } from '../fragen';
-  import { settings } from '../settings.svelte';
 
-  /** frage: nur diese Katalogfrage zeigen (Prüfungssimulation), ohne „Auch gefragt als“ */
-  let { karte, aufgedeckt, frage }: { karte: Karte; aufgedeckt: boolean; frage?: KatalogFrage } = $props();
+  let { einheit, aufgedeckt }: { einheit: Lerneinheit; aufgedeckt: boolean } = $props();
+  const karte = $derived(einheit.karte);
   // Abbildungen der Prüfungsantwort stehen unter dem orangen Antwortblock (volle Kartenbreite)
   const BILD = /^::bild .*$/gm;
-  const antwortText = $derived(karte.antwort.replace(BILD, '').replace(/\n{3,}/g, '\n\n').trim());
-  const antwortBilder = $derived((karte.antwort.match(BILD) ?? []).join('\n\n'));
-  const fragen = $derived(frage ? [frage] : fragenDerKarte(karte, settings.ziel));
+  const antwortText = $derived(einheit.antwort.replace(BILD, '').replace(/\n{3,}/g, '\n\n').trim());
+  const antwortBilder = $derived((einheit.antwort.match(BILD) ?? []).join('\n\n'));
   const meldeLink = $derived(
-    `mailto:${KONTAKT}?subject=${encodeURIComponent(`AFU-Trainer: Karte ${karte.id} (${karte.katalog.join(', ')})`)}`
+    `mailto:${KONTAKT}?subject=${encodeURIComponent(`AFU-Trainer: Frage ${einheit.id} (Karte ${karte.id})`)}`
     + `&body=${encodeURIComponent('Was ist falsch oder unklar?\n\n')}`,
   );
 </script>
 
 <article class="card karte">
   <div class="kopf label">
-    <span>{GEGENSTAENDE[karte.gegenstand]}</span>
-    <span>{fragen[0]?.id}{#if karte.status === 'entwurf'} · <span class="entwurf" title="Noch nicht fachlich geprüft">Entwurf</span>{/if}</span>
+    <span>{GEGENSTAENDE[einheit.gegenstand]}</span>
+    <span>{einheit.id}{#if karte.status === 'entwurf'} · <span class="entwurf" title="Noch nicht fachlich geprüft">Entwurf</span>{/if}</span>
   </div>
-  <h2 class="frage">{fragen[0]?.frage}</h2>
-  {#if fragen.length > 1}
-    <div class="auch">
-      <span class="label">Auch gefragt als</span>
-      <ul>{#each fragen.slice(1) as f (f.id)}<li><span class="id">{f.id}</span> {f.frage}</li>{/each}</ul>
-    </div>
+  <h2 class="frage">{einheit.frage.frage}</h2>
+  {#if einheit.frage.liste}
+    <ul class="liste">{#each einheit.frage.liste as l (l.kuerzel)}<li>{l.kuerzel}</li>{/each}</ul>
   {/if}
 
   {#if !aufgedeckt}
@@ -63,8 +56,8 @@
   .kopf { display: flex; justify-content: space-between; gap: 1rem; font-size: 0.68rem; }
   .entwurf { color: var(--accent); }
   .frage { font-size: 1.1rem; margin: 0; }
-  .auch ul { list-style: none; margin: 0.3rem 0 0; padding: 0; display: grid; gap: 0.3rem; font-size: 0.88em; color: var(--muted); }
-  .id { color: var(--accent); font-size: 0.85em; }
+  .liste { list-style: none; margin: -0.3rem 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0.35rem; }
+  .liste li { font-family: var(--mono); font-size: 0.85em; padding: 0.1em 0.5em; border: 1px solid var(--border); border-radius: var(--radius); }
   .tipp { color: var(--muted); margin: 0.5rem 0; }
   .antwort { border-left: 3px solid var(--accent-line); padding-left: 0.9rem; }
   .antwort .label { display: block; margin-bottom: 0.3rem; color: var(--accent); }

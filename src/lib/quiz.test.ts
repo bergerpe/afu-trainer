@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { ABKUERZUNGEN, abkuerzungsSpiel, bandFuer, BAENDER_KL4, bandSpiel, buchstabieren, buchstabierSpiel, dezibelSpiel, kartenQuiz, landeskennerSpiel, type Generator } from './quiz';
-import { fragenDerKarte, kartenFuerZiel } from './inhalt';
+import { einheitenFuer } from './inhalt';
 import { seeded } from './zufall';
 
 function pruefeGenerator(g: Generator, n = 300) {
@@ -16,8 +16,7 @@ function pruefeGenerator(g: Generator, n = 300) {
 
 describe('Aufgabengeneratoren', () => {
   it('liefern gültige Aufgaben mit genau einer richtigen, eindeutigen Antwort', () => {
-    const karten = kartenFuerZiel('4');
-    pruefeGenerator(kartenQuiz(karten, (k) => fragenDerKarte(k, '4')[0]));
+    pruefeGenerator(kartenQuiz(einheitenFuer('4')));
     pruefeGenerator(buchstabierSpiel);
     pruefeGenerator(abkuerzungsSpiel);
     pruefeGenerator(landeskennerSpiel);
@@ -26,13 +25,13 @@ describe('Aufgabengeneratoren', () => {
     pruefeGenerator(dezibelSpiel);
   });
   it('Kartenquiz: Ablenker gehören nicht zu den Kernbegriffen der Karte', () => {
-    const karten = kartenFuerZiel('4');
-    const g = kartenQuiz(karten, (k) => fragenDerKarte(k, '4')[0]);
+    const einheiten = einheitenFuer('4');
+    const g = kartenQuiz(einheiten);
     const rng = seeded(1);
     for (let i = 0; i < 200; i++) {
       const a = g(rng);
       if (a.art.startsWith('Welcher Begriff')) {
-        const k = karten.find((x) => fragenDerKarte(x, '4')[0]?.frage === a.frage)!;
+        const k = einheiten.find((x) => x.frage.frage === a.frage)!.karte;
         const eigene = k.kernbegriffe.map((b) => b.toLowerCase());
         a.optionen.forEach((o, j) => { if (j !== a.richtig) expect(eigene).not.toContain(o.toLowerCase()); });
       }

@@ -1,5 +1,4 @@
 // Spielerisches: Tagesserie, Erfahrungspunkte und Rang, QSL-Karten für abgeschlossene Themen.
-import type { Karte } from './karten';
 import { plusTage, type Stand } from './lernen';
 
 export const XP = { einstufung: 10, richtig: 5, pruefung: 50 } as const;
@@ -55,20 +54,22 @@ export const QSL_SERIEN: QslSerie[] = [
   { id: 'satellit', titel: 'Satellit und Digital', kuerzel: 'SAT', themen: ['satellit', 'digital'] },
 ];
 
-/** Ab diesem Fach zählt eine Karte als sicher (wie in der Fortschrittsanzeige) */
+/** Ab diesem Fach zählt eine Katalogfrage als sicher (wie in der Fortschrittsanzeige) */
 export const SICHER_AB = 4;
 
-export interface QslStand { serie: QslSerie; karten: number; sicher: number; fertig: boolean }
+export interface QslStand { serie: QslSerie; fragen: number; sicher: number; fertig: boolean }
 
-/** Stand je QSL-Serie für die Karten des Prüfungsziels; Serien ohne Karten (z. B. Recht bei 3→4) fallen weg. */
-export function qslStand(karten: Karte[], stand: Stand): QslStand[] {
+type MitThema = { id: string; karte: { thema: string } };
+
+/** Stand je QSL-Serie für die Katalogfragen des Prüfungsziels; Serien ohne Fragen (z. B. Recht bei 3→4) fallen weg. */
+export function qslStand(einheiten: MitThema[], stand: Stand): QslStand[] {
   return QSL_SERIEN.map((serie) => {
-    const ks = karten.filter((k) => serie.themen.includes(k.thema));
-    const sicher = ks.filter((k) => (stand[k.id]?.fach ?? 0) >= SICHER_AB).length;
-    return { serie, karten: ks.length, sicher, fertig: ks.length > 0 && sicher === ks.length };
-  }).filter((q) => q.karten > 0);
+    const es = einheiten.filter((e) => serie.themen.includes(e.karte.thema));
+    const sicher = es.filter((e) => (stand[e.id]?.fach ?? 0) >= SICHER_AB).length;
+    return { serie, fragen: es.length, sicher, fertig: es.length > 0 && sicher === es.length };
+  }).filter((q) => q.fragen > 0);
 }
 
 /** Themen, die keiner QSL-Serie zugeordnet sind (für einen Test, damit keine Karte vergessen wird) */
-export const themenOhneQsl = (karten: Karte[]): string[] =>
+export const themenOhneQsl = (karten: { thema: string }[]): string[] =>
   [...new Set(karten.map((k) => k.thema))].filter((t) => !QSL_SERIEN.some((s) => s.themen.includes(t)));

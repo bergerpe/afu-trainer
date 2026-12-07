@@ -1,10 +1,10 @@
 import { describe, expect, it } from 'vitest';
-import { bewerte, kartenFuer, lernstand, parseStand, plusTage, runde, sichereFragen, zaehle, type Stand } from './lernen';
+import { bewerte, kartenFuer, lernstand, migriereStand, parseStand, plusTage, runde, sichereFragen, zaehle, type Stand } from './lernen';
 import { parseKarte, type Karte } from './karten';
 
 const karte = (id: string, katalog: string[], gegenstand: Karte['gegenstand'] = 'technik'): Karte => ({
   id, katalog, gegenstand, thema: 't', kernbegriffe: [], quelle: '', status: 'entwurf',
-  antwort: 'a', wozu: 'w', hintergrund: 'h', merkhilfe: '', zuPruefen: '',
+  antwort: 'a', antworten: {}, wozu: 'w', hintergrund: 'h', merkhilfe: '', zuPruefen: '',
 });
 
 describe('Karteikasten', () => {
@@ -45,14 +45,20 @@ describe('Karteikasten', () => {
     expect(kartenFuer(k, new Set(['B14-59', 'R-01'])).map((x) => x.id)).toEqual(['b', 'c']);
   });
 
-  it('Lernstand: beste Karte je Katalogfrage, fehlende Karten zählen 0', () => {
+  it('Lernstand je Katalogfrage, Fragen ohne Stand zählen 0', () => {
     const katalog = [{ id: 'T34-01', gegenstand: 'technik' as const }, { id: 'T34-02', gegenstand: 'technik' as const }];
-    const k = [karte('a', ['T34-01']), karte('b', ['T34-01'])];
-    const s = lernstand(katalog, k, { a: { fach: 5, faellig: '2027-01-01', anzahl: 9 }, b: { fach: 2, faellig: heute, anzahl: 1 } });
+    const s = lernstand(katalog, { 'T34-01': { fach: 5, faellig: '2027-01-01', anzahl: 9 } });
     expect(s.technik).toBe(0.5);
     expect(s.recht).toBe(0);
-    const z = sichereFragen(katalog, k, { a: { fach: 4, faellig: '2027-01-01', anzahl: 4 } });
+    const z = sichereFragen(katalog, { 'T34-01': { fach: 4, faellig: '2027-01-01', anzahl: 4 }, 'T34-02': { fach: 3, faellig: heute, anzahl: 3 } });
     expect(z.technik).toEqual({ sicher: 1, gesamt: 2 });
+  });
+
+  it('übernimmt alten Stand je Karte für deren Katalogfragen', () => {
+    const k = [karte('relais', ['B3-15', 'B14-59'])];
+    const alt = { fach: 2, faellig: heute, anzahl: 2 };
+    expect(migriereStand({ relais: alt, 'B3-15': { fach: 4, faellig: heute, anzahl: 5 } }, k))
+      .toEqual({ 'B3-15': { fach: 4, faellig: heute, anzahl: 5 }, 'B14-59': alt });
   });
 
   it('verwirft ungültigen gespeicherten Stand', () => {
@@ -74,6 +80,9 @@ status: geprueft
 ## Prüfungsantwort
 Antwort **fett**.
 
+## Prüfungsantwort B14-59
+Nur für **B14-59**.
+
 ## Wozu?
 Darum.
 ## Hintergrund
@@ -84,6 +93,7 @@ Mehr.
     expect(k.thema).toBe('relaisbetrieb');
     expect(k.status).toBe('geprueft');
     expect(k.antwort).toBe('Antwort **fett**.');
+    expect(k.antworten).toEqual({ 'B14-59': 'Nur für **B14-59**.' });
     expect(k.wozu).toBe('Darum.');
     expect(k.merkhilfe).toBe('');
   });

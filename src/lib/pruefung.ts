@@ -1,28 +1,25 @@
 // Prüfungssimulation wie beim Fernmeldebüro: je Prüfungsgegenstand 3 zufällige Katalogfragen der gewählten Klasse.
 import type { KatalogFrage } from './fragen';
-import { gegenstaendeFuer, TEILE, type Gegenstand, type Ziel } from './katalog';
-import type { Karte } from './karten';
+import type { Lerneinheit } from './inhalt';
+import { gegenstaendeFuer, type Gegenstand, type Ziel } from './katalog';
 import { mische, type Rng } from './zufall';
 
 export const FRAGEN_JE_GEGENSTAND = 3;
 
-export interface PruefFrage { frage: KatalogFrage; gegenstand: Gegenstand; karte: Karte }
+export interface PruefFrage { frage: KatalogFrage; gegenstand: Gegenstand; einheit: Lerneinheit }
 
 export type PruefBewertung = 'richtig' | 'teilweise' | 'falsch';
 export const PUNKTE: Record<PruefBewertung, number> = { richtig: 1, teilweise: 0.5, falsch: 0 };
 
-/** Fragen ziehen. Je Gegenstand verschiedene Lernkarten, damit nicht zweimal dasselbe gefragt wird. */
-export function ziehePruefung(ziel: Ziel, fragen: KatalogFrage[], karten: Karte[], rng: Rng = Math.random): PruefFrage[] {
-  const karteZu = new Map<string, Karte>();
-  for (const k of karten) for (const id of k.katalog) if (!karteZu.has(id)) karteZu.set(id, k);
+/** Fragen ziehen. Je Gegenstand Fragen verschiedener Lernkarten, damit nicht zweimal fast dasselbe gefragt wird. */
+export function ziehePruefung(ziel: Ziel, einheiten: Lerneinheit[], rng: Rng = Math.random): PruefFrage[] {
   const out: PruefFrage[] = [];
   for (const g of gegenstaendeFuer(ziel)) {
     const benutzt = new Set<string>();
-    for (const f of mische(fragen.filter((f) => TEILE[f.teil].gegenstand === g), rng)) {
-      const k = karteZu.get(f.id);
-      if (!k || benutzt.has(k.id)) continue;
-      benutzt.add(k.id);
-      out.push({ frage: f, gegenstand: g, karte: k });
+    for (const e of mische(einheiten.filter((e) => e.gegenstand === g), rng)) {
+      if (benutzt.has(e.karte.id)) continue;
+      benutzt.add(e.karte.id);
+      out.push({ frage: e.frage, gegenstand: g, einheit: e });
       if (benutzt.size === FRAGEN_JE_GEGENSTAND) break;
     }
   }

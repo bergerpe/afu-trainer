@@ -7,16 +7,49 @@ import { kartenFuer } from './lernen';
 
 export const KARTEN: Karte[] = ladeKarten();
 
-const fragenNachId = new Map(FRAGEN.map((f) => [f.id, f]));
-
 export function kartenFuerZiel(ziel: Ziel): Karte[] {
   return kartenFuer(KARTEN, new Set(fragenFuer(ziel).map((f) => f.id)));
 }
 
-/** Katalogfragen einer Karte, die zum Ziel gehören (die erste ist die Hauptfrage) */
-export function fragenDerKarte(k: Karte, ziel: Ziel): KatalogFrage[] {
-  const erlaubt = new Set(fragenFuer(ziel).map((f) => f.id));
-  return k.katalog.filter((id) => erlaubt.has(id)).map((id) => fragenNachId.get(id)!).filter(Boolean);
+/**
+ * Gelernt wird je Katalogfrage: Frage, ihre eigene Prüfungsantwort und die Lernkarte mit Wozu, Hintergrund und
+ * Merkhilfe (die teilen sich ähnliche Fragen). `id` ist die Katalognummer.
+ */
+export interface Lerneinheit {
+  id: string;
+  frage: KatalogFrage;
+  gegenstand: Gegenstand;
+  karte: Karte;
+  /** Markdown der Prüfungsantwort genau auf diese Frage */
+  antwort: string;
+}
+
+export type Gebiet = Gegenstand | 'alle';
+
+/** Prüfungsantwort einer Karte für eine bestimmte Katalogfrage */
+export const antwortFuer = (k: Karte, frageId: string): string => k.antworten[frageId] ?? k.antwort;
+
+/** Alle Lerneinheiten in Katalogreihenfolge (Katalogfragen ohne Lernkarte fehlen) */
+export const EINHEITEN: Lerneinheit[] = FRAGEN.flatMap((frage) => {
+  const karte = KARTEN.find((k) => k.katalog[0] === frage.id) ?? KARTEN.find((k) => k.katalog.includes(frage.id));
+  return karte ? [{ id: frage.id, frage, gegenstand: TEILE[frage.teil].gegenstand, karte, antwort: antwortFuer(karte, frage.id) }] : [];
+});
+
+const einheitNachId = new Map(EINHEITEN.map((e) => [e.id, e]));
+export const einheit = (id: string): Lerneinheit | undefined => einheitNachId.get(id);
+
+/**
+ * Lerneinheiten des Ziels, wahlweise nur eines Prüfungsgegenstands. Bei „alle“ wechseln sich die Gegenstände ab,
+ * damit eine Runde neuer Fragen nicht nur aus Recht besteht.
+ */
+export function einheitenFuer(ziel: Ziel, gebiet: Gebiet = 'alle'): Lerneinheit[] {
+  const ids = new Set(fragenFuer(ziel).map((f) => f.id));
+  const alle = EINHEITEN.filter((e) => ids.has(e.id));
+  if (gebiet !== 'alle') return alle.filter((e) => e.gegenstand === gebiet);
+  const je = (['recht', 'betrieb', 'technik'] as Gegenstand[]).map((g) => alle.filter((e) => e.gegenstand === g)).filter((l) => l.length);
+  const out: Lerneinheit[] = [];
+  for (let i = 0; out.length < alle.length; i++) for (const l of je) if (l[i]) out.push(l[i]);
+  return out;
 }
 
 export function katalogMitGegenstand(ziel: Ziel): { id: string; gegenstand: Gegenstand }[] {

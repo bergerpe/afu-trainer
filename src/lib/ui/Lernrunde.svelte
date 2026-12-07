@@ -1,32 +1,32 @@
 <script lang="ts">
-  // Eine Lernrunde: Karten der Reihe nach, Selbsteinstufung, „nicht gewusst“ kommt am Ende der Runde noch einmal.
+  // Eine Lernrunde: Katalogfragen der Reihe nach, Selbsteinstufung, „nicht gewusst“ kommt am Ende der Runde noch einmal.
   import Lernkarte from './Lernkarte.svelte';
   import { bewerte, tag, type Bewertung } from '../lernen';
-  import type { Karte } from '../karten';
+  import type { Lerneinheit } from '../inhalt';
   import { fortschritt, gibXp, zaehleHeute } from '../fortschritt.svelte';
   import { XP } from '../spiel';
 
-  let { karten, fertig }: { karten: Karte[]; fertig: (e: Record<Bewertung, number>) => void } = $props();
+  let { einheiten, fertig }: { einheiten: Lerneinheit[]; fertig: (e: Record<Bewertung, number>) => void } = $props();
 
   // svelte-ignore state_referenced_locally
-  let warteschlange = $state<Karte[]>([...karten]);
+  let warteschlange = $state<Lerneinheit[]>([...einheiten]);
   let i = $state(0);
   let aufgedeckt = $state(false);
   const ergebnis: Record<Bewertung, number> = { gewusst: 0, teilweise: 0, nicht: 0 };
   const wiederholt = new Map<string, number>();
 
-  const karte = $derived(warteschlange[i]);
+  const einheit = $derived(warteschlange[i]);
 
   function einstufen(b: Bewertung) {
     const heute = tag(new Date());
-    fortschritt.stand[karte.id] = bewerte(fortschritt.stand[karte.id], b, heute);
+    fortschritt.stand[einheit.id] = bewerte(fortschritt.stand[einheit.id], b, heute);
     zaehleHeute();
     gibXp(XP.einstufung);
     ergebnis[b]++;
-    // Nicht gewusst: noch einmal am Ende dieser Runde (höchstens zweimal je Karte)
-    if (b === 'nicht' && (wiederholt.get(karte.id) ?? 0) < 2) {
-      wiederholt.set(karte.id, (wiederholt.get(karte.id) ?? 0) + 1);
-      warteschlange.push(karte);
+    // Nicht gewusst: noch einmal am Ende dieser Runde (höchstens zweimal je Frage)
+    if (b === 'nicht' && (wiederholt.get(einheit.id) ?? 0) < 2) {
+      wiederholt.set(einheit.id, (wiederholt.get(einheit.id) ?? 0) + 1);
+      warteschlange.push(einheit);
     }
     aufgedeckt = false;
     window.scrollTo({ top: 0 });
@@ -37,12 +37,12 @@
 
 <div class="runde">
   <div class="fortschritt" aria-label="Fortschritt der Runde">
-    <span class="label">Karte {i + 1} von {warteschlange.length}</span>
+    <span class="label">Frage {i + 1} von {warteschlange.length}</span>
     <div class="balken"><i style:width={`${(i / warteschlange.length) * 100}%`}></i></div>
   </div>
 
-  {#key karte.id + i}
-    <Lernkarte {karte} {aufgedeckt} />
+  {#key einheit.id + i}
+    <Lernkarte {einheit} {aufgedeckt} />
   {/key}
 
   <div class="aktionen">

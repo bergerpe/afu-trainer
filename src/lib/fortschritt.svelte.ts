@@ -1,7 +1,7 @@
-// Lernfortschritt auf diesem Gerät: Stand je Karte und Lernverlauf je Tag. Export/Import als Datei.
-import { parseStand, tag, type Stand } from './lernen';
+// Lernfortschritt auf diesem Gerät: Stand je Katalogfrage und Lernverlauf je Tag. Export/Import als Datei.
+import { migriereStand, parseStand, tag, type Stand } from './lernen';
+import { KARTEN, type Lerneinheit } from './inhalt';
 import type { PruefErgebnis } from './pruefung';
-import type { Karte } from './karten';
 import { qslStand, type QslSerie } from './spiel';
 import { parseSettings, settings, type Settings } from './settings.svelte';
 import { load, save } from './storage';
@@ -56,7 +56,7 @@ function parsePruefungen(raw: unknown): PruefErgebnis[] {
 export function parseGespeichert(raw: unknown): Gespeichert {
   const r = (raw && typeof raw === 'object' ? raw : {}) as Record<string, unknown>;
   return {
-    stand: parseStand(r.stand), verlauf: parseVerlauf(r.verlauf),
+    stand: migriereStand(parseStand(r.stand), KARTEN), verlauf: parseVerlauf(r.verlauf),
     xp: Number.isInteger(r.xp) && (r.xp as number) >= 0 ? (r.xp as number) : 0,
     qsl: parseQsl(r.qsl), spiele: parseZahlen(r.spiele), pruefungen: parsePruefungen(r.pruefungen),
   };
@@ -111,9 +111,9 @@ export function uebernehme(s: Sicherung): void {
 
 /** Neu erreichte QSL-Karten vermerken (mit Datum). Einmal erhalten, bleibt eine QSL-Karte – auch wenn Karten später
  *  wieder in ein niedrigeres Fach rutschen. */
-export function neueQsl(karten: Karte[]): QslSerie[] {
+export function neueQsl(einheiten: Lerneinheit[]): QslSerie[] {
   const neu: QslSerie[] = [];
-  for (const q of qslStand(karten, fortschritt.stand)) {
+  for (const q of qslStand(einheiten, fortschritt.stand)) {
     if (q.fertig && !fortschritt.qsl[q.serie.id]) {
       fortschritt.qsl[q.serie.id] = tag(new Date());
       neu.push(q.serie);

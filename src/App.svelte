@@ -14,6 +14,8 @@
 
   type Page = 'lernen' | 'pruefung' | 'fortschritt' | 'einstellungen';
   let page = $state<Page>('lernen');
+  // Tippt man auf den Bereich, in dem man schon ist, beginnt er neu (z. B. aus einer Lernrunde zurück zur Übersicht)
+  let besuch = $state(0);
 
   // Symbole: einfache Linien, 24×24, Farbe vom Text
   const pages: { id: Page; label: string; icon: string }[] = [
@@ -25,6 +27,7 @@
 
   function go(p: Page) {
     page = p;
+    besuch++;
     window.scrollTo({ top: 0 });
   }
 </script>
@@ -64,14 +67,18 @@
 
     {#if !settings.begruesst}
       <Begruessung />
-    {:else if page === 'lernen'}
-      <Lernen />
-    {:else if page === 'pruefung'}
-      <Pruefung />
-    {:else if page === 'fortschritt'}
-      <Fortschritt />
     {:else}
-      <Einstellungen />
+      {#key besuch}
+        {#if page === 'lernen'}
+          <Lernen />
+        {:else if page === 'pruefung'}
+          <Pruefung />
+        {:else if page === 'fortschritt'}
+          <Fortschritt />
+        {:else}
+          <Einstellungen />
+        {/if}
+      {/key}
     {/if}
   </main>
 </div>

@@ -50,19 +50,20 @@ export function kartenFuer(karten: Karte[], katalogIds: Set<string>): Karte[] {
 }
 
 /**
- * Lernrunde für heute: zuerst fällige Wiederholungen (niedriges Fach zuerst), dann bis zu `neu` neue Karten.
+ * Lernrunde für heute: zuerst fällige Wiederholungen (niedriges Fach zuerst), dann bis zu `neu` neue.
+ * Gelernt wird je Katalogfrage; `id` ist die Nummer der Katalogfrage.
  */
-export function runde(karten: Karte[], stand: Stand, heute: string, neu: number): Karte[] {
-  const faellig = karten
+export function runde<T extends { id: string }>(einheiten: T[], stand: Stand, heute: string, neu: number): T[] {
+  const faellig = einheiten
     .filter((k) => stand[k.id] && stand[k.id].faellig <= heute)
     .sort((a, b) => stand[a.id].fach - stand[b.id].fach || stand[a.id].faellig.localeCompare(stand[b.id].faellig));
-  const neue = karten.filter((k) => !stand[k.id]).slice(0, neu);
+  const neue = einheiten.filter((k) => !stand[k.id]).slice(0, neu);
   return [...faellig, ...neue];
 }
 
-export function zaehle(karten: Karte[], stand: Stand, heute: string) {
+export function zaehle(einheiten: { id: string }[], stand: Stand, heute: string) {
   let faellig = 0, neu = 0, sicher = 0;
-  for (const k of karten) {
+  for (const k of einheiten) {
     const s = stand[k.id];
     if (!s) neu++;
     else {
@@ -70,37 +71,50 @@ export function zaehle(karten: Karte[], stand: Stand, heute: string) {
       if (s.fach >= 4) sicher++;
     }
   }
-  return { faellig, neu, sicher, gesamt: karten.length };
+  return { faellig, neu, sicher, gesamt: einheiten.length };
 }
 
 /**
- * Lernstand je Prüfungsgegenstand, 0 … 1: Anteil der Katalogfragen, die sicher beherrscht werden.
- * Eine Katalogfrage zählt mit dem besten Fach der Karten, die sie abdecken (Fach 5 = 1,0).
- * Katalogfragen ohne Karte zählen als 0 – das S-Meter zeigt also ehrlich, wie viel vom Prüfungsstoff sitzt.
+ * Lernstand je Prüfungsgegenstand, 0 … 1: Mittel der Fächer aller Katalogfragen (Fach 5 = 1,0).
+ * Katalogfragen ohne Lernkarte zählen als 0 – das S-Meter zeigt also ehrlich, wie viel vom Prüfungsstoff sitzt.
  */
-export function lernstand(katalog: { id: string; gegenstand: Gegenstand }[], karten: Karte[], stand: Stand): Record<Gegenstand, number> {
-  const best = new Map<string, number>();
-  for (const k of karten) {
-    const f = stand[k.id]?.fach ?? 0;
-    for (const id of k.katalog) best.set(id, Math.max(best.get(id) ?? 0, f));
-  }
+export function lernstand(katalog: { id: string; gegenstand: Gegenstand }[], stand: Stand): Record<Gegenstand, number> {
   const summe: Record<Gegenstand, [number, number]> = { recht: [0, 0], betrieb: [0, 0], technik: [0, 0] };
   for (const f of katalog) {
-    summe[f.gegenstand][0] += (best.get(f.id) ?? 0) / MAX_FACH;
+    summe[f.gegenstand][0] += (stand[f.id]?.fach ?? 0) / MAX_FACH;
     summe[f.gegenstand][1] += 1;
   }
   const q = ([a, n]: [number, number]) => (n ? a / n : 0);
   return { recht: q(summe.recht), betrieb: q(summe.betrieb), technik: q(summe.technik) };
 }
 
-/** Je Prüfungsgegenstand: wie viele Katalogfragen sicher sitzen (beste Karte ab Fach 4) und wie viele es gibt. */
-export function sichereFragen(katalog: { id: string; gegenstand: Gegenstand }[], karten: Karte[], stand: Stand): Record<Gegenstand, { sicher: number; gesamt: number }> {
-  const sicher = new Set<string>();
-  for (const k of karten) if ((stand[k.id]?.fach ?? 0) >= 4) k.katalog.forEach((id) => sicher.add(id));
+/** Je Prüfungsgegenstand: wie viele Katalogfragen sicher sitzen (ab Fach 4) und wie viele es gibt. */
+export function sichereFragen(katalog: { id: string; gegenstand: Gegenstand }[], stand: Stand): Record<Gegenstand, { sicher: number; gesamt: number }> {
   const out: Record<Gegenstand, { sicher: number; gesamt: number }> = {
     recht: { sicher: 0, gesamt: 0 }, betrieb: { sicher: 0, gesamt: 0 }, technik: { sicher: 0, gesamt: 0 },
   };
-  for (const f of katalog) { out[f.gegenstand].gesamt++; if (sicher.has(f.id)) out[f.gegenstand].sicher++; }
+  for (const f of katalog) { out[f.gegenstand].gesamt++; if ((stand[f.id]?.fach ?? 0) >= 4) out[f.gegenstand].sicher++; }
+  return out;
+}
+
+/** Katalognummer wie „R-01“, „B14-59“, „T34-120“ */
+export const KATALOG_ID = /^(R|B14|B3|T34)-\d+$/;
+
+/**
+ * Früher wurde je Lernkarte gelernt, jetzt je Katalogfrage. Ein alter Eintrag unter der Karten-ID gilt für alle
+ * Katalogfragen der Karte (ein schon vorhandener Eintrag je Frage hat Vorrang).
+ */
+export function migriereStand(stand: Stand, karten: Karte[]): Stand {
+  const out: Stand = {};
+  const alt: [string, KartenStand][] = [];
+  for (const [id, s] of Object.entries(stand)) {
+    if (KATALOG_ID.test(id)) out[id] = s;
+    else alt.push([id, s]);
+  }
+  for (const [id, s] of alt) {
+    const k = karten.find((x) => x.id === id);
+    if (k) for (const f of k.katalog) out[f] ??= { ...s };
+  }
   return out;
 }
 

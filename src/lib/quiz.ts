@@ -1,7 +1,7 @@
 // Schnellquiz und Minispiele: Auswahlaufgaben, die aus Lernkarten und festen Daten erzeugt werden.
-import { FRAGEN, type KatalogFrage } from './fragen';
+import { FRAGEN } from './fragen';
+import type { Lerneinheit } from './inhalt';
 import type { Ziel } from './katalog';
-import type { Karte } from './karten';
 import { mische, waehle, type Rng } from './zufall';
 
 export interface Aufgabe {
@@ -31,21 +31,16 @@ const norm = (s: string) => s.toLowerCase().replace(/\s+/g, ' ').trim();
  * Zwei Aufgabenarten: „Welcher Begriff gehört zur Antwort auf diese Frage?“ und „Zu welcher Frage gehört dieser
  * Begriff?“. Ablenker stammen aus Karten desselben Gegenstands, aber eines anderen Themas – damit sie sicher falsch sind.
  */
-export function kartenQuiz(karten: Karte[], frageZu: (k: Karte) => KatalogFrage | undefined): Generator {
-  const brauchbar = karten.filter((k) => k.kernbegriffe.length >= 2 && frageZu(k));
+export function kartenQuiz(einheiten: Lerneinheit[]): Generator {
+  const brauchbar = einheiten.filter((e) => e.karte.kernbegriffe.length >= 2);
   return (rng) => {
-    const k = waehle(brauchbar, rng);
-    const fremde = brauchbar.filter((x) => x.gegenstand === k.gegenstand && x.thema !== k.thema);
+    const e = waehle(brauchbar, rng);
+    const k = e.karte;
+    const fremde = brauchbar.filter((x) => x.gegenstand === e.gegenstand && x.karte.thema !== k.thema);
     const eigene = new Set(k.kernbegriffe.map(norm));
-    if (rng() < 0.6) {
-      const richtig = waehle(k.kernbegriffe, rng);
-      const falsch = mische(fremde.flatMap((x) => x.kernbegriffe).filter((b) => !eigene.has(norm(b))), rng);
-      return aufgabe('Welcher Begriff gehört zur Antwort?', frageZu(k)!.frage, richtig, falsch, rng,
-        `Kernbegriffe: ${k.kernbegriffe.join(' · ')}`);
-    }
-    const begriff = waehle(k.kernbegriffe, rng);
-    const falsch = mische(fremde.filter((x) => !x.kernbegriffe.map(norm).includes(norm(begriff))), rng).map((x) => frageZu(x)!.frage);
-    return aufgabe('Zu welcher Frage gehört dieser Begriff?', `„${begriff}“`, frageZu(k)!.frage, falsch, rng);
+    const richtig = waehle(k.kernbegriffe, rng);
+    const falsch = mische(fremde.flatMap((x) => x.karte.kernbegriffe).filter((b) => !eigene.has(norm(b))), rng);
+    return aufgabe('Welcher Begriff gehört zur Antwort?', e.frage.frage, richtig, falsch, rng, `Kernbegriffe: ${k.kernbegriffe.join(' · ')}`);
   };
 }
 

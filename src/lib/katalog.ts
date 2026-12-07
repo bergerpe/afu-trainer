@@ -19,6 +19,9 @@ export const GEGENSTAENDE: Record<Gegenstand, string> = {
   technik: 'Technische Grundlagen',
 };
 
+/** Kurzform für enge Stellen (Tabellenköpfe, Schalter) */
+export const KURZ: Record<Gegenstand, string> = { recht: 'Recht', betrieb: 'Betrieb', technik: 'Technik' };
+
 /** Prüfungsziel. „3to4“: Ergänzungsprüfung von Klasse 3 auf 4 – nur Betrieb (Recht und Technik sind schon abgelegt). */
 export type Ziel = '3' | '4' | '3to4';
 

@@ -2,9 +2,8 @@
   // Prüfungssimulation: je Prüfungsgegenstand 3 zufällige Katalogfragen, selbst bewerten wie ein Prüfer.
   import Lernkarte from './Lernkarte.svelte';
   import Lernrunde from './Lernrunde.svelte';
-  import { kartenFuerZiel } from '../inhalt';
-  import { fragenFuer } from '../fragen';
-  import { GEGENSTAENDE, gegenstaendeFuer, ZIELE, type Gegenstand } from '../katalog';
+  import { einheitenFuer } from '../inhalt';
+  import { GEGENSTAENDE, gegenstaendeFuer, KURZ, ZIELE } from '../katalog';
   import { bewerte, tag, type Bewertung } from '../lernen';
   import { auswerten, einschaetzung, FRAGEN_JE_GEGENSTAND, ziehePruefung, type PruefBewertung, type PruefFrage } from '../pruefung';
   import { XP } from '../spiel';
@@ -13,7 +12,6 @@
 
   const ZEIT_JE_FRAGE = 120;
   const ALS: Record<PruefBewertung, Bewertung> = { richtig: 'gewusst', teilweise: 'teilweise', falsch: 'nicht' };
-  const KURZ: Record<Gegenstand, string> = { recht: 'Recht', betrieb: 'Betrieb', technik: 'Technik' };
   const TEXT = { gut: 'gut vorbereitet', knapp: 'knapp – noch festigen', ueben: 'noch üben' } as const;
 
   let modus = $state<'start' | 'laeuft' | 'ergebnis' | 'wiederholen'>('start');
@@ -24,13 +22,11 @@
   let aufgedeckt = $state(false);
   let rest = $state(ZEIT_JE_FRAGE);
 
-  const karten = $derived(kartenFuerZiel(settings.ziel));
+  const einheiten = $derived(einheitenFuer(settings.ziel));
   const gegenstaende = $derived(gegenstaendeFuer(settings.ziel));
   const verlauf = $derived(fortschritt.pruefungen.filter((p) => p.ziel === settings.ziel));
   const punkte = $derived(auswerten(fragen, bewertungen));
-  const wiederholen = $derived([...new Map(
-    fragen.filter((_, n) => bewertungen[n] !== 'richtig').map((f) => [f.karte.id, f.karte]),
-  ).values()]);
+  const wiederholen = $derived(fragen.filter((_, n) => bewertungen[n] !== 'richtig').map((f) => f.einheit));
 
   // Uhr: läuft nur während der Frage noch zugedeckt ist
   $effect(() => {
@@ -40,7 +36,7 @@
   });
 
   function starten() {
-    fragen = ziehePruefung(settings.ziel, fragenFuer(settings.ziel), karten);
+    fragen = ziehePruefung(settings.ziel, einheiten);
     bewertungen = [];
     i = 0;
     aufgedeckt = false;
@@ -50,8 +46,8 @@
   }
 
   function bewerten(b: PruefBewertung) {
-    const k = fragen[i].karte;
-    fortschritt.stand[k.id] = bewerte(fortschritt.stand[k.id], ALS[b], tag(new Date()));
+    const id = fragen[i].einheit.id;
+    fortschritt.stand[id] = bewerte(fortschritt.stand[id], ALS[b], tag(new Date()));
     zaehleHeute();
     gibXp(XP.einstufung);
     bewertungen.push(b);
@@ -61,7 +57,7 @@
     if (i + 1 < fragen.length) { i++; return; }
     fortschritt.pruefungen = [{ datum: tag(new Date()), ziel: settings.ziel, punkte: $state.snapshot(punkte) }, ...fortschritt.pruefungen].slice(0, 20);
     gibXp(XP.pruefung);
-    neueQsl(karten);
+    neueQsl(einheiten);
     modus = 'ergebnis';
   }
 
@@ -79,7 +75,7 @@
     </div>
     <div class="balken"><i style:width={`${(i / fragen.length) * 100}%`}></i></div>
     {#key i}
-      <Lernkarte karte={f.karte} frage={f.frage} {aufgedeckt} />
+      <Lernkarte einheit={f.einheit} {aufgedeckt} />
     {/key}
     <div class="aktionen">
       {#if !aufgedeckt}
@@ -95,7 +91,7 @@
     </div>
   </div>
 {:else if modus === 'wiederholen'}
-  <Lernrunde karten={wiederholen} fertig={() => { neueQsl(karten); modus = 'start'; window.scrollTo({ top: 0 }); }} />
+  <Lernrunde einheiten={wiederholen} fertig={() => { neueQsl(einheiten); modus = 'start'; window.scrollTo({ top: 0 }); }} />
 {:else}
   <div class="stack">
     {#if modus === 'ergebnis'}
@@ -119,7 +115,7 @@
             {/each}
           </ul>
           <button class="primary breit" onclick={() => { modus = 'wiederholen'; window.scrollTo({ top: 0 }); }}>
-            {wiederholen.length} {wiederholen.length === 1 ? 'Karte' : 'Karten'} jetzt wiederholen</button>
+            {wiederholen.length} {wiederholen.length === 1 ? 'Frage' : 'Fragen'} jetzt wiederholen</button>
         {:else}
           <p class="note">Alles richtig – stark!</p>
         {/if}
