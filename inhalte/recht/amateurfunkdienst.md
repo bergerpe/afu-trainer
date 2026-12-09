@@ -22,18 +22,36 @@ Ein **Funkamateur** ist eine **natürliche Person mit Amateurfunkbewilligung**, 
 (oder für eine im öffentlichen Interesse tätige Organisation) mit **Funktechnik und Funkbetrieb** befasst –
 **nicht für wirtschaftliche oder politische Zwecke**.
 
-## Wozu?
-Aus dieser Definition folgt fast alles andere: Weil Amateurfunk **kein Geschäft** ist, darfst du keine Werbung
-senden und keine Nachrichten für Dritte gegen Entgelt übermitteln. Und weil es um **Ausbildung und Technik** geht,
-dürfen Funkamateure – anders als fast alle anderen Funknutzer – mit der höchsten Klasse ihre Geräte selbst bauen.
+## Wozu? R-18
+Aus dieser Definition folgt fast alles, was du später darfst und nicht darfst: Weil Amateurfunk **kein Geschäft**
+ist, sendest du keine Werbung und vermittelst keine Nachrichten für andere gegen Geld. Weil es um **Ausbildung und
+Technik** geht, ist Experimentieren ausdrücklich erwünscht – mit eigenen Antennen, neuen Betriebsarten, Satelliten.
 
-## Hintergrund
-Die Begriffe standen früher im Amateurfunkgesetz 1998; seit 2018 stehen sie im Telekommunikationsgesetz, heute im
-TKG 2021 (§ 4). Sie entsprechen der Definition der VO Funk der ITU. Der Not- und Katastrophenfunk ist ausdrücklich
-genannt: Hier dürfen Funkamateure auch Nachrichten für Hilfsorganisationen übermitteln.
+## Hintergrund R-18
+Die Definition stammt aus der **VO Funk der ITU** und ist weltweit gleich; Österreich hat sie ins TKG 2021 (§ 4)
+übernommen. Früher stand sie im Amateurfunkgesetz 1998, das 2018 im Telekommunikationsgesetz aufgegangen ist.
+
+„Technisch-experimentell“ ist kein leeres Wort: Viele Techniken, die heute selbstverständlich sind, wurden von
+Funkamateuren mitentwickelt oder früh erprobt – die Nutzung der Kurzwelle für weltweite Verbindungen, Packet Radio,
+digitale Schmalband-Betriebsarten. Dass auch der **Not- und Katastrophenfunk** genannt ist, hat praktische Gründe:
+Wenn Telefon und Internet ausfallen, können Funkamateure mit eigener Stromversorgung Verbindungen herstellen.
+
+## Wozu? R-19
+Das bist bald du: eine **natürliche Person mit Bewilligung**, die aus **Interesse an der Sache** funkt. Daraus folgt
+auch, was du nicht darfst – etwa für die eigene Firma Aufträge per Funk abwickeln oder politische Botschaften senden.
+
+## Hintergrund R-19
+„Natürliche Person“ bedeutet: Eine Bewilligung bekommt ein Mensch, keine Firma. **Vereine und Organisationen** im
+öffentlichen Interesse – etwa ein Amateurfunkklub oder eine Hilfsorganisation – können zwar eine **Klubfunkstelle**
+betreiben, brauchen dafür aber einen **Stationsverantwortlichen**, der selbst Funkamateur ist und für die Einhaltung
+der Regeln geradesteht.
+
+Das Wort „Amateur“ heißt hier nicht „Anfänger“, sondern kommt vom lateinischen *amare*, lieben: Man funkt aus
+Freude an der Sache. Unter Funkamateuren gibt es Schüler ebenso wie Ingenieure im Ruhestand.
 
 ## Merkhilfe
 Vier Zwecke: **Ausbildung – Verbindung – Notfunk – Technik**. Eine Bedingung: **Neigung, kein Geschäft, keine Politik**.
+
 ## Quiz
 - Wofür ist der Amateurfunkdienst NICHT bestimmt?
   - [x] für wirtschaftliche Zwecke

@@ -33,11 +33,11 @@
     {#if antwortBilder}<div class="md">{@html md(antwortBilder)}</div>{/if}
     <details>
       <summary>Wozu brauche ich das?</summary>
-      <div class="md">{@html md(karte.wozu)}</div>
+      <div class="md">{@html md(einheit.wozu)}</div>
     </details>
     <details>
       <summary>Hintergrund</summary>
-      <div class="md">{@html md(karte.hintergrund)}</div>
+      <div class="md">{@html md(einheit.hintergrund)}</div>
     </details>
     {#if karte.merkhilfe}
       <p class="note merk"><strong>Merkhilfe:</strong> {@html md(karte.merkhilfe).replace(/^<p>|<\/p>\s*$/g, '')}</p>

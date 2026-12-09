@@ -12,8 +12,8 @@ export function kartenFuerZiel(ziel: Ziel): Karte[] {
 }
 
 /**
- * Gelernt wird je Katalogfrage: Frage, ihre eigene Prüfungsantwort und die Lernkarte mit Wozu, Hintergrund und
- * Merkhilfe (die teilen sich ähnliche Fragen). `id` ist die Katalognummer.
+ * Gelernt wird je Katalogfrage: Frage, ihre eigene Prüfungsantwort, Wozu und Hintergrund; Merkhilfe, Quelle und
+ * Quiz teilen sich die Fragen einer Lernkarte. `id` ist die Katalognummer.
  */
 export interface Lerneinheit {
   id: string;
@@ -22,6 +22,9 @@ export interface Lerneinheit {
   karte: Karte;
   /** Markdown der Prüfungsantwort genau auf diese Frage */
   antwort: string;
+  /** „Wozu brauche ich das?“ und Hintergrund zu dieser Frage */
+  wozu: string;
+  hintergrund: string;
 }
 
 export type Gebiet = Gegenstand | 'alle';
@@ -32,7 +35,10 @@ export const antwortFuer = (k: Karte, frageId: string): string => k.antworten[fr
 /** Alle Lerneinheiten in Katalogreihenfolge (Katalogfragen ohne Lernkarte fehlen) */
 export const EINHEITEN: Lerneinheit[] = FRAGEN.flatMap((frage) => {
   const karte = KARTEN.find((k) => k.katalog[0] === frage.id) ?? KARTEN.find((k) => k.katalog.includes(frage.id));
-  return karte ? [{ id: frage.id, frage, gegenstand: TEILE[frage.teil].gegenstand, karte, antwort: antwortFuer(karte, frage.id) }] : [];
+  return karte ? [{
+    id: frage.id, frage, gegenstand: TEILE[frage.teil].gegenstand, karte, antwort: antwortFuer(karte, frage.id),
+    wozu: karte.wozuJe[frage.id] ?? karte.wozu, hintergrund: karte.hintergrundJe[frage.id] ?? karte.hintergrund,
+  }] : [];
 });
 
 const einheitNachId = new Map(EINHEITEN.map((e) => [e.id, e]));

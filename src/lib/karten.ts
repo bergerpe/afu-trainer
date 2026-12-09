@@ -25,12 +25,17 @@ export interface Karte {
   antworten: Record<string, string>;
   wozu: string;
   hintergrund: string;
+  /** eigener Text je Katalogfrage: „## Wozu? B14-10“, „## Hintergrund B14-10“ */
+  wozuJe: Record<string, string>;
+  hintergrundJe: Record<string, string>;
   merkhilfe: string;
   /** Auswahlfragen fürs Schnellquiz */
   quiz: QuizFrage[];
   /** offene fachliche Fragen für die Prüfung durch erfahrene Funkamateure – wird in der App nicht angezeigt */
   zuPruefen: string;
 }
+
+const JE: Record<string, string> = { 'Prüfungsantwort': 'frage', 'Wozu?': 'wozu', 'Hintergrund': 'hg' };
 
 const ABSCHNITT: Record<string, keyof Karte> = {
   'Prüfungsantwort': 'antwort',
@@ -95,15 +100,16 @@ export function parseKarte(text: string): Karte {
     kernbegriffe: liste(d.kernbegriffe),
     quelle: String(d.quelle ?? ''),
     status: d.status === 'geprueft' ? 'geprueft' : 'entwurf',
-    antwort: '', antworten: {}, wozu: '', hintergrund: '', merkhilfe: '', zuPruefen: '', quiz: [],
+    antwort: '', antworten: {}, wozu: '', hintergrund: '', wozuJe: {}, hintergrundJe: {}, merkhilfe: '', zuPruefen: '', quiz: [],
   };
   let feld: string | null = null;
   const puffer: Record<string, string[]> = {};
   for (const z of k.rest.split(/\r?\n/)) {
     const h = z.match(/^##\s+(.+?)\s*$/);
     if (h) {
-      const je = h[1].match(/^Prüfungsantwort\s+(\S+)$/);
-      feld = je ? `frage:${je[1]}` : ABSCHNITT[h[1]] ?? null;
+      // Abschnitt für eine bestimmte Katalogfrage: „## Prüfungsantwort B14-10“, „## Wozu? B14-10“, „## Hintergrund B14-10“
+      const je = h[1].match(/^(Prüfungsantwort|Wozu\?|Hintergrund)\s+(\S+)$/);
+      feld = je ? `${JE[je[1]]}:${je[2]}` : ABSCHNITT[h[1]] ?? null;
       if (feld) puffer[feld] = [];
       continue;
     }
@@ -112,6 +118,8 @@ export function parseKarte(text: string): Karte {
   for (const [f, zeilen] of Object.entries(puffer)) {
     const text = zeilen.join('\n').trim();
     if (f.startsWith('frage:')) karte.antworten[f.slice(6)] = text;
+    else if (f.startsWith('wozu:')) karte.wozuJe[f.slice(5)] = text;
+    else if (f.startsWith('hg:')) karte.hintergrundJe[f.slice(3)] = text;
     else if (f === 'quiz') karte.quiz = parseQuiz(text);
     else (karte as unknown as Record<string, string>)[f] = text;
   }

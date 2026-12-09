@@ -24,12 +24,43 @@ Aufgrund der **CEPT-Empfehlung T/R 61-01** (CEPT-Lizenz) und der **ERC/REC (05)0
 sie anwenden, lassen Inhaber dieser Lizenzen **vorübergehend ohne individuelle Gastzulassung** funken – in Österreich
 bis zu **drei Monate ab der Einreise**.
 
-## Wozu?
-Genau deshalb ist Klasse 4 so beliebt: Mit ihr darfst du auch im Ausland funken – Klasse 3 gilt nur in Österreich.
+## Wozu? R-38
+Mit Klasse 4 hast du automatisch eine **CEPT-Novizenlizenz** – und damit eine Art Reisepass für den Amateurfunk in
+vielen Ländern Europas. Hier lernst du, was dahintersteckt.
 
-## Hintergrund
-Nicht jedes Land wendet beide Empfehlungen an: Die Novizenlizenz gilt nur dort, wo ERC/REC (05)06 umgesetzt ist –
-vor der Reise nachsehen. Außerhalb der CEPT gibt es ähnliche Abkommen, etwa die IARP der amerikanischen Staaten.
+## Hintergrund R-38
+Die CEPT-Lizenz ist kein eigenes Dokument, sondern ein **Vermerk** auf der nationalen Bewilligung: Österreich
+bestätigt damit, dass die Klasse 1 der CEPT-Empfehlung **T/R 61-01** entspricht und die Klasse 4 der Empfehlung
+**ERC/REC (05)06** für Novizen.
+
+Die Empfehlung T/R 61-01 gibt es seit den 1980er-Jahren. Die Novizenempfehlung kam 2005 dazu, damit auch
+Einsteigerklassen grenzüberschreitend funken können. Sie gilt aber nur in Ländern, die sie umgesetzt haben – das
+sind weniger als bei der Vollizenz. Vor einer Reise also nachsehen, ob das Zielland dabei ist.
+
+## Wozu? R-39
+Am Relais hörst du **OE/DL1ABC** oder **OE/HB9XYZ**? Das sind Gäste aus Deutschland und der Schweiz, die dank CEPT
+ohne Antrag in Österreich funken dürfen. Hier lernst du, welche Regeln für sie gelten.
+
+## Hintergrund R-39
+Die Regeln stehen in § 3 der Amateurfunkverordnung: mindestens **14 Jahre**, höchstens **drei Monate ab der
+Einreise**, und zwar im Umfang der eigenen Lizenz, aber nach den österreichischen Vorschriften. Ein deutscher
+Funkamateur darf also nicht auf Frequenzen senden, die zwar in Deutschland, aber nicht in Österreich erlaubt sind.
+
+Das vorangestellte **OE/** macht das Land erkennbar, aus dem gefunkt wird. Die Zusätze **/M** und **/P** zeigen wie
+bei Einheimischen den mobilen oder portablen Betrieb. Wer länger bleibt – etwa für ein Studium –, braucht eine
+österreichische Bewilligung.
+
+## Wozu? R-60
+Diese Frage zielt auf die **Rechtsgrundlage**: Nicht „weil es nett ist“, sondern weil Österreich zwei
+CEPT-Empfehlungen anwendet. Das solltest du in der Prüfung beim Namen nennen können.
+
+## Hintergrund R-60
+Eine **Empfehlung** der CEPT ist für sich allein nicht bindend; jedes Land entscheidet, ob es sie übernimmt.
+Österreich hat beide umgesetzt – die Regeln stehen in § 3 der Amateurfunkverordnung.
+
+Die Bezeichnungen wirken kryptisch: **REC** steht für *Recommendation* (Empfehlung), die Zahlen in Klammern bei
+**ERC/REC (05)06** für das Jahr 2005 und die laufende Nummer. Für die Prüfung genügt: **T/R 61-01** ist die
+CEPT-Lizenz, **ERC/REC (05)06** die Novizenlizenz.
 
 ## Merkhilfe
 Gastland **vorne**, eigenes Rufzeichen **dahinter**: I/OE2XYZ – und in Österreich: OE/DL1ABC.

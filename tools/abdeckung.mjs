@@ -10,6 +10,11 @@ const ids = new Set(fragen.map((f) => f.id));
 
 const PFLICHT = ['id', 'katalog', 'gegenstand', 'thema', 'status'];
 const ABSCHNITTE = ['Prüfungsantwort', 'Wozu?', 'Hintergrund'];
+// Abschnitte, die jede Katalogfrage einer Karte mit mehreren Fragen einzeln braucht („## Wozu? B14-10“)
+const JE_FRAGE = ['Prüfungsantwort', 'Wozu?', 'Hintergrund'];
+// Text je Frage für Wozu und Hintergrund, um Doppelungen zu finden: Text → [Frage-IDs]
+const texteJe = { 'Wozu?': new Map(), Hintergrund: new Map() };
+const abschnitt = (text, kopf) => text.split(new RegExp(`^## ${kopf.replace('?', '\\?')}\\s*$`, 'm'))[1]?.split(/^## /m)[0].trim();
 
 function dateien(dir) {
   let out = [];
@@ -56,10 +61,21 @@ for (const datei of karten) {
   else if (d.status) status[d.status]++;
   const zp = text.split(/^## Zu prüfen\s*$/m)[1];
   if (zp) pruefpunkte.push([name, d.id, d.katalog ?? [], zp.split(/^## /m)[0].trim()]);
-  for (const a of ABSCHNITTE) if (!text.includes(`## ${a}`)) fehler.push(`${name}: Abschnitt „## ${a}“ fehlt`);
-  // Mehrere Katalogfragen: jede braucht ihre eigene Antwort („## Prüfungsantwort B14-10“)
-  if ((d.katalog ?? []).length > 1) {
-    for (const k of d.katalog) if (!text.includes(`## Prüfungsantwort ${k}\n`)) fehler.push(`${name}: „## Prüfungsantwort ${k}“ fehlt`);
+  const fids = d.katalog ?? [];
+  if (fids.length > 1) {
+    // Mehrere Katalogfragen: jede braucht eigene Antwort, eigenes Wozu und eigenen Hintergrund („## Wozu? B14-10“)
+    for (const k of fids) for (const a of JE_FRAGE) if (!text.includes(`## ${a} ${k}\n`)) fehler.push(`${name}: „## ${a} ${k}“ fehlt`);
+    for (const a of ['Wozu?', 'Hintergrund']) if (abschnitt(text, a) !== undefined) fehler.push(`${name}: gemeinsamer Abschnitt „## ${a}“ – bitte je Frage („## ${a} ${fids[0]}“ …)`);
+  } else {
+    for (const a of ABSCHNITTE) if (!text.includes(`## ${a}`)) fehler.push(`${name}: Abschnitt „## ${a}“ fehlt`);
+  }
+  for (const a of ['Wozu?', 'Hintergrund']) {
+    for (const k of fids) {
+      const t = (fids.length > 1 ? abschnitt(text, `${a} ${k}`) : abschnitt(text, a)) ?? '';
+      if (!t) continue;
+      const m = texteJe[a];
+      m.set(t, [...(m.get(t) ?? []), k]);
+    }
   }
   // Quiz: mindestens zwei Fragen, je genau eine richtige und mindestens zwei falsche Antworten
   const quiz = text.split(/^## Quiz\s*$/m)[1]?.split(/^## /m)[0] ?? '';
@@ -113,6 +129,16 @@ if (process.argv.includes('--pruefliste')) {
   writeFileSync(join(root, 'docs/pruefliste.md'), zeilen.join('\n'));
   console.log(`\ndocs/pruefliste.md: ${pruefpunkte.length} Karten mit offenen Punkten`);
 }
+// Gleicher Wozu-/Hintergrund-Text bei zwei Fragen, die ein Lernender beide sieht (B3 und B14 sieht nie dieselbe Person)
+const teil = (id) => id.split('-')[0];
+const zusammen = (a, b) => !((teil(a) === 'B3' && teil(b) === 'B14') || (teil(a) === 'B14' && teil(b) === 'B3'));
+for (const [a, m] of Object.entries(texteJe)) {
+  for (const ids of m.values()) {
+    const paar = ids.flatMap((x, i) => ids.slice(i + 1).filter((y) => zusammen(x, y)).map((y) => `${x}/${y}`));
+    if (paar.length) fehler.push(`„${a}“: gleicher Text bei ${paar.join(', ')} – jede Frage braucht ihren eigenen`);
+  }
+}
+
 if (fehler.length) {
   console.error(`\n${fehler.length} Fehler:\n  ` + fehler.join('\n  '));
   process.exit(1);

@@ -24,13 +24,47 @@ Das Fernmeldebüro kann alle **notwendigen Maßnahmen anordnen** und durchsetzen
 **Filter**, **Leistungsreduktion**, **Einschränkung der Betriebszeiten** oder **Außerbetriebnahme** der Anlage.
 Bei schweren oder wiederholten Verstößen drohen **Verwaltungsstrafen** und der **Widerruf der Bewilligung**.
 
-## Wozu?
-Wenn der Funküberwachungsdienst vor der Tür steht, kooperierst du – das ist Pflicht, und meist geht es nur um eine
-Störungsklärung.
+## Wozu? R-13
+Du betreibst eine Funkanlage in einem Spektrum, das sich viele teilen – Flugfunk, Polizei, Mobilfunk. Damit das
+funktioniert, wacht eine Behörde darüber, dass sich alle an die Regeln halten. Das betrifft auch dich, sobald du
+sendest.
 
-## Hintergrund
-Der Funküberwachungsdienst ortet Störungen mit Peilfahrzeugen. Viele Einsätze betreffen gar nicht Funkamateure,
-sondern defekte Geräte; oft sind Funkamateure dabei hilfreiche Partner bei der Suche.
+## Hintergrund R-13
+Fernmeldebehörden sind in Österreich das **Bundesministerium** als oberste Behörde und die **Fernmeldebüros** mit
+Sitz in Wien, Graz, Linz und Innsbruck. Die Fernmeldebüros erteilen
+die Amateurfunkbewilligungen, nehmen die Prüfungen ab – und betreiben den **Funküberwachungsdienst**.
+
+Die Aufsicht umfasst ausdrücklich alle „Telekommunikationsanlagen“: Funkanlagen, Netze und Endgeräte. Rechtsgrundlage
+ist der 15. Abschnitt des TKG 2021 (§§ 175 bis 177). Bei Gefahr dürfen die Behörden sogar Durchsuchungen anordnen,
+wenn ein unbefugter Sender Personen gefährdet – das betrifft aber Schwarzsender, nicht ordentlich bewilligte Stationen.
+
+## Wozu? R-14
+Es klingelt, und jemand vom Fernmeldebüro steht vor der Tür: Dann weißt du, was zu tun ist – **Ausweis zeigen lassen,
+hereinbitten, Fragen beantworten, Urkunde zeigen**. Meist geht es um die Klärung einer Störung, nicht um eine Strafe.
+
+## Hintergrund R-14
+Die Pflichten stehen in § 175 Abs. 4 und 5 TKG 2021: Betreten gestatten, Auskünfte geben, Bewilligungsurkunde
+vorweisen und die Anlage auf Verlangen **auf eigene Kosten** zur Prüfung bereitstellen. Wer den Zutritt verweigert,
+begeht eine Verwaltungsübertretung.
+
+In der Praxis kommt so ein Besuch selten vor. Häufiger ist der umgekehrte Fall: Ein Funkamateur meldet selbst eine
+Störung – etwa durch eine defekte Photovoltaik-Anlage oder ein billiges Netzteil in der Nachbarschaft –, und der
+Funküberwachungsdienst rückt mit Messfahrzeug und Peilantenne aus, um die Quelle zu finden.
+
+## Wozu? R-16
+Wenn dein Sender trotz aller Sorgfalt den Fernseher des Nachbarn oder einen anderen Funkdienst stört, kann das
+Fernmeldebüro **Auflagen** machen. Wer das weiß, sucht die Ursache lieber selbst und rechtzeitig.
+
+## Hintergrund R-16
+Grundlage ist § 177 TKG 2021: Das Fernmeldebüro ordnet die Maßnahmen an, die zum Schutz der gestörten Anlage nötig
+und **am zweckmäßigsten** sind – also mit möglichst geringen Kosten. Oft genügt ein **Filter** (Tiefpass am Sender,
+Mantelwellensperre am Kabel) oder etwas weniger Leistung.
+
+Nicht jede Störung ist die Schuld des Funkamateurs: Häufig sind die gestörten Geräte selbst zu empfindlich, etwa
+schlecht geschirmte Lautsprecher oder Kabel. Ein Amateurfunksender, der die Vorschriften einhält, darf aber andere
+Funkdienste **nicht** stören. Das gilt besonders dort, wo Funkamateure nur **sekundär** zugelassen sind: Dort muss
+man jede Störung eines primären Dienstes beseitigen.
+
 ## Quiz
 - Ein Organ des Fernmeldebüros weist sich aus und will deine Station prüfen. Was gilt?
   - [x] Du musst Zutritt gewähren, Auskunft geben und die Bewilligungsurkunde vorweisen.

@@ -4,7 +4,7 @@ import { parseKarte, type Karte } from './karten';
 
 const karte = (id: string, katalog: string[], gegenstand: Karte['gegenstand'] = 'technik'): Karte => ({
   id, katalog, gegenstand, thema: 't', kernbegriffe: [], quelle: '', status: 'entwurf',
-  antwort: 'a', antworten: {}, quiz: [], wozu: 'w', hintergrund: 'h', merkhilfe: '', zuPruefen: '',
+  antwort: 'a', antworten: {}, quiz: [], wozu: 'w', hintergrund: 'h', wozuJe: {}, hintergrundJe: {}, merkhilfe: '', zuPruefen: '',
 });
 
 describe('Karteikasten', () => {
@@ -85,8 +85,12 @@ Nur für **B14-59**.
 
 ## Wozu?
 Darum.
+## Wozu? B14-59
+Darum für B14-59.
 ## Hintergrund
 Mehr.
+## Hintergrund B14-59
+Mehr zu B14-59.
 
 ## Quiz
 - Wie groß ist die Ablage auf 2 m?
@@ -106,6 +110,9 @@ Mehr.
     expect(k.antwort).toBe('Antwort **fett**.');
     expect(k.antworten).toEqual({ 'B14-59': 'Nur für **B14-59**.' });
     expect(k.wozu).toBe('Darum.');
+    expect(k.wozuJe).toEqual({ 'B14-59': 'Darum für B14-59.' });
+    expect(k.hintergrund).toBe('Mehr.');
+    expect(k.hintergrundJe).toEqual({ 'B14-59': 'Mehr zu B14-59.' });
     expect(k.merkhilfe).toBe('');
     expect(k.quiz).toEqual([
       { frage: 'Wie groß ist die Ablage auf 2 m?', richtig: '600 kHz', falsch: ['1,6 MHz', '7,6 MHz'], erklaerung: 'Eingabe 600 kHz unter der Ausgabe.' },
