@@ -14,6 +14,7 @@
   import { runde, tag, zaehle, type Bewertung } from '../lernen';
   import { fortschritt, neueQsl } from '../fortschritt.svelte';
   import { settings } from '../settings.svelte';
+  import { rueckmeldung } from '../rueckmeldung.svelte';
 
   /** Höchstens so viele neue Fragen je Runde */
   const NEU_JE_RUNDE = 10;
@@ -36,6 +37,9 @@
   const z = $derived(zaehle(einheiten, fortschritt.stand, heute));
   const geplant = $derived(runde(einheiten, fortschritt.stand, heute, NEU_JE_RUNDE));
   const katalogAnzahl = $derived(fragenFuer(settings.ziel).length);
+  // Katalogreihenfolge zum Blättern durch die Lernkarten (fachliche Durchsicht)
+  const katalogFolge = $derived(fragenFuer(settings.ziel).filter((f) => einheit(f.id)));
+  const position = $derived(gezeigt ? katalogFolge.findIndex((f) => f.id === gezeigt!.id) : -1);
   const heuteGelernt = $derived(fortschritt.verlauf[heute] ?? 0);
   const tage = $derived(serie(fortschritt.verlauf, heute));
 
@@ -53,20 +57,41 @@
 
   function zeigeKarte(id: string) {
     gezeigt = einheit(id) ?? null;
-    aufgedeckt = false;
+    // im Durchsicht-Modus gleich mit Antwort, sonst erst selbst antworten
+    aufgedeckt = rueckmeldung.aktiv;
     modus = 'karte';
     window.scrollTo({ top: 0 });
+  }
+
+  /** vorherige (-1) oder nächste (+1) Katalogfrage */
+  function blaettern(schritt: number) {
+    const f = katalogFolge[position + schritt];
+    if (f) zeigeKarte(f.id);
+  }
+
+  function taste(e: KeyboardEvent) {
+    if (modus !== 'karte' || e.altKey || e.ctrlKey || e.metaKey) return;
+    const ziel = e.target as HTMLElement | null;
+    if (ziel?.closest('input, textarea, select, [contenteditable]')) return;
+    if (e.key === 'ArrowRight') { e.preventDefault(); blaettern(1); }
+    else if (e.key === 'ArrowLeft') { e.preventDefault(); blaettern(-1); }
+    else if ((e.key === ' ' || e.key === 'Enter') && !aufgedeckt && ziel === document.body) { e.preventDefault(); aufgedeckt = true; }
   }
 
   /** zurück zum Katalog, an die zuletzt geöffnete Frage */
   async function zurueckZumKatalog() {
     const id = gezeigt?.id;
+    // den Katalogteil der zuletzt gezeigten Frage aufklappen (beim Blättern kann es ein anderer sein)
+    const teil = katalogFolge[position]?.teil;
+    if (teil && !katalogOffen.includes(teil)) katalogOffen = [...katalogOffen, teil];
     modus = 'start';
     await tick();
     const el = id && document.getElementById(`katalog-${id}`);
     if (el) { el.scrollIntoView({ block: 'center' }); el.focus({ preventScroll: true }); }
   }
 </script>
+
+<svelte:window onkeydown={taste} />
 
 {#if modus === 'runde'}
   <Lernrunde einheiten={aktuelle} fertig={rundeFertig} />
@@ -76,6 +101,13 @@
     <Lernkarte einheit={gezeigt} {aufgedeckt} />
     {#if !aufgedeckt}
       <button class="primary breit" onclick={() => (aufgedeckt = true)}>Antwort aufdecken</button>
+    {/if}
+    {#if position >= 0}
+      <nav class="blaettern" aria-label="Im Fragenkatalog blättern">
+        <button onclick={() => blaettern(-1)} disabled={position === 0}>‹ Vorige</button>
+        <span class="pos">{position + 1} / {katalogFolge.length}</span>
+        <button onclick={() => blaettern(1)} disabled={position === katalogFolge.length - 1}>Nächste ›</button>
+      </nav>
     {/if}
   </div>
 {:else if modus === 'spiel' && spiel}
@@ -157,6 +189,12 @@
   legend { margin-bottom: 0.4rem; }
   .einzeln { display: grid; gap: 0.8rem; }
   .zurueck { justify-self: start; border: 0; background: none; color: var(--accent); padding: 0.4rem 0; font-weight: 600; }
+  .blaettern { display: grid; grid-template-columns: 1fr auto 1fr; gap: 0.5rem; align-items: center; }
+  .blaettern button:first-child { justify-self: start; }
+  .blaettern button:last-child { justify-self: end; }
+  .blaettern button { white-space: nowrap; padding: 0.45em 0.8em; min-width: 7.5em; }
+  @media (max-width: 360px) { .blaettern button { min-width: 0; font-size: 0.9rem; padding: 0.45em 0.6em; } }
+  .pos { font-family: var(--mono); font-size: 0.8rem; color: var(--muted); white-space: nowrap; }
   .neu { margin: 0.8rem 0 0.5rem; }
   .tag { display: flex; gap: 1rem; align-items: center; margin-bottom: 0.6rem; }
   .tag h2 { margin-bottom: 0.2rem; }

@@ -1,7 +1,9 @@
 <script lang="ts">
   // Eine Katalogfrage: Frage → (selbst antworten) → Prüfungsantwort aufdecken → Wozu? / Hintergrund / Merkhilfe aufklappen
   import { md, type Lerneinheit } from '../inhalt';
-  import { GEGENSTAENDE, KONTAKT } from '../katalog';
+  import { GEGENSTAENDE } from '../katalog';
+  import { rueckmeldung } from '../rueckmeldung.svelte';
+  import Rueckmeldung from './Rueckmeldung.svelte';
 
   let { einheit, aufgedeckt }: { einheit: Lerneinheit; aufgedeckt: boolean } = $props();
   const karte = $derived(einheit.karte);
@@ -9,10 +11,6 @@
   const BILD = /^::bild .*$/gm;
   const antwortText = $derived(einheit.antwort.replace(BILD, '').replace(/\n{3,}/g, '\n\n').trim());
   const antwortBilder = $derived((einheit.antwort.match(BILD) ?? []).join('\n\n'));
-  const meldeLink = $derived(
-    `mailto:${KONTAKT}?subject=${encodeURIComponent(`AFU-Trainer: Frage ${einheit.id} (Karte ${karte.id})`)}`
-    + `&body=${encodeURIComponent('Was ist falsch oder unklar?\n\n')}`,
-  );
 </script>
 
 <article class="card karte">
@@ -44,9 +42,10 @@
     {#if karte.merkhilfe}
       <p class="note merk"><strong>Merkhilfe:</strong> {@html md(karte.merkhilfe).replace(/^<p>|<\/p>\s*$/g, '')}</p>
     {/if}
-    <p class="hint quelle">
-      {#if karte.quelle}Quelle: {karte.quelle} · {/if}<a href={meldeLink}>Fehler oder Anmerkung melden</a>
-    </p>
+    {#if karte.quelle}<p class="hint quelle">Quelle: {karte.quelle}</p>{/if}
+    {#if rueckmeldung.aktiv}
+      {#key einheit.id}<Rueckmeldung frage={einheit.id} karte={karte.id} />{/key}
+    {/if}
   {/if}
 </article>
 
