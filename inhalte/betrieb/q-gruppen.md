@@ -9,18 +9,15 @@ status: entwurf
 ---
 ## Prüfungsantwort B3-27
 **Q-Gruppen** sind international festgelegte **Abkürzungen aus drei Buchstaben**, die mit **Q** beginnen. Ohne
-Fragezeichen sind sie eine **Aussage**, mit **Fragezeichen** die entsprechende **Frage** (QRL? = „Ist die Frequenz
-belegt?“). Sie sind **sprachunabhängig** und kurz – entstanden für die Telegrafie, im Amateurfunk aber auch **im
-Sprechfunk** gebräuchlich, z. B. **QSO, QSY, QRL, QRM, QRB, QSB, QRT, QSL**.
-
+Fragezeichen sind sie eine **Aussage**, mit **Fragezeichen** die entsprechende **Frage**. Sie sind **sprachunabhängig**
+und kurz – entstanden für die Telegrafie, im Amateurfunk aber auch **im Sprechfunk** gebräuchlich:
+- **QSO**: Funkverbindung („Danke für das QSO“)
+- **QSY**: Frequenzwechsel („wir gehen QSY auf 145,500“)
+- **QRL**: die Frequenz ist belegt / ich bin beschäftigt – als Frage **QRL?** = „Ist die Frequenz frei?“
 ## Prüfungsantwort B3-28
-- **QSO**: Funkverbindung
-- **QSY**: Frequenzwechsel („wir gehen QSY auf …“)
-- **QRL**: die Frequenz ist belegt / ich bin beschäftigt (QRL? = ist die Frequenz frei?)
-- **QRM**: Störung durch andere Sender oder Geräte
-- **QRB**: Entfernung zwischen den Stationen
-- **QSB**: Schwund (Fading) – die Signalstärke schwankt
-
+- **QRM**: Störung durch **andere Sender oder Geräte** (von Menschen gemacht)
+- **QRB**: **Entfernung** zwischen den beiden Stationen („QRB etwa 80 km“)
+- **QSB**: **Schwund** (Fading) – die Signalstärke schwankt
 ## Prüfungsantwort B3-29
 - **QRT**: Sendebetrieb einstellen – im Amateurfunk „ich stelle den Funkbetrieb ein“.
 - **QSL**: Empfangsbestätigung – „verstanden“; auch die **QSL-Karte**, mit der man eine Verbindung schriftlich
@@ -59,9 +56,8 @@ In der Prüfung werden einige davon gefragt.
 (Das Gegenteil, Leistung erhöhen, ist **QRO**.)
 
 ## Wozu? B3-27
-Q-Gruppen sparen Zeit und funktionieren mit jeder Gegenstation, egal welche Sprache sie spricht. Auch am 2-m-Relais
-wirst du „QSY“, „QTH“ und „QRT“ ständig hören.
-
+Q-Gruppen sparen Zeit und funktionieren mit jeder Gegenstation, egal welche Sprache sie spricht. **QSO**, **QSY**
+und **QRL** hörst du am Relais und auf 2 m in fast jeder Verbindung.
 ## Hintergrund B3-27
 Der **Q-Schlüssel** stammt aus der Zeit der Funktelegrafie um **1912** und ist in der VO Funk der ITU festgelegt.
 Damals funkten Schiffe aus aller Welt miteinander. Die Funker sprachen verschiedene Sprachen, mussten sich aber
@@ -72,16 +68,15 @@ Die Bereiche **QAA–QNZ** gehören dem Flugfunk, **QOA–QQZ** dem Seefunk; die
 als Jargon durchgesetzt.
 
 ## Wozu? B3-28
-Diese sechs Q-Gruppen kommen in fast **jeder Verbindung** vor: Man fragt nach der Frequenz (QRL), wechselt sie (QSY),
-klagt über Störungen (QRM, QSB) und vergleicht die Entfernung (QRB).
-
+Mit **QRM**, **QRB** und **QSB** beschreibst du die Verbindung selbst: Wie weit seid ihr auseinander, und warum ist
+das Signal gerade schlecht – Störung oder Schwund?
 ## Hintergrund B3-28
-Die Gruppen kommen paarweise vor: **QRM** ist die Störung durch Menschen (andere Sender, Geräte), **QRN** die
-natürliche Störung (Gewitter, atmosphärisches Rauschen). **QSB** ist der Schwund, also das Schwanken der Feldstärke.
+**QRM** ist die Störung durch Menschen (andere Sender, Geräte), **QRN** dagegen die natürliche Störung (Gewitter,
+atmosphärisches Rauschen). **QSB** ist der Schwund: Das Signal wird im Takt von Sekunden lauter und leiser. Der
+Unterschied hilft der Gegenstation: Gegen QRM hilft vielleicht ein Frequenzwechsel, gegen QSB nur Geduld.
 
-**QRB** gibt man meist in Kilometern an. Moderne Logprogramme berechnen es aus den Locatoren der beiden Stationen. Mit
-**QSY** verabredet man einen Frequenzwechsel, z. B. vom Relais auf eine Direktfrequenz, damit das Relais frei wird.
-
+**QRB** gibt man meist in Kilometern an. Moderne Logprogramme berechnen es aus den Locatoren der beiden Stationen. Auf
+2 m ist ein QRB über 100 km ohne Relais schon eine schöne Verbindung.
 ## Wozu? B3-29
 Mit **QRT** verabschiedest du dich von der Frequenz. **QSL** hörst du doppelt: als „verstanden“ und als die
 **QSL-Karte**, die viele Funkamateure nach einer Verbindung austauschen.

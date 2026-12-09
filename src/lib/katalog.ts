@@ -3,14 +3,15 @@
 
 export type Gegenstand = 'recht' | 'betrieb' | 'technik';
 
-/** Teile des Katalogs. Kürzel bilden später die Fragen-Kennung, z. B. „B3-15“. */
+/** Teile des Katalogs. Kürzel bilden die interne Fragen-Kennung, z. B. „B3-15“ (Speicher, Lernkarten).
+ *  Angezeigt wird die Nummerierung des Katalogs: Abschnitt und laufende Nummer, z. B. „2.2 / 15“. */
 export type Teil = 'R' | 'B14' | 'B3' | 'T34';
 
-export const TEILE: Record<Teil, { gegenstand: Gegenstand; titel: string; fragen: number }> = {
-  R: { gegenstand: 'recht', titel: 'Rechtliche Bestimmungen (alle Klassen)', fragen: 61 },
-  B14: { gegenstand: 'betrieb', titel: 'Betrieb und Fertigkeiten – Klasse 1 und 4', fragen: 74 },
-  B3: { gegenstand: 'betrieb', titel: 'Betrieb und Fertigkeiten – Klasse 3', fragen: 38 },
-  T34: { gegenstand: 'technik', titel: 'Technische Grundlagen – Klasse 3 und 4', fragen: 56 },
+export const TEILE: Record<Teil, { gegenstand: Gegenstand; abschnitt: string; titel: string; fragen: number }> = {
+  R: { gegenstand: 'recht', abschnitt: '1', titel: 'Rechtliche Bestimmungen (alle Klassen)', fragen: 61 },
+  B14: { gegenstand: 'betrieb', abschnitt: '2.1', titel: 'Betrieb und Fertigkeiten – Klasse 1 und 4', fragen: 74 },
+  B3: { gegenstand: 'betrieb', abschnitt: '2.2', titel: 'Betrieb und Fertigkeiten – Klasse 3', fragen: 38 },
+  T34: { gegenstand: 'technik', abschnitt: '3.2', titel: 'Technische Grundlagen – Klasse 3 und 4', fragen: 56 },
 };
 
 export const GEGENSTAENDE: Record<Gegenstand, string> = {

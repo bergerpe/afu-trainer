@@ -8,6 +8,10 @@
 import { readFileSync } from 'node:fs';
 import { basename } from 'node:path';
 
+// Katalognummer wie im Fragenkatalog (Abschnitt / Nummer) zur internen Kennung
+const ABSCHNITT = { R: '1', B14: '2.1', B3: '2.2', T34: '3.2' };
+const katalogNr = (id) => { const m = /^(R|B14|B3|T34)-(\d+)$/.exec(id); return m ? `${ABSCHNITT[m[1]]} / ${m[2]}` : id; };
+
 const TITEL = {
   passt: 'passt so', 'zu-detailliert': 'zu detailliert', 'zu-einfach': 'zu einfach', fehler: 'fachlich falsch', unklar: 'unklar',
 };
@@ -57,7 +61,7 @@ out.push('', Object.entries(TITEL).map(([m, t]) => `${t}: ${zaehl[m] ?? 0}`).joi
 for (const id of ids) {
   const eintraege = [...je.get(id).entries()];
   const nurPasst = eintraege.every(([, e]) => e.marken.length === 1 && e.marken[0] === 'passt' && !e.kommentar?.trim());
-  out.push(`## ${id}${nurPasst ? ' ✓' : ''} – ${texte.get(id)}`, '');
+  out.push(`## ${katalogNr(id)} (${id})${nurPasst ? ' ✓' : ''} – ${texte.get(id)}`, '');
   for (const [wer, e] of eintraege) {
     const marken = e.marken.map((m) => TITEL[m] ?? m).join(', ') || '–';
     out.push(`- **${wer}** (Karte \`${e.karte}\`): ${marken}`);

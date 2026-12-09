@@ -1,6 +1,7 @@
 <script lang="ts">
   // Eine Katalogfrage: Frage → (selbst antworten) → Prüfungsantwort aufdecken → Wozu? / Hintergrund / Merkhilfe aufklappen
   import { md, type Lerneinheit } from '../inhalt';
+  import { katalogNr } from '../fragen';
   import { GEGENSTAENDE } from '../katalog';
   import { rueckmeldung } from '../rueckmeldung.svelte';
   import Rueckmeldung from './Rueckmeldung.svelte';
@@ -16,7 +17,7 @@
 <article class="card karte">
   <div class="kopf label">
     <span>{GEGENSTAENDE[einheit.gegenstand]}</span>
-    <span>{einheit.id}{#if karte.status === 'entwurf'} · <span class="entwurf" title="Noch nicht fachlich geprüft">Entwurf</span>{/if}</span>
+    <span>Katalog {katalogNr(einheit.id)}{#if karte.status === 'entwurf'} · <span class="entwurf" title="Noch nicht fachlich geprüft">Entwurf</span>{/if}</span>
   </div>
   <h2 class="frage">{einheit.frage.frage}</h2>
   {#if einheit.frage.liste}

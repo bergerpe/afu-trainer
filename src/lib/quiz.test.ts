@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { ABKUERZUNGEN, abkuerzungsSpiel, bandFuer, BAENDER_KL4, bandSpiel, buchstabieren, buchstabierSpiel, dezibelSpiel, kartenQuiz, landeskennerSpiel, type Generator } from './quiz';
+import { ABKUERZUNGEN, abkuerzungsSpiel, bandFuer, BAENDER_KL4, bandSpiel, buchstabieren, buchstabierSpiel, zufallsLocator, dezibelSpiel, kartenQuiz, landeskennerSpiel, type Generator } from './quiz';
 import { einheitenFuer } from './inhalt';
 import { seeded } from './zufall';
 
@@ -54,6 +54,10 @@ describe('Aufgabengeneratoren', () => {
   });
   it('Buchstabieren und Abkürzungen', () => {
     expect(buchstabieren('OE2PDR')).toBe('Oscar Echo Zwo Papa Delta Romeo');
+    expect(buchstabieren('JN67mt')).toBe('Juliett November Sechs Sieben Mike Tango');
+    expect(buchstabieren('Mödling')).toBe('Mike Oscar Echo Delta Lima India November Golf');
+    for (let i = 0; i < 200; i++) expect(zufallsLocator(Math.random)).toMatch(/^(JN|JO|IN|KN)\d\d[A-X]{2}$/);
+    expect(buchstabieren('Gmünd')).toBe('Golf Mike Uniform Echo November Delta');
     expect(ABKUERZUNGEN.find((a) => a.kuerzel === 'QSY')?.bedeutung).toMatch(/Frequenz/);
     expect(ABKUERZUNGEN.length).toBeGreaterThan(30);
   });

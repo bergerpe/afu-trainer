@@ -4,6 +4,7 @@
   import Lernrunde from './Lernrunde.svelte';
   import Termin from './Termin.svelte';
   import { einheitenFuer } from '../inhalt';
+  import { katalogNr } from '../fragen';
   import { GEGENSTAENDE, gegenstaendeFuer, KURZ, ZIELE } from '../katalog';
   import { bewerte, tag, type Bewertung } from '../lernen';
   import { auswerten, einschaetzung, FRAGEN_JE_GEGENSTAND, ziehePruefung, type PruefBewertung, type PruefFrage } from '../pruefung';
@@ -112,7 +113,7 @@
           <h3>Noch einmal ansehen</h3>
           <ul class="liste">
             {#each fragen as f, n (f.frage.id)}
-              {#if bewertungen[n] !== 'richtig'}<li><span class="id">{f.frage.id}</span> {f.frage.frage}</li>{/if}
+              {#if bewertungen[n] !== 'richtig'}<li><span class="id">{katalogNr(f.frage.id)}</span> {f.frage.frage}</li>{/if}
             {/each}
           </ul>
           <button class="primary breit" onclick={() => { modus = 'wiederholen'; window.scrollTo({ top: 0 }); }}>

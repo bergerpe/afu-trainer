@@ -52,30 +52,69 @@ export const ZIFFERN = ['Null', 'Eins', 'Zwo', 'Drei', 'Vier', 'Fünf', 'Sechs',
 /** Häufige Falschschreibungen – gute Ablenker */
 const FALSCH_GESCHRIEBEN: Record<string, string> = { A: 'Alpha', J: 'Juliet', X: 'Xray', W: 'Whisky', O: 'Oskar' };
 
+/** Umlaute werden aufgelöst buchstabiert (Ä = Alfa Echo), ß als zwei S */
+const UMLAUT: Record<string, string> = { ä: 'AE', ö: 'OE', ü: 'UE', ß: 'SS' };
+
 export function buchstabieren(t: string): string {
-  return [...t.toUpperCase()].map((c) => (/\d/.test(c) ? ZIFFERN[+c] : ALPHABET[c] ?? c)).join(' ');
+  return [...t.replace(/[äöüß]/gi, (c) => UMLAUT[c.toLowerCase()]).toUpperCase()]
+    .map((c) => (/\d/.test(c) ? ZIFFERN[+c] : ALPHABET[c] ?? c)).join(' ');
+}
+
+/** Kurze Ortsnamen aus Österreich und der Nachbarschaft – auch mit Umlauten */
+export const ORTE = [
+  'Wien', 'Graz', 'Linz', 'Salzburg', 'Innsbruck', 'Klagenfurt', 'Villach', 'Bregenz', 'Krems', 'Steyr', 'Wels',
+  'Lienz', 'Hallein', 'Leoben', 'Melk', 'Bludenz', 'Zwettl', 'Gmünd', 'Mödling', 'Bruck', 'Kufstein', 'Imst',
+  'Tulln', 'Baden', 'Passau', 'Bozen', 'Brünn', 'Zürich', 'Laibach', 'Triest',
+];
+
+/** Zufälliger Maidenhead-Locator in Mitteleuropa (Großfeld JN, JO, IN oder KN), z. B. „JN67MT“ */
+export function zufallsLocator(rng: Rng): string {
+  const gross = waehle(['JN', 'JN', 'JN', 'JO', 'IN', 'KN'], rng);
+  const ziffer = () => String(Math.floor(rng() * 10));
+  const klein = () => String.fromCharCode(65 + Math.floor(rng() * 24)); // A–X
+  return gross + ziffer() + ziffer() + klein() + klein();
+}
+
+/** Ablenker: dieselbe Buchstabierung, aber an einer Buchstabenstelle ein falsches oder falsch geschriebenes Wort */
+function falscheVarianten(richtig: string, rng: Rng): string[] {
+  const w = richtig.split(' ');
+  const stellen = w.map((x, i) => (Object.values(ALPHABET).includes(x) ? i : -1)).filter((i) => i >= 0);
+  const buchstaben = Object.keys(ALPHABET);
+  return Array.from({ length: 8 }, () => {
+    const pos = waehle(stellen, rng);
+    const c = buchstaben.find((b) => ALPHABET[b] === w[pos])!;
+    const ersatz = FALSCH_GESCHRIEBEN[c] && rng() < 0.5 ? FALSCH_GESCHRIEBEN[c] : ALPHABET[waehle(buchstaben.filter((x) => x !== c), rng)];
+    const v = [...w];
+    v[pos] = ersatz;
+    return v.join(' ');
+  });
 }
 
 export const buchstabierSpiel: Generator = (rng) => {
   const buchstaben = Object.keys(ALPHABET);
-  if (rng() < 0.5) {
+  const r = rng();
+  if (r < 0.25) {
     const b = waehle(buchstaben, rng);
     const falsch = mische(buchstaben.filter((x) => x !== b), rng).map((x) => ALPHABET[x]);
     if (FALSCH_GESCHRIEBEN[b]) falsch.unshift(FALSCH_GESCHRIEBEN[b]);
     return aufgabe('Wie wird dieser Buchstabe gesprochen?', b, ALPHABET[b], falsch, rng);
   }
-  // Ein erfundenes Rufzeichen, eine falsche Variante ändert genau ein Wort
-  const ruf = `OE${Math.floor(rng() * 9) + 1}${Array.from({ length: 3 }, () => waehle(buchstaben, rng)).join('')}`;
-  const richtig = buchstabieren(ruf);
-  const falsch = Array.from({ length: 8 }, () => {
-    const pos = 3 + Math.floor(rng() * 3);
-    const c = ruf[pos];
-    const ersatz = FALSCH_GESCHRIEBEN[c] && rng() < 0.5 ? FALSCH_GESCHRIEBEN[c] : ALPHABET[waehle(buchstaben.filter((x) => x !== c), rng)];
-    const w = richtig.split(' ');
-    w[pos] = ersatz;
-    return w.join(' ');
-  });
-  return aufgabe('Wie buchstabierst du dieses Rufzeichen?', ruf, richtig, falsch, rng);
+  if (r < 0.5) {
+    // Ein erfundenes Rufzeichen
+    const ruf = `OE${Math.floor(rng() * 9) + 1}${Array.from({ length: 3 }, () => waehle(buchstaben, rng)).join('')}`;
+    const richtig = buchstabieren(ruf);
+    return aufgabe('Wie buchstabierst du dieses Rufzeichen?', ruf, richtig, falscheVarianten(richtig, rng), rng);
+  }
+  if (r < 0.75) {
+    const loc = zufallsLocator(rng);
+    const richtig = buchstabieren(loc);
+    return aufgabe('Wie buchstabierst du diesen Locator?', loc, richtig, falscheVarianten(richtig, rng), rng,
+      'Locator werden wie Rufzeichen Zeichen für Zeichen buchstabiert, Ziffern auf Deutsch („Zwo“).');
+  }
+  const ort = waehle(ORTE, rng);
+  const richtig = buchstabieren(ort);
+  return aufgabe('Wie buchstabierst du diesen Ortsnamen?', ort, richtig, falscheVarianten(richtig, rng), rng,
+    /[äöü]/i.test(ort) ? 'Umlaute werden aufgelöst: Ä = Alfa Echo, Ö = Oscar Echo, Ü = Uniform Echo.' : undefined);
 };
 
 // ---------- Q-Gruppen und Abkürzungen ----------

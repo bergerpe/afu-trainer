@@ -172,12 +172,12 @@ figure.abb { margin: 0.8rem 0 1rem; overflow-x: auto; }
 /* Raster-Elemente dürfen schmaler werden als ihr Inhalt (sonst schiebt eine Abbildung die Seite breiter) */
 .card { min-width: 0; }
 /* nie schmaler als die Zeichenbreite: sonst würde die Schrift kleiner als der Fließtext */
-figure.abb svg { display: block; width: 100%; min-width: 300px; height: auto; max-width: 420px; font-family: var(--mono); }
-figure.abb figcaption { font-size: 0.85em; color: var(--muted); margin-top: 0.4rem; }
+figure.abb svg { display: block; width: 100%; min-width: 300px; height: auto; max-width: 420px; margin-inline: auto; font-family: var(--mono); }
+figure.abb figcaption { font-size: 0.85em; color: var(--muted); margin: 0.4rem auto 0; max-width: 420px; text-align: center; }
 /* Fotos in Lernkarten (inhalte/fotos/*.webp) mit Urheber- und Lizenzangabe */
 figure.foto { margin: 0.8rem 0 1rem; }
-figure.foto img { display: block; max-width: min(100%, 480px); max-height: 340px; width: auto; height: auto; border-radius: 6px; border: 1px solid var(--border); }
-figure.foto figcaption { font-size: 0.85em; color: var(--muted); margin-top: 0.4rem; max-width: 480px; }
+figure.foto img { display: block; margin-inline: auto; max-width: min(100%, 480px); max-height: 340px; width: auto; height: auto; border-radius: 6px; border: 1px solid var(--border); }
+figure.foto figcaption { font-size: 0.85em; color: var(--muted); margin: 0.4rem auto 0; max-width: 480px; text-align: center; }
 figure.foto .nachweis { display: block; font-size: 0.85em; margin-top: 0.15rem; }
 figure.foto .nachweis a { color: inherit; }
 .abb .linie { stroke: var(--text); fill: none; stroke-width: 1.5; }

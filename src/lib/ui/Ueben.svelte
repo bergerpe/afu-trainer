@@ -16,7 +16,7 @@
   const spiele = $derived([
     { id: 'quiz', titel: 'Schnellquiz', text: gebiet === 'alle' ? 'Kurze Wissensfragen zum ganzen Prüfungsstoff' : `Kurze Wissensfragen zu ${KURZ[gebiet]}`,
       generator: kartenQuiz(einheiten), leer: !quizFragen },
-    { id: 'buchstabieren', titel: 'Buchstabieren', text: 'Alfa, Bravo, Charlie … und Rufzeichen', generator: buchstabierSpiel },
+    { id: 'buchstabieren', titel: 'Buchstabieren', text: 'Buchstaben, Rufzeichen, Locator und Ortsnamen', generator: buchstabierSpiel },
     { id: 'abkuerzungen', titel: 'Q-Gruppen und Abkürzungen', text: 'QSY, QTH, 73 …', generator: abkuerzungsSpiel },
     { id: 'landeskenner', titel: 'Landeskenner', text: 'DL, HB9, OK … woher kommt die Station?', generator: landeskennerSpiel },
     { id: `baender-${settings.ziel === '3' ? '3' : '4'}`, titel: 'Bandgrenzen', text: `Darfst du hier mit Klasse ${settings.ziel === '3' ? '3' : '4'} senden?`, generator: bandSpiel(settings.ziel) },
