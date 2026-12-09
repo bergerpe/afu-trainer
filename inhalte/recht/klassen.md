@@ -29,13 +29,33 @@ mit **allen Sendearten** im Rahmen der Bandbreiten, **höchstens 100 W Spitzenle
 **kommerziell gefertigten, unveränderten** Sendern. Als **CEPT-Novizenlizenz** gilt sie auch in den Ländern, die
 diese Empfehlung anwenden.
 
-## Wozu?
-Die Tabelle zeigt, warum Klasse 4 für die meisten die beste Wahl ist: Kurzwelle plus Ausland bei fast gleichem Aufwand
-wie Klasse 3.
+## Wozu? R-41
+Die Wahl der Klasse entscheidet, **was du später darfst**: nur UKW in Österreich oder auch Kurzwelle und Ausland. Und
+sie entscheidet, welche Prüfung du ablegst.
 
-## Hintergrund
-Die Klasse 4 orientiert sich am ERC Report 32 der CEPT (Novizenlizenz), Klasse 1 an T/R 61-02 (HAREC). Von 3 oder 4
-kommt man mit einer **Ergänzungsprüfung** in die höhere Klasse.
+## Hintergrund R-41
+Die Klassen bauen aufeinander auf: **Klasse 3** ist der Einstieg für den Funk in der Region, **Klasse 4** öffnet
+zusätzlich vier Kurzwellenbänder und das Ausland, **Klasse 1** ist die Vollizenz. Die frühere Klasse 2 gibt es nicht
+mehr.
+
+Der wichtigste Unterschied zu Klasse 1 ist der **Selbstbau**: Mit Klasse 3 und 4 darfst du nur **gekaufte,
+unveränderte** Sender verwenden. Das Wissen, um selbst gebaute Sender sicher und vorschriftsgemäß zu betreiben, wird
+erst in der Prüfung für Klasse 1 verlangt. Mit einer **Ergänzungsprüfung** kommst du später in eine höhere Klasse,
+ohne alles neu zu machen.
+
+## Wozu? R-59
+Das ist vermutlich deine eigene künftige Bewilligung – also solltest du genau wissen, **welche Bänder** du nutzen
+darfst und mit **wie viel Leistung**.
+
+## Hintergrund R-59
+Mit den Kurzwellenbändern hat Klasse 4 eine gute Mischung: **160 m und 80 m** für Verbindungen im deutschsprachigen
+Raum, vor allem abends und nachts, **15 m und 10 m** für weltweite Verbindungen bei guter Sonnenaktivität. Dazu kommen
+**2 m und 70 cm** für Relais, Satelliten und den Funk vor Ort.
+
+Bänder wie 40 m oder 20 m fehlen – sie bleiben der Klasse 1 vorbehalten. Die Grenzen entsprechen der
+CEPT-Novizenlizenz, die damit auch in vielen anderen Ländern gilt. Wichtig für den Alltag: Auf **160 m** ist der
+obere Teil ab 1850 kHz nur **sekundär** zugewiesen; dort haben andere Funkdienste Vorrang.
+
 ## Quiz
 - Welche Kurzwellenbänder darf man mit Klasse 4 nutzen?
   - [x] 160 m, 80 m, 15 m und 10 m

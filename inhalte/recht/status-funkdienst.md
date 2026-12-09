@@ -18,18 +18,29 @@ In **ISM-Bereichen** (industrielle, wissenschaftliche, medizinische Anwendungen)
 **Beeinträchtigungen in Kauf nehmen**.
 
 ## Wozu?
-In deinen Bändern als Klasse 3/4 sind **2 m** und **70 cm (430–439,1 MHz)** **primär** – im oberen
-**160-m-Bereich (1850–2000 kHz)** ist der Amateurfunk nur **sekundär** (dort höchstens 100 W), ebenso auf 23 cm
-(nur Klasse 1). Und mitten im 70-cm-Band liegt der
-ISM-Bereich **433,05–434,79 MHz**, in dem Funkthermometer und Autoschlüssel senden: Stören die, musst du das hinnehmen.
+Der Status zeigt dir, ob du in einem Band **Gast** oder **Hausherr** bist. In deinen Bändern als Klasse 3/4 sind
+**2 m** und **70 cm (430–439,1 MHz)** **primär**. Im oberen **160-m-Bereich (1850–2000 kHz)** ist der Amateurfunk nur
+**sekundär** (dort höchstens 100 W), ebenso auf 23 cm (nur Klasse 1). Mitten im 70-cm-Band liegt der ISM-Bereich
+**433,05–434,79 MHz**, in dem Funkthermometer und Autoschlüssel senden. Stören die, musst du das hinnehmen.
 
 ## Hintergrund
+Die Frequenzen sind ein knappes, weltweit geteiltes Gut. Fast jedes Band nutzen mehrere Funkdienste gemeinsam. Der
+Status regelt, wer im Konfliktfall **nachgeben** muss.
+
+Als **primärer** Nutzer kannst du verlangen, dass andere dich nicht stören. Als **sekundärer** Nutzer darfst du primäre
+Dienste nicht stören und musst die Aussendung **sofort einstellen**, wenn du es doch tust. Schutz vor ihnen hast du
+keinen.
+
+**ISM-Bereiche** sind für Geräte gedacht, die Hochfrequenz nicht zum Funken, sondern zum Heizen oder Messen erzeugen.
+Ein bekanntes Beispiel ist der Mikrowellenherd bei 2,45 GHz. Kleine Funkgeräte wie Funkthermometer nutzen diese Bereiche
+ebenfalls. Weil sie nicht als Funkdienst gelten, hast du gegen ihre Störungen keine Handhabe.
+
 Die weltweiten Zuweisungen stehen in Artikel 5 der VO Funk, die österreichischen Amateurfunkbereiche seit 2023 in
-Anlage 4 der Frequenznutzungsverordnung 2013 (Spalte „Status“: P oder S). Als sekundärer Nutzer musst du deine
-Aussendung sofort einstellen, wenn du einen primären Dienst störst.
+Anlage 4 der Frequenznutzungsverordnung 2013 (Spalte „Status“: P oder S).
 
 ## Merkhilfe
 **Primär** = Hausherr, **sekundär** = Gast, **ISM** = laute Nachbarn, die bleiben dürfen.
+
 ## Quiz
 - Was bedeutet der Status „sekundär“ für den Amateurfunk in einem Band?
   - [x] Man darf primäre Dienste nicht stören und muss deren Störungen hinnehmen.

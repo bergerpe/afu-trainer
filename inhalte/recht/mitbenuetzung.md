@@ -19,12 +19,31 @@ status: entwurf
 die Prüfung der **Kategorie 3 oder 4** abgelegt haben – wenn das der **Ausbildung** dient und der Funkbetrieb von
 einem **Inhaber der Klasse 1 überwacht** wird. So kann man z. B. an der Klubstation Kurzwelle kennenlernen.
 
-## Wozu?
-So kannst du schon vor der höheren Prüfung Kurzwelle ausprobieren – im Verein, unter Aufsicht.
+## Wozu? R-35
+Du wirst oft an fremden Stationen funken: bei Freunden, im Verein, beim Fieldday. Dabei musst du wissen, was du
+dort darfst. Maßgeblich ist immer das **Engere**: deine eigene Prüfung **oder** die Bewilligung der Station.
 
-## Hintergrund
-Ohne Prüfung darf niemand senden, auch nicht „nur mal kurz“ am Gerät des Freundes – das wäre strafbar für beide.
-Mitbenützer verwenden das Rufzeichen der Station (an Klubstationen auch das eigene, im eigenen Umfang).
+## Hintergrund R-35
+Ein Beispiel: Du hast die Prüfung der Kategorie 4 und funkst bei einem Freund, der Klasse 1 hat. Dann darfst du nur in
+den Bändern und mit der Leistung deiner Kategorie funken, nicht mit seiner Kurzwellenendstufe. Hat die Station
+umgekehrt nur eine kleinere Leistungsstufe als du, gilt diese.
+
+Der Inhaber muss den Betrieb **überwachen** und bleibt für Fehler verantwortlich. Lässt er jemanden ohne Prüfung ans
+Mikrofon, ist das eine Verwaltungsübertretung – für ihn und für den, der sendet. Abwesend sein darf er nicht, denn
+auch der Mitbenützer muss während der ganzen Aussendung an der Station anwesend sein.
+
+## Wozu? R-51
+Viele Klubstationen haben Klasse 1. Dort kannst du schon mit Klasse 3 oder 4 **Kurzwelle erleben**: Pile-ups,
+Verbindungen über Kontinente, Contests. So merkst du, ob sich die Klasse-1-Prüfung für dich lohnt.
+
+## Hintergrund R-51
+Diese Ausnahme steht in **§ 23 der Amateurfunkverordnung**. Das TKG erlaubt sie ausdrücklich „zum Zwecke der
+Ausbildung von Funkamateuren“. Es gelten drei Bedingungen: Die Station ist eine **Klubfunkstelle mit Klasse 1**, der
+Betrieb dient der **Ausbildung**, und ein Funkamateur **mit Klasse 1 überwacht** ihn.
+
+An der eigenen Station eines Freundes gilt die Ausnahme nicht, nur an der Klubstation. Frag in deinem Ortsverband
+nach Ausbildungsabenden oder Contest-Teams – dort lernt man oft mehr als aus jedem Buch.
+
 ## Quiz
 - Wer darf deine Station mitbenützen?
   - [x] Personen mit bestandener Amateurfunkprüfung, wenn du es gestattest

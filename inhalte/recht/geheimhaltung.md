@@ -27,13 +27,46 @@ Mit der Empfangsanlage einer Amateurfunkstelle dürfen nur empfangen werden:
 3. **Nachrichten an alle**, die für die Öffentlichkeit bestimmt sind, und
 4. **Not- und Katastrophenfunkverkehr**.
 
-## Wozu?
-Ein Scanner mit Polizeifunk ist verlockend – aber was du zufällig hörst, behältst du für dich. Umgekehrt: Was du im
-Amateurfunk sagst, kann die ganze Welt hören.
+## Wozu? R-15
+Mit einem Empfänger hörst du mehr als nur Amateurfunk – gewollt oder zufällig. Was dabei nicht für dich bestimmt ist,
+**behältst du für dich**: nicht aufnehmen, nicht weitererzählen, nicht verwenden.
 
-## Hintergrund
-Das Kommunikationsgeheimnis schützt Inhalts-, Verkehrs- und Standortdaten. Weil Amateurfunk offen und ohne
-Verschlüsselung geführt wird, gibt es dort nichts zu verbergen – darum sind private Details am Funk keine gute Idee.
+## Hintergrund R-15
+Die Pflicht folgt aus dem **Kommunikationsgeheimnis**, einem Grundrecht: Wer telefoniert oder funkt, soll darauf
+vertrauen können, dass Unbefugte den Inhalt nicht verwerten. Das TKG schützt nicht nur den Inhalt, sondern schon die
+Tatsache, **dass** eine Verbindung stattgefunden hat.
+
+Ein Beispiel: Du hörst beim Suchen über die Frequenzen zufällig einen Einsatz der Rettung. Darüber im Internet zu
+berichten oder die Aufnahme zu teilen, wäre eine **missbräuchliche Verwendung** deiner Funkanlage – das ist eine
+Verwaltungsübertretung. Wer dagegen gar nicht erst außerhalb der Amateurfunkbänder sucht, kommt nicht in
+Versuchung.
+
+## Wozu? R-25
+Ja – und das ist eine der schönsten Seiten des Hobbys: Viele steigen ein, indem sie **zuerst zuhören**, etwa an einem
+WebSDR im Internet. Umgekehrt heißt das: Was du am Funk sagst, ist **öffentlich**.
+
+## Hintergrund R-25
+Amateurfunk ist grundsätzlich **offen**: Er wird in offener Sprache oder in veröffentlichten, normierten Verfahren
+abgewickelt. Als offene Sprache gelten übrigens auch die üblichen Abkürzungen, Esperanto und sogar Latein.
+Verschlüsselung, um Inhalte zu verbergen, passt nicht zum Amateurfunk.
+
+Zuhören ist erlaubt und erwünscht – viele Funkamateure haben als **Kurzwellenhörer** (SWL) angefangen und
+sammeln bis heute Empfangsberichte. Senden darf aber nur, wer eine Bewilligung hat. Deshalb: Keine Adressen,
+Urlaubspläne oder anderen privaten Details am Funk, die nicht jeder wissen soll.
+
+## Wozu? R-49
+Dein Empfänger kann oft viel mehr als die Amateurfunkbänder. Diese Frage sagt dir, **was du damit hören darfst** –
+und was nicht.
+
+## Hintergrund R-49
+Erlaubt sind die eigenen Bänder, **Rundfunk** (Radio und Fernsehen), Aussendungen, die ausdrücklich **für alle**
+bestimmt sind – etwa Wetterberichte oder Zeitzeichen –, und der **Not- und Katastrophenfunkverkehr**, damit
+Funkamateure im Ernstfall helfen können.
+
+Nicht dazu gehören Polizei-, Betriebs-, Flug- oder Mobilfunk. Die Liste in § 19 der Amateurfunkverordnung ist
+abschließend: Was nicht drinsteht, darf mit der Empfangsanlage der Amateurfunkstelle nicht gezielt empfangen werden.
+Hörst du so etwas trotzdem zufällig, greift die Geheimhaltungspflicht.
+
 ## Quiz
 - Du hörst zufällig ein Gespräch im Polizeifunk mit. Was gilt?
   - [x] Inhalt und Tatsache des Empfangs darfst du weder aufzeichnen noch weitererzählen oder verwerten.

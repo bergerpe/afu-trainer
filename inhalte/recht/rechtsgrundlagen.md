@@ -27,13 +27,51 @@ Fernmeldebehörden sind das **zuständige Bundesministerium** und das **Fernmeld
 Amateurfunkbestimmungen – **Prüfung**, **Bewilligung**, **Rufzeichen**, **Aufsicht** und **Verwaltungsstrafen** – ist
 das **Fernmeldebüro** zuständig.
 
-## Wozu?
-Wer weiß, wo die Regeln stehen, kann sie selbst nachschlagen – etwa vor dem ersten Betrieb auf einem neuen Band.
+## Wozu? R-01
+Es lohnt sich zu wissen, dass die Regeln in **Stufen** aufgebaut sind: Weltweite Verträge legen den Rahmen fest, Europa
+stimmt sich ab, und Österreich regelt die Details. So verstehst du, warum Bänder in fast allen Ländern gleich sind und
+die Leistungsgrenzen trotzdem verschieden.
 
-## Hintergrund
-Das **Amateurfunkgesetz 1998** wurde **2018 aufgehoben**; seine Inhalte stehen seither im Telekommunikationsgesetz.
-Der Fragenkatalog von 2009 nennt es noch. Welches Ministerium für Telekommunikation zuständig ist, hat in den
-letzten Jahren mehrmals gewechselt – das Fernmeldebüro ist die Behörde, mit der du zu tun hast.
+## Hintergrund R-01
+Ganz oben steht der Vertrag der **ITU**, der Internationalen Fernmeldeunion. Darunter stehen die **Radio
+Regulations** (VO Funk), die alle Frequenzen der Welt auf die Funkdienste aufteilen. Die **CEPT**, die europäischen
+Post- und Fernmeldeverwaltungen, regelt mit ihren Empfehlungen, dass Lizenzen und Prüfungen in Europa gegenseitig
+anerkannt werden.
+
+In Österreich setzt das **TKG 2021** den Rahmen: Bewilligung, Rufzeichen, Pflichten und Strafen. Die Details stehen in
+zwei Verordnungen: Die **Amateurfunkverordnung (AFV)** regelt Klassen, Prüfung, Rufzeichen und Betrieb, die
+**Frequenznutzungsverordnung** enthält die Bänder.
+
+Das frühere **Amateurfunkgesetz 1998** wurde 2018 aufgehoben und ins TKG übernommen. Ältere Unterlagen nennen es
+noch.
+
+## Wozu? R-33
+Bevor du ein neues Band oder eine neue Sendeart ausprobierst, schaust du nach, ob du dort darfst. Du musst die Werte
+also nicht auswendig wissen. Du musst aber wissen, **wo du nachschlägst**.
+
+## Hintergrund R-33
+Die **Frequenznutzungsverordnung 2013, Anlage 4** ist eine Tabelle: je Band der Frequenzbereich, der Status (primär
+oder sekundär), die zulässigen Bewilligungsklassen und die höchste Leistung. Die **AFV** legt die Leistungsstufen
+und Bandbreiten fest. In deiner **Bewilligungsurkunde** steht, welche Klasse und Leistungsstufe du persönlich hast.
+
+Alle Gesetze sind im **Rechtsinformationssystem des Bundes (RIS)** kostenlos und in der jeweils geltenden Fassung
+abrufbar. Ausgedruckte Tabellen veralten schnell.
+
+Was in welchem Bandabschnitt üblich ist (CW, SSB, Digital, Relaisausgaben), regeln dagegen die **IARU-Bandpläne**.
+Sie sind kein Gesetz, aber eine Vereinbarung, an die sich alle halten. Deinen Bandplan bekommst du beim ÖVSV.
+
+## Wozu? R-36
+Mit dem **Fernmeldebüro** hast du als Funkamateur zu tun: bei der Prüfung, bei der Bewilligung, beim Sonderrufzeichen
+und wenn es Störungen gibt. Es ist gut zu wissen, wer dort wofür zuständig ist.
+
+## Hintergrund R-36
+Die **Fernmeldebüros** sind die regionalen Fernmeldebehörden für Amateurfunk. Sie prüfen, erteilen die
+Bewilligungen, teilen Rufzeichen zu, kontrollieren Funkanlagen und verhängen Verwaltungsstrafen. Ihre Organe dürfen
+Funkanlagen überprüfen und dafür auch Grundstücke und Räume betreten.
+
+Über ihnen steht das **Bundesministerium**, das für Telekommunikation zuständig ist. Es erlässt die Verordnungen, also
+die AFV und die Frequenznutzungsverordnung. Welches Ministerium das ist, hat in den letzten Jahren mehrmals
+gewechselt. Für dich als Funkamateur ist das Fernmeldebüro die Behörde, mit der du zu tun hast.
 
 ## Quiz
 - Welches österreichische Gesetz enthält seit 2018 die Regeln des früheren Amateurfunkgesetzes?

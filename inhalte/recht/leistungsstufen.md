@@ -29,12 +29,44 @@ Stufe D (1000 W) erhalten auf Antrag nur **Amateurfunkvereine** und **im öffent
 Organisationen**. Die Erteilung kann von einem **Probebetrieb** abhängig gemacht werden, der auf **sechs Monate**
 befristet ist.
 
-## Wozu?
-Für dich als Klasse 3/4 heißt das: 100 W PEP sind das Maximum – das reicht mit einer guten Antenne für die ganze Welt.
+## Wozu? R-42
+Die Leistungsstufe steht in deiner Bewilligung und ist eine harte Grenze. Für Klasse 3 und 4 heißt das: **100 W PEP**
+– und das reicht mit einer guten Antenne für Verbindungen in die ganze Welt.
 
-## Hintergrund
-Die Frequenznutzungsverordnung erlaubt außerdem für **Klasse 1** und **Klubstationen** auf den als „High Power“
-gekennzeichneten Bändern auf Antrag **1000 W**, nach einem Jahr störungsfreiem Betrieb am Standort.
+## Hintergrund R-42
+Gemessen wird die **Spitzenleistung (PEP)** am Senderausgang, also die höchste Leistung während der Aussendung. Bei
+SSB liegt die mittlere Leistung deutlich darunter, bei FM oder Dauerstrich-Betriebsarten fast gleich hoch.
+
+Die Toleranz von **20 %** ist keine Erlaubnis, mehr zu senden, sondern berücksichtigt Messungenauigkeiten:
+Leistungsmesser in Amateurstationen sind nicht so genau wie die der Behörde. Wer einen Verstärker besitzt, der mehr
+kann, als die Stufe erlaubt, muss im Betrieb ständig ein **Messgerät** verwenden.
+
+Zur Einordnung: Zehnmal mehr Leistung sind **10 dB** – beim Empfänger nicht einmal **zwei S-Stufen** mehr (eine
+S-Stufe sind 6 dB). Eine bessere Antenne ist oft wirksamer als mehr Leistung.
+
+## Wozu? R-43
+Für dich als Klasse 3 oder 4 bleibt Stufe C außer Reichweite – aber die Regel zeigt, wie die Behörde denkt: **mehr
+Leistung erst nach bewiesenem störungsfreiem Betrieb**.
+
+## Hintergrund R-43
+Die Bedingung „ein Jahr störungsfrei mit Stufe B am selben Standort“ ist eine Art Probezeit. Mit mehr Leistung steigt
+das Risiko, Fernseher, Radios oder Telefonanlagen in der Nachbarschaft zu stören, und es wird wichtiger, die
+**Grenzwerte für elektromagnetische Felder** einzuhalten.
+
+Wer an einem Standort schon ein Jahr ohne Beschwerden gefunkt hat, hat gezeigt, dass Station und Antenne passen. Am
+neuen Standort beginnt die Frist von vorn.
+
+## Wozu? R-44
+1000 W bekommen nur Vereine und Organisationen – etwa für Klubstationen bei Wettbewerben oder für den Notfunk. Gut
+zu wissen, wenn du später an einer Klubstation mitfunkst.
+
+## Hintergrund R-44
+Hinter Stufe D steht ein **Stationsverantwortlicher**, der für den Betrieb geradesteht, und die Behörde kann zuerst
+einen **Probebetrieb von sechs Monaten** verlangen. So lässt sich prüfen, ob die Anlage bei dieser Leistung niemanden
+stört.
+
+Hohe Leistung braucht auch entsprechende Technik: Verstärker, belastbare Kabel und Antennen, eine sichere
+Stromversorgung und ausreichend Abstand der Antenne zu Orten, an denen sich Menschen aufhalten.
 
 ## Quiz
 - Wie hoch ist die höchste Sendeleistung der Leistungsstufe A?

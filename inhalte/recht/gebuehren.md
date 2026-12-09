@@ -13,11 +13,18 @@ für die **Amateurfunkbewilligung** und z. B. für **Sonderrufzeichen**. Die Hö
 wird an den Verbraucherpreisindex angepasst.
 
 ## Wozu?
-Plane die Kosten vor der Prüfung ein – die aktuellen Beträge stehen auf der Website des Fernmeldebüros.
+Bevor du dich zur Prüfung anmeldest, solltest du wissen, was auf dich zukommt: **Prüfungsgebühr**,
+**Zeugnisgebühr** und die Gebühr für die **Bewilligung**. Die aktuellen Beträge stehen auf der Website des
+Fernmeldebüros.
 
 ## Hintergrund
-Früher gab es eine eigene Amateurfunkgebührenverordnung mit einer monatlichen Gebühr. Sie ist seit Juli 2025 außer
-Kraft.
+Gebühren fallen für **Amtshandlungen** an – also wenn die Behörde etwas für dich tut: eine Prüfung abnehmen, ein
+Zeugnis ausstellen, eine Bewilligung erteilen oder ein Sonderrufzeichen zuweisen. Die Beträge legt eine Verordnung
+fest; sie werden regelmäßig an die Inflation angepasst. Deshalb stehen im Trainer keine Zahlen.
+
+Früher gab es zusätzlich eine eigene **Amateurfunkgebührenverordnung** mit einer laufenden monatlichen Gebühr für
+jede Bewilligung. Sie ist seit Juli 2025 außer Kraft. Wer die Prüfung nicht besteht, zahlt für eine
+Wiederholungsprüfung erneut.
 
 ## Quiz
 - Wofür zahlen Funkamateure Gebühren?
