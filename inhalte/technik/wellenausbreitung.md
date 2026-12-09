@@ -39,7 +39,6 @@ Maxwell vorhergesagt worden. Nach Hertz ist die Einheit der Frequenz benannt.
 Die **Wellenlänge** ergibt sich aus Lichtgeschwindigkeit geteilt durch Frequenz: λ = 300 / f (λ in m, f in MHz). Auf
 145 MHz sind das rund 2 m, auf 435 MHz rund 70 cm. Daher kommen die Bandnamen. Eine Antenne arbeitet am besten, wenn
 sie etwa so groß ist wie die halbe oder viertel Wellenlänge.
-::bild em-welle | E- und H-Feld schwingen gleichzeitig, senkrecht zueinander und zur Ausbreitungsrichtung.
 
 ## Wozu? T34-51
 Die Freiraumausbreitung ist die Grundlage für jede **Reichweitenrechnung**, etwa zu Satelliten oder für die Frage,

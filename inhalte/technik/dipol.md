@@ -50,6 +50,7 @@ enthalten, die durch die Drahtdicke und die Enden entsteht. Für 3,7 MHz ergibt 
 Man schneidet den Draht zunächst etwas **länger** und kürzt dann schrittweise. Abschneiden geht leicht, Verlängern
 nicht. Ein **Antennenanalysator** ist dafür das bequemste Werkzeug: Er zeigt die Resonanz sofort auf einem Display,
 ohne dass man senden muss.
+::foto antennenanalysator | Ein Antennenanalysator misst das SWR ohne zu senden – hier 1,42 auf 14,070 MHz.
 
 ## Merkhilfe
 **Lang = tief**: Längere Antenne, niedrigere Resonanzfrequenz.

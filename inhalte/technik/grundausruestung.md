@@ -38,6 +38,7 @@ Handfunkgerät mit eingebautem Akku und Antenne. Für die Feststation kommen ein
 Die **Antenne** ist der wichtigste Teil der Station. Ein teures Gerät an einer schlechten Antenne bringt weniger als
 ein einfaches an einer guten. Zur Sicherheit gehören **Erdung** und **Blitzschutz** der Antennenanlage. Dafür gibt es
 eigene Normen, die auch der Elektriker kennt.
+::foto station | Eine Station mit 2-m/70-cm-Mobilgerät, Kurzwellen-Transceiver und Handfunkgerät.
 
 ## Wozu? T34-39
 Für **APRS** oder digitale Betriebsarten brauchst du ähnliche Teile wie für Packet Radio. Wer das Prinzip versteht,

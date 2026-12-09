@@ -52,6 +52,7 @@ kündigt sich also an. Dann wird das Erdmagnetfeld gestört; der **K-Index** und
 Bei starken Stürmen ist Polarlicht auch in Mitteleuropa zu sehen. Für Aurora-Verbindungen richtet man die Antenne nach
 Norden auf die Aurora, nicht auf die Gegenstation. Die Signale klingen rau und zischend, darum ist **CW** die beste
 Sendeart.
+::foto polarlicht | Polarlicht über den Lofoten in Norwegen.
 
 ## Wozu? B14-29
 Bevor du am Gerät zweifelst: Viele Gründe für schlechte Verbindungen liegen **außerhalb** deiner Station. Wer die

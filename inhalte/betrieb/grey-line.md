@@ -43,7 +43,6 @@ besonders schräg und verbindet z. B. Europa im Sommer am Abend mit ganz anderen
 
 Programme und Webseiten zeigen sie als Karte mit Tag- und Nachtseite. Die günstigen Bedingungen halten oft nur
 **15–30 Minuten**. Viele DXer kennen die Sonnenauf- und -untergangszeiten ihrer Wunschziele.
-::bild grey-line | Die Dämmerungszone wandert mit der Sonne um die Erde.
 
 ## Quiz
 - Was ist die Grey-Line?

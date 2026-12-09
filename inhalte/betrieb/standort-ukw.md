@@ -52,7 +52,6 @@ schon stören.
 Einen **Geländeschnitt** erstellst du heute mit Online-Werkzeugen: Zwei Standorte eingeben, und das Programm zeichnet
 das Höhenprofil mit Sichtlinie und Fresnelzone. Dabei wird auch die **Erdkrümmung** berücksichtigt, die auf 50 km
 schon fast 50 m ausmacht.
-::bild fresnel | Freie Sicht reicht nicht: Auch die Fresnelzone sollte frei sein.
 
 ## Wozu? B14-66
 Ein Handfunkgerät auf dem **Gipfel** erreicht mehr als eine Feststation im Tal. Vor einer Bergtour mit Funk lohnt

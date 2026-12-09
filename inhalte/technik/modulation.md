@@ -36,7 +36,6 @@ genug ist.
 
 Auch **CW** (Telegrafie) ist eine Modulation: Der Träger wird im Rhythmus der Morsezeichen ein- und ausgeschaltet.
 Das ist die einfachste Form der Amplitudenmodulation und zugleich ein frühes digitales Verfahren: Träger an oder aus.
-::bild modulation-zeit | Dieselbe Nachricht (oben) auf zwei Arten aufgeprägt: bei AM in der Höhe, bei FM in der Dichte der Schwingungen.
 
 ## Wozu? T34-27
 Im Amateurfunk triffst du **beide Welten**: analoges FM und SSB, digitales DMR, D-STAR und FT8. Wer den Unterschied

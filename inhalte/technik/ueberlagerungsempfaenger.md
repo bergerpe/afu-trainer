@@ -35,7 +35,6 @@ derselben Frequenz.
 Heute werden viele Empfänger als **SDR** (Software Defined Radio) gebaut. Das Signal wird früh digitalisiert und im
 Computer weiterverarbeitet. Auch dort wird das Signal gemischt und gefiltert, nur eben rechnerisch. Das Prinzip
 bleibt dasselbe.
-::bild superhet | Abgestimmt wird am Oszillator – die ZF bleibt immer 10,7 MHz, deshalb können dort feste, gute Filter sitzen.
 
 ## Wozu? T34-15
 Die Bandbreite der **ZF-Filter** bestimmt, wie nahe zwei Stationen nebeneinander liegen dürfen. Darum kann man bei

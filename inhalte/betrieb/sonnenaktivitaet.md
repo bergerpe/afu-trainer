@@ -39,7 +39,7 @@ sie herum ist die Sonne besonders aktiv und strahlt mehr **UV-Licht** ab. Dieses
 Die **Relativzahl** wird seit dem 18. Jahrhundert aus Beobachtungen gezählt. Der **Solar Flux** wird dagegen täglich
 mit einem Radioteleskop in Kanada gemessen und ist objektiver. Beide Werte steigen und fallen gemeinsam. Für die
 Funkpraxis reicht der Solar Flux: Je höher, desto höher die MUF.
-::bild sonnenzyklus | Im Sonnenfleckenmaximum gehen die hohen Kurzwellenbänder weltweit.
+::foto sonnenflecken | Sonnenflecken, aufgenommen vom Sonnenobservatorium SDO der NASA.
 
 ## Wozu? B14-25
 Wer die Zyklen kennt, weiß, was er **in den nächsten Wochen und Jahren** erwarten kann: Geht 10 m bald wieder, oder

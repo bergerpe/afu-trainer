@@ -52,7 +52,7 @@ es sich, die normalen Werte der eigenen Antennen zu kennen. Viele moderne Transc
 Ein **Antennentuner** kann die Fehlanpassung für den Sender ausgleichen. Die Antenne selbst wird dadurch aber nicht
 besser. Das SWR-Meter zwischen Tuner und Kabel zeigt weiterhin die Fehlanpassung der Antenne, eines zwischen Sender und
 Tuner zeigt das SWR, das der Sender sieht.
-::bild swr | Das SWR-Meter kommt zwischen Sender und Kabel. Je mehr zurückläuft, desto höher das SWR.
+::foto swr-meter | Zwei Stehwellenmessgeräte: Mit dem Schalter wählt man hin- oder rücklaufende Leistung (FWD/REF).
 
 ## Merkhilfe
 **SWR 1:1 – alles geht raus.** Je größer die zweite Zahl, desto mehr kommt zurück.

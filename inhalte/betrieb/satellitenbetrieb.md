@@ -32,7 +32,7 @@ führen sie dem Satelliten nach.
 Die Satelliten werden von Funkamateuren gebaut, oft von Universitäten und der Organisation **AMSAT**. Wer seinen
 eigenen Downlink hört, merkt sofort, ob er richtig auf dem Doppler sitzt. Der Satellit **QO-100** steht dagegen
 geostationär und ist rund um die Uhr erreichbar, aber nur auf Frequenzen, die Klasse 3 und 4 nicht nutzen dürfen.
-::bild satellit | Der Satellit setzt vom Uplink auf den Downlink um – wie ein Relais im Orbit.
+::foto iss-funkstation | Die Amateurfunkstation an Bord der ISS – Astronauten funken damit z. B. mit Schulklassen.
 
 ## Quiz
 - Wie arbeitet ein FM-Amateurfunksatellit?

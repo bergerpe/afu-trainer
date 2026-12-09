@@ -93,6 +93,7 @@ werden sie oft gesammelt über ein **QSL-Büro**, in Österreich das des ÖVSV.
 
 Heute werden viele Verbindungen auch elektronisch bestätigt, etwa über **Logbook of the World** oder **eQSL**. Eine
 schöne Papier-QSL aus einem fernen Land ist aber für viele noch immer etwas Besonderes.
+::foto qsl-karte | Eine QSL-Karte von 1975: Gegenstation, Datum, Uhrzeit (GMT), Band, Rapport und Sendeart.
 
 ## Wozu? B14-03
 In Telegrafie sind Q-Gruppen **unverzichtbar**: Eine ganze Frage passt in drei Buchstaben. Für Klasse 4 solltest du die

@@ -51,6 +51,7 @@ Contests des ÖVSV.
 Auf den Bändern **30 m, 17 m und 12 m** finden nach dem IARU-Bandplan **keine Contests** statt. Dorthin kann
 ausweichen, wer am Contestwochenende funken will. Viele Contests laufen 24 oder 48 Stunden. Die Logs werden
 elektronisch eingereicht und mit den Logs der Gegenstationen verglichen.
+::foto contest-station | Eine Contest-Station: Zwei Funker arbeiten gleichzeitig, das Log führt der Computer.
 
 ## Quiz
 - Wie verhältst du dich in einem Pile-up richtig?

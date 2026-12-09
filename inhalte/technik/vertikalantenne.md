@@ -28,6 +28,7 @@ Auf Kurzwelle wird die Vertikalantenne oft direkt auf dem Boden mit **vielen Rad
 Radials, desto kleiner die Erdverluste; Profis verlegen 30 und mehr. Wenige Radials, schräg nach unten geneigt, reichen
 dagegen, wenn die Antenne erhöht auf einem Dach oder Mast steht.
 ::bild groundplane | Die Radials ersetzen die untere Hälfte des Dipols.
+::foto vertikalantennen | UKW-Vertikalantennen; rechts eine Groundplane mit vier schräg nach unten geneigten Radials.
 
 ## Quiz
 - Welche Richtcharakteristik hat eine Vertikalantenne in der waagrechten Ebene?

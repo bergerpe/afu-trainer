@@ -55,7 +55,6 @@ Wenn die LUF über die MUF steigt, etwa bei einem Mögel-Dellinger-Effekt, ist d
 Die LUF hängt auch von **dir** ab: Mit mehr Leistung, einer besseren Antenne oder einer schmalbandigen Sendeart wie
 CW kommst du auch bei höherer Dämpfung noch durch. Die MUF dagegen gibt die Ionosphäre vor. Die beste Frequenz liegt
 meist bei etwa 85 % der MUF (FOT, optimale Arbeitsfrequenz).
-::bild muf-luf | Das Fenster zwischen LUF und MUF wandert mit Tageszeit, Jahreszeit und Sonnenaktivität.
 
 ## Wozu? B14-17
 Wenn du eine **weit entfernte** Station erreichen willst, hilft es zu wissen, woran es scheitern kann: Frequenz,

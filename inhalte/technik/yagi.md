@@ -40,7 +40,7 @@ so wieder ab, dass sich die Wellen nach vorne verstärken und nach hinten auslö
 Mehr Elemente bedeuten mehr Gewinn, aber einen **schmaleren** Strahl. Man muss genauer drehen. Eine Yagi für 2 m mit
 etwa 10 Elementen ist rund 4 m lang und hat etwa 10 dBd Gewinn. Die gleiche Yagi für 70 cm ist nur ein Drittel so
 lang.
-::bild yagi | Reflektor hinten, Direktoren vorne: Die Yagi strahlt in Richtung der kürzeren Elemente.
+::foto kw-yagi | Eine Yagi für Kurzwelle: Reflektor, Strahler und Direktor sind hier mehrere Meter lang.
 
 ## Wozu? T34-35
 Für **Satelliten**, EME und Contests werden mehrere Yagis gestockt. So erreicht man Gewinne, die eine einzelne Antenne

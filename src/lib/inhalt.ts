@@ -1,4 +1,5 @@
 // Gebündelte Lerninhalte und Hilfen, die mehrere Seiten brauchen
+import fotoInfo from '../../inhalte/fotos/fotos.json';
 import { marked } from 'marked';
 import { FRAGEN, fragenFuer, type KatalogFrage } from './fragen';
 import { ladeKarten, type Karte } from './karten';
@@ -80,5 +81,32 @@ function bilder(text: string): string {
   });
 }
 
+// Fotos: frei lizenzierte WebP-Dateien in inhalte/fotos/, Quellen und Lizenzen in inhalte/fotos/fotos.json.
+// In einer Karte: eine eigene Zeile `::foto name | Bildunterschrift`; Urheber und Lizenz werden automatisch angehängt.
+export interface FotoInfo { urheber: string; lizenz: string; lizenzUrl: string; quelle: string }
+export const FOTOS: Record<string, FotoInfo> = fotoInfo;
+const FOTO_URL = Object.fromEntries(
+  Object.entries(import.meta.glob('/inhalte/fotos/*.webp', { query: '?url', import: 'default', eager: true }) as Record<string, string>)
+    .map(([pfad, url]) => [pfad.split('/').pop()!.replace(/\.webp$/, ''), url]),
+);
+
+const esc = (t: string) => t.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+
+export function fotoNachweis(i: FotoInfo): string {
+  const lizenz = i.lizenzUrl ? `<a href="${esc(i.lizenzUrl)}" target="_blank" rel="noopener">${esc(i.lizenz)}</a>` : esc(i.lizenz);
+  return `Foto: <a href="${esc(i.quelle)}" target="_blank" rel="noopener">${esc(i.urheber)}</a>, ${lizenz}`;
+}
+
+function fotos(text: string): string {
+  return text.replace(/^::foto\s+([\w-]+)\s*(?:\|\s*(.*))?$/gm, (_, name: string, unterschrift?: string) => {
+    const url = FOTO_URL[name];
+    const info = FOTOS[name];
+    if (!url || !info) return `*(Foto „${name}“ fehlt)*`;
+    const text = unterschrift ? marked.parseInline(unterschrift, { async: false }) as string : '';
+    const alt = esc((unterschrift ?? name).replace(/[*_`]/g, ''));
+    return `<figure class="foto"><img src="${url}" alt="${alt}" loading="lazy" decoding="async"><figcaption>${text}${text ? ' ' : ''}<span class="nachweis">${fotoNachweis(info)}</span></figcaption></figure>\n`;
+  });
+}
+
 /** Markdown der eigenen Lerninhalte nach HTML (Inhalte stammen aus dem Repository, nicht von Nutzern) */
-export const md = (text: string): string => marked.parse(bilder(text), { async: false, gfm: true, breaks: false });
+export const md = (text: string): string => marked.parse(fotos(bilder(text)), { async: false, gfm: true, breaks: false });

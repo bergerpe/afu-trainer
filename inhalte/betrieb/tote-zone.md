@@ -31,7 +31,6 @@ Auf 80 m nachts ist sie klein, auf 10 m kann sie über 1000 km betragen.
 Auf 160 m und 80 m gibt es tagsüber oft **keine** tote Zone, weil Boden- und Raumwelle sich überlappen. Auf 20 m und
 höher ist sie fast immer da. Darum hört man auf 20 m oft Stationen aus Spanien oder Russland, aber nicht aus dem
 Nachbarbundesland.
-::bild tote-zone | Zwischen dem Ende der Bodenwelle und dem Auftreffen der Raumwelle hört man die Station nicht.
 
 ## Wozu? B14-32
 Short Skip öffnet auf **10 m** im Sommer plötzlich Verbindungen innerhalb Europas. Wer das weiß, kann diese Öffnungen

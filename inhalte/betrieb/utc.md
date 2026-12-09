@@ -26,7 +26,6 @@ ist für den Funkbetrieb bedeutungslos. Wichtig: Auch das **Datum** wechselt um 
 
 Im Funk sagt man oft „**Zulu**“ für UTC, etwa „1400 Zulu“. Digitale Verfahren wie FT8 brauchen eine auf etwa eine
 Sekunde **genaue Uhr** am Computer. Dafür synchronisiert man sie über das Internet oder mit einem GPS-Empfänger.
-::bild utc | Im Log und auf der QSL-Karte steht immer UTC.
 
 ## Merkhilfe
 Österreich ist der Weltzeit **voraus**: im Winter **1**, im Sommer **2** Stunden.

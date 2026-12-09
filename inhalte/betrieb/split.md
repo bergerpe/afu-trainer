@@ -36,7 +36,6 @@ sucht sich dort eine Station heraus.
 
 Auch Relais arbeiten im Prinzip im Split: Eingabe und Ausgabe liegen auseinander (**Ablage**). Dort stellt man das aber
 einmal im Gerät ein und spricht nicht von Split.
-::bild split | Wer auf der Sendefrequenz der DX-Station ruft, stört alle, die sie hören wollen.
 
 ## Wozu? B14-05
 Wer bei Split auf der Frequenz der DX-Station ruft, macht sie für alle anderen unhörbar – das ist der klassische
@@ -48,7 +47,6 @@ In Telegrafie hört man oft nur „**UP**“, ohne Zahl. Dann ruft man meist 1�
 
 Ein Tipp: Hör zu, wo die DX-Station **zuletzt** eine Station aufgenommen hat. Mit der zweiten Frequenz kannst du die
 Anrufer abhören und so herausfinden, wo sie gerade hört. Ruf dann knapp daneben.
-::bild split | Wer auf der Sendefrequenz der DX-Station ruft, stört alle, die sie hören wollen.
 
 ## Quiz
 - Eine DX-Station sendet auf 14,195 MHz und sagt „5 UP“. Wo rufst du?

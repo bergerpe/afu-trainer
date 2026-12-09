@@ -29,7 +29,6 @@ Der lange Weg lohnt sich, wenn er größtenteils über die **Nachtseite** führt
 entlang der **Grey-Line**. Neuseeland liegt fast genau auf der anderen Seite der Erde. Darum sind dort beide Wege
 ähnlich lang. Kommt ein Signal über beide Wege gleichzeitig an, hört man ein **Echo** von etwa 0,13 s, der Laufzeit
 einmal um die Erde.
-::bild lang-kurz | Beide Wege liegen auf demselben Großkreis – nur in entgegengesetzter Richtung.
 
 ## Quiz
 - Was ist der „lange Weg“ (Long Path)?

@@ -60,7 +60,6 @@ einem anderen Bundesland aus, hängst du dessen Ziffer an (z. B. /7).
 Rufzeichen mit nur **einem** Buchstaben nach der Ziffer sind selten und begehrt, weil sie kurz sind. Das **X** nach
 der Ziffer markiert Relais, Baken und Klubstationen. So erkennst du am Rufzeichen, ob du eine Person oder eine
 Einrichtung hörst.
-::bild rufzeichen | Die Ziffer zeigt das Bundesland des festen Standorts.
 
 ## Wozu? B3-04
 Sobald du nicht von zu Hause funkst, gehört ein **Zusatz** zu deinem Rufzeichen. Die Gegenstation weiß dann, wo du
@@ -109,7 +108,6 @@ Die Zuordnung der Ziffern muss man auswendig lernen:
 Die Ziffer **0** bekommen österreichische Stationen in Gebieten, die zu **keinem Staat** gehören, etwa in der Antarktis
 oder auf hoher See. Bei **APRS** mit GPS-Position entfällt der Bundeslandzusatz, weil die Position ohnehin mitgesendet
 wird. Für besondere Anlässe kann das Fernmeldebüro **Sonderrufzeichen** zuweisen.
-::bild rufzeichen | Die Ziffer zeigt das Bundesland des festen Standorts.
 
 ## Merkhilfe
 Die Bundeshauptstadt zuerst (**1 = Wien**), das westlichste Land zuletzt (**9 = Vorarlberg**).

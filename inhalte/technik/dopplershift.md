@@ -34,7 +34,6 @@ der **Geschwindigkeit** und der **Frequenz**. Auf 70 cm ist sie dreimal so groß
 Die **ISS** fliegt mit rund 7,7 km/s. Auf 70 cm verschiebt das die Frequenz um bis zu rund **±10 kHz**. Am
 schnellsten ändert sie sich, wenn der Satellit am höchsten steht. Der geostationäre Satellit **QO-100** steht still über
 dem Äquator, dort gibt es fast keinen Doppler.
-::bild doppler | Bei Annäherung höher, bei Entfernung tiefer – am stärksten ändert sich die Frequenz, wenn der Satellit am höchsten steht.
 
 ## Wozu? B3-14
 Mit Klasse 3 kannst du über **Satelliten** und die **ISS** funken. Beim Überflug musst du nachstimmen, sonst verlierst
