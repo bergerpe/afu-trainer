@@ -31,16 +31,47 @@ Die größte Reichweite auf Kurzwelle hängt ab von
 - der **Frequenz** im Verhältnis zu **MUF und LUF**,
 - **Sendeleistung**, **Antennengewinn** und **Störpegel** beim Empfänger.
 
-## Wozu?
+## Wozu? B14-10
+Die kritische Frequenz zeigt, ob du deine **Nachbarn** auf Kurzwelle erreichen kannst. Für Notfunk und Runden im
+Inland auf 80 m und 40 m ist sie entscheidend.
+
+## Hintergrund B14-10
+Die kritische Frequenz wird mit einer **Ionosonde** gemessen: Sie sendet senkrecht nach oben und misst, welche
+Frequenzen zurückkommen. Messwerte vieler Stationen weltweit sind im Internet abrufbar, oft als **foF2**.
+
+Verbindungen auf kurze Entfernung mit steiler Abstrahlung heißen **NVIS** (Near Vertical Incidence Skywave). Sie
+funktionieren nur unterhalb der kritischen Frequenz, meist auf 80 m oder 40 m. Damit überbrückt man Täler und Berge
+ohne Relais. Das ist im alpinen Notfunk besonders wertvoll. Die Antenne hängt dafür niedrig, damit sie steil nach oben
+strahlt.
+
+## Wozu? B14-11
 Liegt die MUF nach Nordamerika heute bei 18 MHz, ist 10 m für diese Strecke tot und 17 m das beste Band.
 Ausbreitungsvorhersagen geben genau diese Werte an.
 
-## Hintergrund
-Zwischen LUF und MUF liegt das „Fenster“ der nutzbaren Frequenzen. Tagsüber steigen beide, nachts sinken sie.
-Wenn die LUF über die MUF steigt (z. B. bei einem Mögel-Dellinger-Effekt), ist die Kurzwelle vollständig tot.
+## Hintergrund B14-11
+Zwischen LUF und MUF liegt das „**Fenster**“ der nutzbaren Frequenzen. Tagsüber steigen beide, nachts sinken sie.
+Wenn die LUF über die MUF steigt, etwa bei einem Mögel-Dellinger-Effekt, ist die Kurzwelle vollständig tot.
+
+Die LUF hängt auch von **dir** ab: Mit mehr Leistung, einer besseren Antenne oder einer schmalbandigen Sendeart wie
+CW kommst du auch bei höherer Dämpfung noch durch. Die MUF dagegen gibt die Ionosphäre vor. Die beste Frequenz liegt
+meist bei etwa 85 % der MUF (FOT, optimale Arbeitsfrequenz).
+
+## Wozu? B14-17
+Wenn du eine **weit entfernte** Station erreichen willst, hilft es zu wissen, woran es scheitern kann: Frequenz,
+Antenne, Zahl der Sprünge oder Störungen am Empfangsort.
+
+## Hintergrund B14-17
+Ein Sprung über die **F2-Schicht** reicht bis etwa **4000 km**, über die E-Schicht nur bis etwa **2000 km**. Für eine
+Verbindung nach Australien braucht es also mehrere Sprünge. Jeder Sprung kostet Signal, besonders durch die D-Schicht
+am Tag.
+
+Der **Abstrahlwinkel** ist entscheidend: Eine Antenne, die flach abstrahlt, schafft weite Sprünge. Ein horizontaler
+Dipol strahlt umso flacher, je **höher** er hängt; für DX sollte er mindestens eine halbe Wellenlänge hoch hängen.
+Manchmal geht die Verbindung auch den **langen Weg** um die Erde herum, über die Nachtseite oder entlang der Grey-Line.
 
 ## Merkhilfe
 **M**UF = **M**aximum, **L**UF = **L**owest – arbeite **knapp unter dem Deckel**.
+
 ## Quiz
 - Was bedeutet MUF?
   - [x] höchste brauchbare Frequenz für eine Strecke

@@ -24,16 +24,31 @@ Eine schädliche Störung wird **nur dann als solche behandelt**, wenn
 **Keine** schädliche Störung liegt insbesondere vor, wenn sich **ordnungsgemäß betriebene Amateurfunkstellen
 gegenseitig behindern** oder die gestörte Anlage in einem **ISM-Band** arbeitet.
 
-## Wozu?
-Verursachst du eine schädliche Störung, musst du deine Aussendung einstellen oder ändern, und die Fernmeldebehörde
-kann einschreiten. Umgekehrt kannst du dich auf diesen Begriff berufen, wenn ein Gerät deinen Empfang ernsthaft
-stört.
+## Wozu? T34-53
+Verursachst du eine schädliche Störung, musst du deine Aussendung einstellen oder ändern. Der Begriff zeigt, **wann**
+eine Störung so ernst ist, dass die Behörde eingreift.
 
-## Hintergrund
-Die Definition steht in der VO Funk und wörtlich in der Amateurfunkverordnung. Sind alle beteiligten Anlagen
-vorschriftsmäßig, kann die Fernmeldebehörde technische und betriebliche Maßnahmen zur Behebung anordnen – unter
-Abwägung des wirtschaftlich vertretbaren Aufwands. Sicherheitsfunkdienste
-(Flugfunk, Seefunk, Navigation) sind besonders geschützt – bei ihnen genügt schon eine Gefährdung.
+## Hintergrund T34-53
+Die Definition stammt aus der **VO Funk** und steht wörtlich in der Amateurfunkverordnung. Sie unterscheidet zwei
+Stufen: Bei **Sicherheitsfunkdiensten** (Flugfunk, Seefunk, Navigation) genügt schon eine **Gefährdung**. Bei allen
+anderen Funkdiensten muss der Verkehr **ernstlich** beeinträchtigt sein.
+
+Ein leises Knacken im Radio des Nachbarn ist also noch keine schädliche Störung. Eine Oberwelle, die den Flugfunk
+überlagert, schon. Darum sind saubere Sender und gute Filter so wichtig, besonders in der Nähe von Flughäfen.
+
+## Wozu? R-47
+Umgekehrt kannst du dich auf diesen Begriff berufen, wenn ein Gerät **deinen Empfang** ernsthaft stört. Du musst aber
+wissen, wann eine Beschwerde Aussicht auf Erfolg hat.
+
+## Hintergrund R-47
+Nur wer selbst **vorschriftsmäßig** arbeitet, kann Schutz verlangen. Wird die gestörte Anlage nicht vorschriftsmäßig
+betrieben, etwa ein unzulässig verändertes Gerät, ist es keine schädliche Störung im Sinne des Gesetzes.
+
+Zwischen **Funkamateuren** gibt es keinen Schutz: Wenn sich zwei ordnungsgemäß betriebene Amateurfunkstellen
+gegenseitig stören, müssen sie sich einigen. Auch in **ISM-Bändern** wie 433 MHz muss man Störungen hinnehmen. Sind
+alle Anlagen vorschriftsmäßig, kann die Fernmeldebehörde Maßnahmen anordnen und dabei den wirtschaftlich vertretbaren
+Aufwand abwägen.
+
 ## Quiz
 - Wann gilt eine Störung als schädlich?
   - [x] wenn sie einen Sicherheitsfunkdienst gefährdet oder einen Funkdienst ernstlich beeinträchtigt

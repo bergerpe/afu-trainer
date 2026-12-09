@@ -24,6 +24,11 @@ Satellitenfernsehen.
 Der Gewinn wächst mit der Fläche: Doppelter Durchmesser bringt 6 dB mehr. Bei 10 GHz hat ein 1-m-Spiegel über
 35 dBi Gewinn. Bei Kurzwelle bräuchte man einen Spiegel von Hunderten Metern – deshalb gibt es dort keine
 Parabolantennen.
+
+Der Erreger muss den Spiegel gleichmäßig **ausleuchten**, sonst geht Gewinn verloren. Bei handelsüblichen
+Satellitenschüsseln sitzt er seitlich versetzt (**Offset-Spiegel**), damit er keinen Schatten auf die Fläche wirft.
+Funkamateure nutzen Parabolspiegel für Mikrowellenverbindungen über Hunderte Kilometer und für EME.
+
 ## Quiz
 - Wo sitzt der Erreger einer Parabolantenne?
   - [x] im Brennpunkt

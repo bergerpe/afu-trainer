@@ -38,13 +38,31 @@ In der Prüfung werden **fünf** davon gefragt.
 
 Man verwendet sie in Telegrafie und auch im **Sprechfunk**, z. B. zum Abschluss: „**73** und auf Wiederhören“.
 
-## Wozu?
-Diese Abkürzungen hörst und liest du in jeder Verbindung, in Telegrafie wie in digitalen Betriebsarten. Sie gelten
-laut AFV als „offene Sprache“ – sind also keine Verschlüsselung.
+## Wozu? B14-42
+Diese Abkürzungen kommen in **jeder Telegrafieverbindung** vor, und in digitalen Betriebsarten wie FT8 oder RTTY
+ebenso. Wer sie kennt, kann eine CW-Verbindung mitlesen, auch wenn er selbst noch langsam morst.
 
-## Hintergrund
-Die meisten stammen aus der Telegrafie, wo jedes gesparte Zeichen Zeit spart. „73“ sagt man nur einmal – „73s“
-(„beste Grüße-e“) ist doppelt gemoppelt. Der Katalog erklärt FB mit „faible“; gebräuchlich ist „fine business“.
+## Hintergrund B14-42
+Die meisten stammen aus der Zeit der **Telegrafie**, als jedes Zeichen Zeit kostete. Aus „please“ wurde PSE, aus
+„your“ UR. Eine typische kurze CW-Verbindung besteht fast nur aus Abkürzungen:
+„CQ CQ DE OE2PDR K“ – „OE2PDR DE DL1ABC K“ – „DL1ABC DE OE2PDR UR RST 599 … K“.
+
+Die Abkürzungen gelten laut AFV als **offene Sprache**, sind also keine Verschlüsselung. Sie sind international:
+Ein Japaner und ein Österreicher können sich damit verständigen, ohne eine gemeinsame Sprache zu sprechen. Der
+Katalog erklärt FB mit „faible“; gebräuchlich ist „fine business“.
+
+## Wozu? B3-30
+„73“ hörst du am Ende fast jeder Verbindung, auch auf 2 m und am Relais. Mit den Grußzahlen klingst du wie ein
+Funkamateur, nicht wie ein CB-Funker.
+
+## Hintergrund B3-30
+Die Zahlen stammen aus einem **Telegrafen-Code des 19. Jahrhunderts**, der für häufige Sätze Nummern vorsah. Erhalten
+haben sich vor allem **73** (viele Grüße) und **88** (Liebe und Küsse). 88 verwendet man nur gegenüber einer
+Funkamateurin oder im Scherz unter Freunden.
+
+„73“ sagt man nur einmal: „73s“ oder „viele 73“ ist doppelt gemoppelt, man hört es trotzdem oft. **CL** (close) sendet
+man, wenn man die Station ganz abschaltet, damit niemand mehr ruft.
+
 ## Quiz
 - Was bedeutet die Abkürzung „73“?
   - [x] viele Grüße

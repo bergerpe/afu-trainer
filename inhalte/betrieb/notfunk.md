@@ -54,14 +54,81 @@ Frequenzen **3,5 / 7,0 / 10,1 / 14,0 / 18,068 / 21,0 / 24,89 MHz** und **144,0 M
 Funkamateure müssen auf Aufforderung der Behörden im Rahmen ihrer Möglichkeiten **unterstützen**. **Übungen** sind
 mindestens **sieben Werktage vorher** dem Fernmeldebüro **schriftlich anzuzeigen**.
 
-## Wozu?
-Ein Notruf hat **absoluten Vorrang** vor jeder anderen Verbindung, auch im Contest. Im
-Notfall entfallen die sonstigen Einschränkungen (Inhalt, Verkehr nur mit Amateurfunkstellen, Internetverbindung).
+## Wozu? B3-08
+Wenn Telefon, Handynetz und Strom ausfallen, funktioniert Amateurfunk oft noch. Dann kannst du mit deinem 2-m-Gerät
+zum **Helfer** werden – und musst wissen, was erlaubt und nötig ist.
 
-## Hintergrund
-Funkamateure sind verpflichtet, auf Aufforderung der Behörden im Rahmen ihrer Möglichkeiten beim Not- und
-Katastrophenfunk zu helfen. **Übungen** müssen **sieben Werktage vorher** schriftlich dem Fernmeldebüro angezeigt
-werden. In Österreich organisiert der ÖVSV einen Notfunkreferenten und regelmäßige Übungen.
+## Hintergrund B3-08
+Notfunk ist ein Ereignis mit **Lebensgefahr**, z. B. ein Unfall am Berg ohne Handyempfang. Katastrophenfunk betrifft
+ein ganzes **Gebiet**, etwa nach Hochwasser, Sturm oder einem großen Stromausfall.
+
+In solchen Fällen entfallen viele Beschränkungen: Funkamateure dürfen dann auch für Hilfsorganisationen und mit
+anderen Funkstellen funken. Der **ÖVSV** hat ein Notfunkreferat und übt regelmäßig mit Behörden und
+Einsatzorganisationen. Auf 2 m und 70 cm gibt es dafür Relais mit **Notstromversorgung**.
+
+## Wozu? B14-33
+Ein Notruf kann jederzeit kommen, auch von einem Schiff oder Flugzeug auf Kurzwelle. Wer die Ankündigung kennt,
+erkennt ihn sofort, auch in einer fremden Sprache.
+
+## Hintergrund B14-33
+**MAYDAY** kommt vom französischen „m'aider“ („helft mir“) und ist seit den 1920er-Jahren international üblich.
+**SOS** wurde 1906 als Notzeichen in Telegrafie festgelegt, weil es leicht zu senden und zu erkennen ist: drei kurz,
+drei lang, drei kurz – ohne Pause dazwischen.
+
+Ein Notruf sollte enthalten: **Wer** ruft (Rufzeichen), **wo** ist der Notfall (möglichst genau), **was** ist passiert
+und **welche Hilfe** wird gebraucht. Wiederhole die wichtigsten Angaben, denn schwache Signale werden leicht
+missverstanden.
+
+## Wozu? B14-34
+Bei einem Notruf zählt jede Minute. Du musst wissen, was du **sofort** tust und was du lassen solltest – etwa auf der
+Frequenz weiterreden.
+
+## Hintergrund B14-34
+Die Pflichten stehen in **§ 148 Abs. 7 TKG**: Funkverkehr unterbrechen, nicht stören, und wenn sonst niemand antwortet,
+selbst antworten. Danach ist es oft am wichtigsten, die **Rettungskräfte** über die Notrufnummer **112** zu
+verständigen und die Angaben genau weiterzugeben.
+
+Schreib alles **sofort** mit: Uhrzeit, Frequenz, Rufzeichen, Ort, Art der Not. Bei Notfunkverkehr ist ein
+**Funktagebuch** mit dem vollständigen Inhalt Pflicht. Bleib auf der Frequenz, bis klar ist, dass Hilfe unterwegs
+ist.
+
+## Wozu? B14-35
+Ein Notruf kann **überall** kommen. Für geplanten **Katastrophenfunk** gibt es aber feste Frequenzen, die man kennen
+und im Gerät speichern sollte.
+
+## Hintergrund B14-35
+Die Katastrophenfunkfrequenzen der AFV liegen jeweils am **Anfang** eines Kurzwellenbands: 3,5 – 7,0 – 10,1 – 14,0 –
+18,068 – 21,0 – 24,89 MHz und 144,0 MHz. Innerhalb Österreichs darf auch der Bereich 430–439,1 MHz genutzt werden.
+
+Daneben gibt es in den IARU-Bandplänen die **Notfunk-Aktivitätszentren**, etwa 3760 kHz, 7110 kHz und 14300 kHz. Auf
+UKW kommen Notrufe meist über **Relais**. Darum lohnt es sich, das Relais der eigenen Region regelmäßig mitzuhören.
+
+## Wozu? B14-47
+Die Begriffe stammen aus dem **See- und Flugfunk**. Auf Kurzwelle oder im Grenzbereich zu diesen Diensten kannst du
+sie hören, und du solltest ihre Bedeutung kennen.
+
+## Hintergrund B14-47
+Die Begriffe kommen aus dem Französischen: **MAYDAY** von „m'aider“, **SECURITE** von „sécurité“ (Sicherheit),
+**PAN PAN** von „panne“ (Panne). Sie werden **dreimal** gesprochen, damit sie auch bei schlechter Verbindung
+erkannt werden.
+
+Es gibt eine Rangfolge: **MAYDAY** (Not) vor **PAN PAN** (Dringlichkeit) vor **SECURITE** (Sicherheit). Mit
+**SILENCE MAYDAY** ordnet die leitende Station Funkstille an; mit „SILENCE FINI“ wird sie wieder aufgehoben. Ein
+**MAYDAY RELAY** sendet, wer einen Notruf gehört hat, den die Rettungsstellen nicht empfangen können.
+
+## Wozu? R-32
+Die Definition bestimmt, **wann** die Ausnahmen gelten: Nur im Not- und Katastrophenfall darfst du Nachrichten für
+Dritte übermitteln und mit Nicht-Amateurfunkstellen funken.
+
+## Hintergrund R-32
+Die Definitionen stehen in **§ 148 TKG 2021**. Der Notfall setzt keine echte Lebensgefahr voraus, es genügt, dass
+die Sicherheit menschlichen Lebens **gefährdet erscheint**. Ein Katastrophengebiet besteht für die **Dauer des
+Katastrophenfalls**.
+
+In diesen Fällen entfallen die Beschränkungen des Nachrichteninhalts, des Verkehrs nur mit Amateurfunkstellen und der
+Internetverbindung. Der Funkamateur ist auf Aufforderung der für den Hilfseinsatz zuständigen Stelle verpflichtet, im
+Rahmen seiner Möglichkeiten zu helfen. **Übungen** müssen **sieben Werktage vorher** schriftlich dem Fernmeldebüro
+angezeigt werden.
 
 ## Merkhilfe
 **Hören – nicht stören – schreiben – helfen.**

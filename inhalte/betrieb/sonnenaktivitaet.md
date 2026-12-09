@@ -28,13 +28,30 @@ sie oft „zu“, und man weicht auf 20 m bis 80 m aus.
 
 ::bild sonnenzyklus | Im Sonnenfleckenmaximum gehen die hohen Kurzwellenbänder weltweit.
 
-## Wozu?
+## Wozu? B14-24
 Bei einem Solar Flux über 150 lohnt es sich, auf 10 m zu rufen; bei 70 bleibt das Band meist leer. Die Werte findest
-du täglich im Internet.
+du täglich im Internet, oft auch als kleine Grafik auf den Websites von Funkamateuren.
 
-## Hintergrund
-Das letzte Maximum des Sonnenfleckenzyklus 25 lag um 2024/2025; bis etwa 2030 nimmt die Aktivität ab. In einem
-Minimum gehen die oberen Bänder kaum, dafür sind 160 m und 80 m besser.
+## Hintergrund B14-24
+**Sonnenflecken** sind kühlere, dunklere Stellen auf der Sonnenoberfläche, an denen starke Magnetfelder austreten. Um
+sie herum ist die Sonne besonders aktiv und strahlt mehr **UV-Licht** ab. Dieses Licht ionisiert die Ionosphäre.
+
+Die **Relativzahl** wird seit dem 18. Jahrhundert aus Beobachtungen gezählt. Der **Solar Flux** wird dagegen täglich
+mit einem Radioteleskop in Kanada gemessen und ist objektiver. Beide Werte steigen und fallen gemeinsam. Für die
+Funkpraxis reicht der Solar Flux: Je höher, desto höher die MUF.
+::foto sonnenflecken | Sonnenflecken, aufgenommen vom Sonnenobservatorium SDO der NASA.
+
+## Wozu? B14-25
+Wer die Zyklen kennt, weiß, was er **in den nächsten Wochen und Jahren** erwarten kann: Geht 10 m bald wieder, oder
+sollte man sich auf die unteren Bänder konzentrieren?
+
+## Hintergrund B14-25
+Das letzte Maximum des **Sonnenfleckenzyklus 25** lag um **2024/2025**; bis etwa 2030 nimmt die Aktivität ab. In einem
+Minimum gehen die oberen Bänder kaum, dafür sind 160 m und 80 m besser. Die Zyklen werden seit etwa 1755 gezählt.
+
+Die **27-Tage-Periode** ist praktisch: Die Sonne dreht sich etwa in 27 Tagen einmal (von der Erde aus gesehen). Ein
+aktives Gebiet, das heute gute Bedingungen bringt, kommt nach rund vier Wochen oft wieder. Viele DXer notieren sich
+deshalb Tage mit besonders guten oder gestörten Bedingungen.
 
 ## Quiz
 - Wie lange dauert ein Sonnenfleckenzyklus etwa?

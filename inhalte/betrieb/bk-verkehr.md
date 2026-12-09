@@ -13,11 +13,18 @@ Empfang** und kann so **während des eigenen Sendens hören**. Die Gegenstation 
 **BK** wird auch als Aufforderung gesendet: „Bitte unterbrechen / ich übergebe ohne volles Rufzeichen“.
 
 ## Wozu?
-BK macht Telegrafieverbindungen flüssig wie ein Gespräch – ohne jedes Mal die Rufzeichen auszutauschen.
+BK macht Telegrafieverbindungen **flüssig wie ein Gespräch**: Man kann einander ins Wort fallen, nachfragen und
+antworten, ohne jedes Mal die Rufzeichen auszutauschen.
 
 ## Hintergrund
-**Vollbreak** (QSK): Empfang sogar zwischen den einzelnen Punkten und Strichen. **Halbbreak**: Der Sender bleibt
-während des Gebens an und schaltet nach einer einstellbaren Pause auf Empfang.
+Beim **Vollbreak** (QSK) hört man sogar zwischen den einzelnen Punkten und Strichen. Der Name kommt von der Q-Gruppe
+**QSK** („Ich kann Sie zwischen meinen Zeichen hören“). Dafür muss der Transceiver sehr schnell zwischen Senden und
+Empfangen umschalten. Moderne Geräte schaffen das elektronisch, ältere Endstufen mit Relais oft nicht.
+
+Beim **Halbbreak** bleibt der Sender während des Gebens an und schaltet erst nach einer einstellbaren Pause auf
+Empfang. Das ist bei Geräten mit mechanischen Relais schonender. In der Praxis sendet man **BK** am Ende eines kurzen
+Durchgangs, etwa für eine schnelle Frage, und die Gegenstation antwortet sofort.
+
 ## Quiz
 - Was ist BK-Verkehr in Telegrafie?
   - [x] Die Station hört zwischen den Zeichen mit, die Gegenstation kann jederzeit unterbrechen.

@@ -19,11 +19,23 @@ status: entwurf
   bekommen.
 
 ## Wozu?
-Sonderrufzeichen wie OE75… zu Jubiläen sind begehrt – sie fallen auf und bringen viele Verbindungen.
+Dein Rufzeichen ist deine **Identität auf dem Band**. Jeder kann damit nachsehen, wer gerade sendet. Darum musst du
+es regelmäßig nennen. Sonderrufzeichen wie OE75… zu Jubiläen sind begehrt: Sie fallen auf und bringen viele
+Verbindungen.
 
 ## Hintergrund
-Wer nach dem Erlöschen der Bewilligung innerhalb von fünf Jahren wieder eine Bewilligung bekommt, erhält auf Wunsch
-sein altes Rufzeichen zurück.
+Das Rufzeichen besteht aus **OE**, einer **Ziffer** für das Bundesland des Wohnsitzes (z. B. 2 für Salzburg, 1 für
+Wien) und einem oder drei Buchstaben. Klubstationen, Relais und Baken haben ein **X** nach der Ziffer, z. B. OE2XZR.
+
+Senden musst du es am **Anfang**, vor dem **Ende** und während der Verbindung wiederholt, bei langen Aussendungen
+**mindestens alle zehn Minuten**, und zwar in der Sendeart, die du gerade benutzt. Bei digitalen Sendearten steht es im
+Adressfeld des Protokolls. Ein fremdes oder kein Rufzeichen zu senden ist eine Verwaltungsübertretung bis 5 000 Euro.
+
+Ein **Sonderrufzeichen** gilt nur für die Dauer des Anlasses, auf begründeten Antrag bis zwei Tage davor und einen Tag
+danach. Klubstationen können es für mehrere überregionale Anlässe bis zu **sechs Monate** bekommen.
+
+Wer nach dem Erlöschen der Bewilligung innerhalb von **fünf Jahren** wieder eine Bewilligung bekommt, erhält auf
+Wunsch sein altes Rufzeichen zurück.
 
 ::bild rufzeichen | Aufbau des Rufzeichens; der Zusatz zeigt, wo und wie man gerade funkt.
 

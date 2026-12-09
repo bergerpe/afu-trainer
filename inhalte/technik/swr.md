@@ -28,17 +28,31 @@ erst auf „vorwärts“ kalibrieren, dann das SWR ablesen. Man verwendet es zum
 
 ::bild swr | Das SWR-Meter kommt zwischen Sender und Kabel. Je mehr zurückläuft, desto höher das SWR.
 
-## Wozu?
-Bevor du eine neue Antenne benutzt oder auf ein anderes Band wechselst, prüfst du das SWR – kurz mit kleiner
-Leistung senden und ablesen. Ein plötzlich schlechtes SWR verrät einen Kabelbruch, Wasser im Stecker oder eine
-verbogene Antenne.
+## Wozu? T34-31
+Ein hohes SWR zeigt, dass mit der **Antenne oder dem Kabel** etwas nicht stimmt. Wer die Auswirkungen kennt, weiß,
+wann er handeln muss und wann ein leicht erhöhtes SWR harmlos ist.
 
-## Hintergrund
+## Hintergrund T34-31
 Sender, Kabel und Antenne sind auf **50 Ω** ausgelegt. Hat die Antenne auf der Sendefrequenz eine andere Impedanz,
-etwa weil sie nicht in Resonanz ist, entsteht eine Reflexion. Zahlen zum Merken: Bei SWR 1:2 werden rund **11 %**,
-bei 1:3 rund **25 %** der Leistung reflektiert.
-Ein **Antennentuner** kann die Fehlanpassung für den Sender ausgleichen – die Antenne selbst wird dadurch aber
-nicht besser.
+etwa weil sie nicht in Resonanz ist, entsteht eine Reflexion. Zahlen zum Merken: Bei SWR 1:2 werden rund **11 %**, bei
+1:3 rund **25 %** der Leistung reflektiert.
+
+Ein SWR von 1:2 ist also **kein Drama**: Fast 90 % der Leistung kommen an. Die reflektierte Leistung ist auch nicht
+verloren. Sie wird an der Senderseite großteils wieder zurückgeworfen. Verluste entstehen vor allem im Kabel, besonders
+bei langen oder dünnen Kabeln und auf UKW.
+
+## Wozu? T34-46
+Das SWR-Meter ist eines der **wichtigsten Messgeräte** in der Station. Bevor du eine neue Antenne benutzt oder auf ein
+anderes Band wechselst, prüfst du das SWR.
+
+## Hintergrund T34-46
+Ein plötzlich schlechtes SWR verrät einen **Kabelbruch**, Wasser im Stecker oder eine verbogene Antenne. Darum lohnt
+es sich, die normalen Werte der eigenen Antennen zu kennen. Viele moderne Transceiver haben ein SWR-Meter eingebaut.
+
+Ein **Antennentuner** kann die Fehlanpassung für den Sender ausgleichen. Die Antenne selbst wird dadurch aber nicht
+besser. Das SWR-Meter zwischen Tuner und Kabel zeigt weiterhin die Fehlanpassung der Antenne, eines zwischen Sender und
+Tuner zeigt das SWR, das der Sender sieht.
+::foto swr-meter | Zwei Stehwellenmessgeräte: Mit dem Schalter wählt man hin- oder rücklaufende Leistung (FWD/REF).
 
 ## Merkhilfe
 **SWR 1:1 – alles geht raus.** Je größer die zweite Zahl, desto mehr kommt zurück.

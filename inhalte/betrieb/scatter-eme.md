@@ -52,16 +52,94 @@ Weil die gestreuten Signale **schwach** sind:
 - **CW** oder **digitale Verfahren** (z. B. **Q65**, JT65), oft in festen Sende-/Empfangsperioden,
 - Verbindungen werden häufig **verabredet** (Skeds).
 
-## Wozu?
-Mit diesen Verfahren reicht 2 m über 1000 km weit – ganz ohne Überreichweiten. Viele beginnen mit Meteorscatter, weil
-dafür eine kleine Yagi und eine Software genügen.
+## Wozu? B3-18
+Mit Scatter reicht 2 m **über den Horizont** hinaus, auch ohne Überreichweiten. Viele beginnen damit, weil eine kleine
+Richtantenne und eine Software genügen.
 
-## Hintergrund
+## Hintergrund B3-18
+„Scatter“ heißt **Streuung**. Ein glatter Spiegel wirft die Welle gezielt zurück, ein rauer Gegenstand verteilt sie in
+alle Richtungen. Nur ein winziger Teil kommt bei der Gegenstation an. Darum braucht man empfindliche Empfänger und
+schmalbandige Verfahren.
+
+Es gibt auch **Rainscatter**: Bei starken Gewittern streuen Regentropfen Mikrowellen, etwa auf 10 GHz. Und
+**Aircraft-Scatter**: Verkehrsflugzeuge reflektieren UKW-Signale für einige Sekunden. Mit Flugradar-Apps kann man
+solche Verbindungen sogar planen.
+
+## Wozu? B3-19
+EME ist die **Königsdisziplin** des UKW-Funks: Dein Signal fliegt zum Mond und zurück. So können Stationen auf
+verschiedenen Kontinenten auf 2 m miteinander funken.
+
+## Hintergrund B3-19
+Der Mond ist ein schlechter Spiegel: Er reflektiert nur etwa **7 %** der auftreffenden Energie und ist rund **384 000
+km** entfernt. Das Echo ist deshalb extrem schwach. Erst mit leistungsfähigen Computern und Verfahren wie **JT65** oder
+**Q65** wurde EME auch für kleinere Stationen möglich.
+
+Funkamateure machen seit den **1950er-Jahren** EME-Versuche; die erste Amateurverbindung über den Mond gelang **1960**.
+Heute schaffen kleine Stationen mit einer einzelnen langen Yagi Verbindungen zu großen Stationen.
+::bild eme | Der Mond ist ein schlechter Spiegel und rund 384 000 km weit weg – deshalb ist das Echo sehr schwach.
+
+## Wozu? B3-20
+Meteorscatter funktioniert **jeden Tag**, nicht nur bei Meteorschauern. Damit erreichst du von Österreich aus auf 2 m
+Stationen in 1000–2000 km Entfernung.
+
+## Hintergrund B3-20
+Täglich verglühen Millionen winziger **Staubkörner** in der Atmosphäre, die meisten kleiner als ein Sandkorn. Jedes
+hinterlässt für kurze Zeit eine **ionisierte Spur**, an der UKW-Wellen reflektiert werden. Morgens gibt es mehr
+Meteore als abends, weil die Erde dann „in Fahrtrichtung“ durchs All fliegt.
+
+Bei großen **Meteorschauern** wie den **Perseiden** (August) oder den **Geminiden** (Dezember) gibt es viel mehr und
+längere Pings. Dann reichen auch kleine Stationen. Wer mithören will, hört manchmal kurze „Pings“ einer fernen Bake.
+
+## Wozu? B3-21
+Tropo-Scatter funktioniert **immer**, unabhängig von Wetter und Jahreszeit. Für Verbindungen über einige 100 km auf
+2 m und 70 cm ist es der Alltag des UKW-DXers.
+
+## Hintergrund B3-21
+Die **Troposphäre** ist die untere Schicht der Atmosphäre, in der sich das Wetter abspielt. Sie ist nie ganz
+gleichmäßig: Temperatur und Feuchte schwanken auf kleinem Raum. An diesen Unterschieden wird ein kleiner Teil der
+Welle gestreut.
+
+Tropo-Scatter ist nicht dasselbe wie **Tropo-Ducting**: Beim Ducting leitet eine Inversionsschicht die Welle wie in
+einem Rohr über große Entfernungen. Das kommt nur bei bestimmten Wetterlagen vor. Scatter ist schwach, aber zuverlässig;
+Ducting ist stark, aber selten.
+
+## Wozu? B14-57
+Scatter-Signale sind **schwach** und kurz. Ohne die passende Betriebstechnik kommt keine Verbindung zustande, auch wenn
+die Ausbreitung vorhanden ist.
+
+## Hintergrund B14-57
+**Skeds** (verabredete Verbindungen) sind bei Scatter üblich. Man vereinbart über das Internet, z. B. über einen
+Chat für UKW-DXer, Zeit, Frequenz und wer zuerst sendet. Dann weiß jeder, wo er hinhören muss.
+
+Die Programme von **Joe Taylor** (WSJT, Nobelpreisträger für Physik und Funkamateur K1JT) haben den UKW-Funk
+revolutioniert. Sie dekodieren Signale, die man mit dem Ohr gar nicht hören kann. Wichtig ist eine **genaue Uhrzeit**
+am Computer, weil die Verfahren in festen Zeitabschnitten senden.
+
+## Wozu? B14-58
+Bei Meteorscatter hast du nur **Bruchteile einer Sekunde** Zeit. Mit festen Perioden und Wiederholungen kommt die
+Verbindung trotzdem zustande.
+
+## Hintergrund B14-58
+Früher sendete man **sehr schnelles CW**, nahm es auf Tonband auf und spielte es langsam ab. Heute erledigt das die
+Software. **MSK144** überträgt kurze Nachrichten in Bruchteilen einer Sekunde und dekodiert sie aus einem einzigen
+Ping.
+
+Die **Perioden** werden vorher abgesprochen: Wer sendet in der ersten, wer in der zweiten? Eine Verbindung gilt
+erst, wenn beide Rufzeichen, Rapport und eine Bestätigung angekommen sind. Das kann von Sekunden bis zu einer Stunde
+dauern.
+
+## Wozu? B14-60
+EME eröffnet **weltweite** UKW-Verbindungen. Mit Klasse 4 und 100 W ist es schwierig, aber mit einer guten Antenne und
+digitalen Verfahren gegen große Stationen möglich.
+
+## Hintergrund B14-60
 Für EME und Meteorscatter auf 2 m und 70 cm erlaubt die FNV der Klasse 1 auf Antrag erhöhte Leistung, wenn
-Richtantennen mit mindestens 15 dBd Gewinn verwendet werden. Klasse 3 und 4 sind auf 100 W begrenzt – für
+Richtantennen mit mindestens 15 dBd Gewinn verwendet werden. Klasse 3 und 4 sind auf 100 W begrenzt. Für
 Meteorscatter reicht das, für EME wird es schwierig.
 
-::bild eme | Der Mond ist ein schlechter Spiegel und rund 384 000 km weit weg – deshalb ist das Echo sehr schwach.
+Die **Laufzeit** von etwa 2,5 Sekunden erlaubt einen Test: Man hört nach dem Senden sein **eigenes Echo** vom Mond.
+Weil sich Mond und Erde bewegen, verschiebt der **Dopplereffekt** die Frequenz, auf 70 cm um über 1 kHz.
+Außerdem dreht sich die Polarisation auf dem Weg (Faraday-Drehung).
 
 ## Quiz
 - Woran wird bei Meteor-Scatter reflektiert?

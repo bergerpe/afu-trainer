@@ -28,13 +28,42 @@ UKW breitet sich **quasioptisch** aus – nötig ist annähernd **Sichtverbindun
 - **beugen** die Wellen an Kanten etwas um das Hindernis herum (Kantenbeugung),
 - **dämpfen** (Bewuchs, Gebäude) – umso stärker, je höher die Frequenz: 70 cm stärker als 2 m.
 
-## Wozu?
-Darum steht ein UKW-Relais auf einem Berg und darum hilft auf 2 m ein Standortwechsel oft mehr als mehr Leistung.
+## Wozu? T34-50
+Funkwellen sind **dasselbe wie Licht**, nur mit größerer Wellenlänge. Wer das versteht, versteht auch, warum UKW sich
+fast wie Licht verhält und warum Antennen so groß sind wie die Welle.
 
-## Hintergrund
-Kurzwelle verhält sich ganz anders: Sie wird an der **Ionosphäre** reflektiert und erreicht so andere Kontinente.
-UKW geht meist durch die Ionosphäre hindurch. Gelegentlich verlängern Sonderbedingungen (Überreichweiten durch
-Inversionen, sporadische E-Schicht) die UKW-Reichweite weit über die Sicht hinaus.
+## Hintergrund T34-50
+Die elektromagnetischen Wellen hat **Heinrich Hertz** 1886 erstmals nachgewiesen. Sie waren schon von James Clerk
+Maxwell vorhergesagt worden. Nach Hertz ist die Einheit der Frequenz benannt.
+
+Die **Wellenlänge** ergibt sich aus Lichtgeschwindigkeit geteilt durch Frequenz: λ = 300 / f (λ in m, f in MHz). Auf
+145 MHz sind das rund 2 m, auf 435 MHz rund 70 cm. Daher kommen die Bandnamen. Eine Antenne arbeitet am besten, wenn
+sie etwa so groß ist wie die halbe oder viertel Wellenlänge.
+
+## Wozu? T34-51
+Die Freiraumausbreitung ist die Grundlage für jede **Reichweitenrechnung**, etwa zu Satelliten oder für die Frage,
+wie viel ein Signal auf dem Weg verliert.
+
+## Hintergrund T34-51
+Die Leistung verteilt sich auf eine Kugelfläche, die mit dem **Quadrat** der Entfernung wächst. Doppelte Entfernung
+heißt also ein Viertel der Leistung. Darum braucht man nicht viel Leistung für große Entfernungen: Wer die Entfernung
+verzehnfacht, verliert 20 dB. Das sind gut drei S-Stufen.
+
+Der **Mond** ist rund 384 000 km entfernt, der Weg hin und zurück fast 770 000 km. Dazu kommt, dass der Mond nur einen
+kleinen Teil der Energie zurückwirft. Darum sind EME-Signale so schwach.
+
+## Wozu? T34-52
+Darum steht ein UKW-Relais auf einem **Berg**, und darum hilft auf 2 m ein Standortwechsel oft mehr als mehr Leistung.
+
+## Hintergrund T34-52
+Beim **Mobilbetrieb** in der Stadt hört man das typische **Flattern**: Das Signal kommt auf mehreren Wegen über
+Hauswände an. Bei jeder Bewegung des Autos ändern sich die Wege, und die Signale löschen sich teilweise aus. Wenn man
+stehen bleibt, verschwindet der Effekt oft.
+
+Auch **hinter** einem Berg ist das Signal nicht ganz weg: An der Bergkante wird die Welle etwas gebeugt
+(**Kantenbeugung**). Darum kann man manchmal eine Station hinter einem Bergrücken hören, auch ohne Sicht. Wald und
+nasse Blätter dämpfen dagegen besonders auf 70 cm stark.
+
 ## Quiz
 - Wie schnell breiten sich elektromagnetische Wellen im freien Raum aus?
   - [x] mit Lichtgeschwindigkeit, etwa 300 000 km/s

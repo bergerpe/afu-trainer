@@ -26,13 +26,32 @@ Senders. Man darf also **nicht mit der angezeigten Frequenz** bis an die Grenze,
 
 ::bild bandgrenze-lsb | Bei LSB liegt das Signal unter der angezeigten Frequenz – an der unteren Bandgrenze also Abstand halten.
 
-## Wozu?
-Die Anzeige zeigt die Trägerfrequenz, nicht die Breite deines Signals. Wer auf 3500,0 kHz in LSB spricht, sendet
-fast vollständig außerhalb des Bandes.
+## Wozu? B3-09
+Auf 2 m sendest du meist in **FM**. Ein FM-Signal ist rund 12–16 kHz breit und liegt **zu beiden Seiten** der
+angezeigten Frequenz. Wer auf 144,000 MHz einstellt, sendet zur Hälfte außerhalb des Bands.
 
-## Hintergrund
-Zur Bandbreite kommen Ungenauigkeiten des Oszillators und Ablesefehler – ein Sicherheitsabstand von einigen kHz ist
-üblich. Die IARU-Bandpläne sehen an den Bandgrenzen ohnehin meist CW- oder Bakenbereiche vor.
+## Hintergrund B3-09
+Die angezeigte Frequenz ist nur die **Mitte** (bei FM) oder der unterdrückte **Träger** (bei SSB). Das Signal ist
+immer breiter. Dazu kommt die **Frequenztoleranz**: Kein Oszillator ist perfekt, besonders ältere Geräte oder
+Geräte bei Kälte driften.
+
+In der Praxis ist das an den 2-m-Grenzen kein großes Problem: Nach dem IARU-Bandplan liegt FM-Betrieb weit weg von
+144 und 146 MHz. An den Bandrändern liegen Satelliten- und CW-Bereiche. Wichtig wird die Regel, wenn du absichtlich nahe an
+die Grenze gehst, etwa bei Satellitenbetrieb oder beim Testen.
+
+## Wozu? B14-52
+Auf Kurzwelle wird oft **direkt an der Bandgrenze** gearbeitet, etwa von DX-Stationen. Wer dort mit dem falschen
+Seitenband sendet, liegt mit seinem Signal schon außerhalb des Bands.
+
+## Hintergrund B14-52
+Die Regel ist einfach: Die angezeigte Frequenz zeigt bei SSB den **unterdrückten Träger**. Bei **LSB** liegt das
+Signal darunter, bei **USB** darüber. Unter 10 MHz ist LSB üblich, darüber USB. Darum ist an der **unteren**
+Grenze von 80 m (3500 kHz) Vorsicht mit LSB geboten und an der **oberen** Grenze von 10 m (29,7 MHz) mit USB.
+
+Zur Signalbreite kommen die Ungenauigkeit des Oszillators und **Ablesefehler**. Ein Sicherheitsabstand von einigen
+kHz ist üblich. Die IARU-Bandpläne sehen an den unteren Bandgrenzen ohnehin meist CW-Bereiche vor. Auch CW braucht
+etwas Abstand, aber nur wenige hundert Hertz.
+
 ## Quiz
 - Du sendest LSB im 80-m-Band. Welche angezeigte Frequenz ist an der unteren Bandgrenze gerade noch erlaubt?
   - [x] etwa 3503 kHz

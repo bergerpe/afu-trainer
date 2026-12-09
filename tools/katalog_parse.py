@@ -71,6 +71,9 @@ KORREKTUREN = {
                   'Frequenzbändern zugewiesen sind (5 Beispiele)'],
     ('B14', 42): ['Was bedeuten die folgenden Abkürzungen? (5 Abkürzungen aus der folgenden Liste)'] + ['- ' + a for a in ABK],
     ('B14', 43): ['Wie wirkt sich Polarisationsfading auf den Kurzwellenbetrieb aus?'],
+    # B3-27 läuft über zwei Zeilen („… Q - Gruppen:“ / „QSO - QSY - QRL.“); die 2. Zeile gehört zu 27, nicht zu 28
+    ('B3', 27): ['Erklären Sie die Bedeutung der auch im Sprechfunk verwendeten Q - Gruppen: QSO - QSY - QRL.'],
+    ('B3', 28): ['analog : QRM - QRB - QSB'],
 }
 for f in fragen:
     f.pop('offen', None)

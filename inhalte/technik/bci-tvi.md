@@ -22,14 +22,31 @@ ist.
 - **Am gestörten Gerät**: **Hochpassfilter** im Antennenkabel, **Ferritkerne** auf Leitungen (Netz, Lautsprecher),
   **Netzfilter**.
 
-## Wozu?
-Störungen beim Nachbarn sind der häufigste Konflikt im Amateurfunk. Wer die Ursache kennt, kann sie meist mit
-einem Filter für ein paar Euro beheben – und bleibt beliebt.
+## Wozu? T34-42
+Störungen beim Nachbarn sind der **häufigste Konflikt** im Amateurfunk. Wer weiß, woher sie kommen, kann ruhig
+reagieren, statt sich zu streiten.
 
-## Hintergrund
-Zuerst prüft man, ob der Sender sauber ist (Dummy-Load-Test: stört es auch dann?). Ist der Sender sauber, liegt das
-Problem in der mangelnden Störfestigkeit des gestörten Geräts. Heute stören umgekehrt oft Plasmafernseher,
-Solaranlagen und Netzteile den Amateurfunkempfang.
+## Hintergrund T34-42
+Früher, zur Zeit der Röhrenfernseher und Dachantennen, war **TVI** ein großes Thema. Manche Funkamateure sendeten
+abends nicht, weil der Nachbar sonst kein Bild hatte. Heute kommt Fernsehen meist über Kabel, Satellit oder Internet,
+und TVI ist seltener.
+
+Häufiger sind heute Störungen von **Audiogeräten**: Lautsprecher, Telefone, Gegensprechanlagen. Ihre Leitungen wirken
+wie Antennen. Die HF wird an einem Transistor gleichgerichtet, und man hört die eigene Stimme aus dem Lautsprecher.
+Der Sender ist dann meist **nicht** schuld, sondern das Gerät ist nicht störfest genug.
+
+## Wozu? T34-43
+Mit einem **Filter für ein paar Euro** lässt sich ein Streit mit dem Nachbarn oft beenden. Wichtig ist, zuerst die
+Ursache zu finden.
+
+## Hintergrund T34-43
+Zuerst prüft man, ob der **Sender sauber** ist: Stört es auch, wenn man auf eine Kunstantenne sendet? Tritt die
+Störung nur auf einem Band auf? Ist der Sender sauber, liegt das Problem an der Störfestigkeit des gestörten Geräts.
+
+**Ferritkerne** (Klappferrite) auf Lautsprecher-, Netz- oder Netzwerkkabeln sind die häufigste Lösung. Sie dämpfen die
+HF auf dem Kabelmantel. In hartnäckigen Fällen hilft das **Fernmeldebüro**: Es kann messen und klären, woran es liegt.
+Heute stören übrigens oft umgekehrt Netzteile, LED-Lampen und Solaranlagen den Amateurfunkempfang.
+
 ## Quiz
 - Was bedeutet TVI?
   - [x] Störung des Fernsehempfangs

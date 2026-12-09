@@ -24,18 +24,37 @@ Der **Halbwellendipol** ist ein in der Mitte gespeister Leiter von etwa **λ/2**
 
 Ist die Resonanz zu tief, ist die Antenne **zu lang** (kürzen); ist sie zu hoch, ist sie **zu kurz**.
 
-## Wozu?
-Der Dipol ist die einfachste gute Antenne und die Bezugsgröße für alle anderen – „7 dBd“ bei einer Yagi heißt:
-7 dB mehr als ein Dipol in Hauptrichtung.
+## Wozu? T34-32
+Der Dipol ist die einfachste gute Antenne und die **Bezugsgröße** für alle anderen. „7 dBd“ bei einer Yagi heißt: 7 dB
+mehr als ein Dipol in Hauptrichtung.
 
-## Hintergrund
-Faustformel für die Länge: λ/2 in Metern ≈ 142,5 / f in MHz (mit Verkürzung durch Drahtdicke und Enden). Für 7,1 MHz
-ergibt das rund 20 m. Ist der Dipol zu lang, liegt die Resonanz zu tief – dann kürzt man ihn.
+## Hintergrund T34-32
+Im Dipol schwingt der Strom hin und her wie Wasser in einer Wanne: In der **Mitte** ist der Strom am größten und die
+Spannung am kleinsten, an den **Enden** ist es umgekehrt. Darum speist man ihn in der Mitte, wo der Widerstand mit
+rund 73 Ω gut zu einem 50-Ω-Kabel passt.
 
+Die Angabe **dBi** bezieht sich auf einen gedachten **Kugelstrahler**, der in alle Richtungen gleich strahlt. Ihn gibt es
+in Wirklichkeit nicht. Ein Dipol hat 2,15 dBi. Wer Antennen vergleicht, muss also darauf achten, ob dBd oder dBi
+angegeben ist; Werbeangaben nutzen gern die größere Zahl.
 ::bild dipol | In der Mitte großer Strom und kleine Spannung (73 Ω), an den Enden umgekehrt. Abgestrahlt wird quer zum Draht.
+
+## Wozu? T34-45
+Eine Antenne arbeitet am besten bei **Resonanz**. Wenn du eine Antenne selbst baust, musst du sie auf die gewünschte
+Frequenz abstimmen.
+
+## Hintergrund T34-45
+Faustformel für die Länge eines Dipols: **λ/2 in Metern ≈ 142,5 / f in MHz**. Darin ist eine Verkürzung von etwa 5 %
+enthalten, die durch die Drahtdicke und die Enden entsteht. Für 3,7 MHz ergibt das rund 38,5 m, für 145 MHz knapp
+1 m.
+
+Man schneidet den Draht zunächst etwas **länger** und kürzt dann schrittweise. Abschneiden geht leicht, Verlängern
+nicht. Ein **Antennenanalysator** ist dafür das bequemste Werkzeug: Er zeigt die Resonanz sofort auf einem Display,
+ohne dass man senden muss.
+::foto antennenanalysator | Ein Antennenanalysator misst das SWR ohne zu senden – hier 1,42 auf 14,070 MHz.
 
 ## Merkhilfe
 **Lang = tief**: Längere Antenne, niedrigere Resonanzfrequenz.
+
 ## Quiz
 - Wie lang ist ein Halbwellendipol?
   - [x] etwa λ/2

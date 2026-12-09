@@ -20,19 +20,33 @@ Für die Funkdienste ist der Sektor **ITU-R** (Radiocommunication) zuständig. E
 - erarbeitet in **Studienkommissionen** technische Empfehlungen und
 - führt über das **Radiocommunication Bureau (BR)** das Internationale Frequenzregister.
 
-## Wozu?
+## Wozu? R-02
 Funkwellen halten sich an keine Grenze. Dass du auf 2 m in Österreich dieselben Frequenzen nutzt wie ein
-Funkamateur in Japan, ist das Ergebnis der ITU. Auch die Landeskenner in den Rufzeichen (OE für Österreich)
-teilt die ITU zu.
+Funkamateur in Japan, und dass dein Rufzeichen mit **OE** beginnt, verdankst du der ITU.
 
-## Hintergrund
-Die ITU wurde 1865 als Internationaler Telegraphenverein gegründet und ist damit eine der ältesten
-internationalen Organisationen. Alle paar Jahre tagt die **Weltfunkkonferenz (WRC)**; dort wird die VO Funk
-geändert, zum Beispiel wenn ein Funkdienst ein neues Band bekommt.
+## Hintergrund R-02
+Die ITU wurde **1865 in Paris** als Internationaler Telegraphenverein gegründet und ist damit eine der ältesten
+internationalen Organisationen der Welt – älter als die UNO, deren Sonderorganisation sie heute ist. Mitglieder sind
+fast alle Staaten der Erde.
 
-Die Welt ist für die Frequenzzuweisung in **drei Regionen** geteilt: Region 1 (Europa, Afrika, Naher Osten,
-nördliches Asien), Region 2 (Amerika) und Region 3 (übriges Asien, Ozeanien). Deshalb ist zum Beispiel das
-40-m-Band in Europa schmäler als in Amerika.
+Die drei Sektoren teilen sich die Arbeit: **ITU-R** kümmert sich um Funk und Frequenzen, **ITU-T** um technische
+Normen der Telekommunikation, **ITU-D** um den Ausbau der Telekommunikation in Entwicklungsländern. Für
+Funkamateure ist vor allem ITU-R wichtig. Die **IARU**, der internationale Dachverband der Amateurfunkverbände,
+vertritt dort die Interessen der Funkamateure.
+
+## Wozu? R-54
+Wenn ein Band für Funkamateure erweitert, eingeschränkt oder neu geschaffen wird, passiert das bei der ITU-R. Die
+Bänder, auf denen du funkst, sind das Ergebnis solcher Entscheidungen.
+
+## Hintergrund R-54
+Die **Weltfunkkonferenz (WRC)** tagt alle paar Jahre und ändert die VO Funk. Ein bekanntes Beispiel für Funkamateure:
+Das **60-m-Band** wurde auf der WRC 2015 weltweit neu (sekundär) zugewiesen; die Erweiterung des 40-m-Bands in
+Europa auf 7,0–7,2 MHz wurde auf der WRC 2003 beschlossen.
+
+Damit eine WRC entscheiden kann, braucht es Vorarbeit: In den **Studienkommissionen** prüfen Fachleute, ob sich zum
+Beispiel ein neuer Funkdienst mit den bestehenden verträgt. Das **Radiocommunication Bureau** in Genf erledigt die
+laufende Arbeit. Für die Zuweisung ist die Welt in **drei Regionen** geteilt: Europa und Afrika bilden Region 1,
+Amerika Region 2, der Rest Asiens und Ozeanien Region 3.
 
 ## Merkhilfe
 **I**nternational – **T**elekommunikation – **U**nion; Sitz in Genf, wie viele UNO-Organisationen.

@@ -29,14 +29,39 @@ Man beurteilt die Aussendung nach dem **RST-System** und teilt sie als **Rapport
 Sprechfunk z. B. „**59**“, Telegrafie „**599**“. Dazu kann man **Auffälligkeiten** melden: Fading (QSB), Störungen
 (QRM, QRN), Brumm, Verzerrung, Splatter.
 
-## Wozu?
-Der Rapport sagt deiner Gegenstation, wie gut sie ankommt – damit kann sie Antenne, Leistung oder Mikrofon
-beurteilen. Außerdem gehört er zum „Minimum“ einer gültigen Verbindung, etwa für QSL-Karten und Contests.
+## Wozu? B3-06
+Der Rapport sagt deiner Gegenstation, **wie gut sie ankommt**. Damit kann sie Antenne, Leistung oder Mikrofon
+beurteilen. Außerdem gehört er zum Minimum einer gültigen Verbindung.
 
-## Hintergrund
-Nach der IARU-Empfehlung entspricht **S9** auf Kurzwelle 50 µV an 50 Ω (−73 dBm), auf UKW 5 µV (−93 dBm). Über
-S9 wird in dB angegeben: „S9 + 20 dB“. Viele S-Meter sind allerdings ungenau geeicht – ein S-Wert ist eher eine
-Schätzung. In Contests hört man fast immer „59“, unabhängig vom tatsächlichen Signal; das ist dort Formsache.
+## Hintergrund B3-06
+Das **RST-System** wurde **1934** in den USA eingeführt und ist heute weltweit üblich. Die **Lesbarkeit** zählt dabei
+mehr als die Stärke: Ein schwaches, aber klares Signal (R5 S3) ist besser zu verstehen als ein starkes, verzerrtes.
+
+Ein ehrlicher Rapport ist hilfreich. Gib bei UKW-FM ruhig Hinweise wie „du rauschst etwas“ oder „Ton ist dumpf“. Auf
+FM ist die S-Skala weniger aussagekräftig, weil der Empfänger ab einer gewissen Stärke rauschfrei klingt.
+
+## Wozu? B3-07
+Das **S-Meter** ist auf deinem Funkgerät. Wenn du weißt, was eine S-Stufe bedeutet, kannst du Antennen vergleichen
+und einschätzen, wie viel mehr Leistung bringt.
+
+## Hintergrund B3-07
+Weil eine S-Stufe **6 dB** sind, braucht man für eine S-Stufe mehr **viermal so viel Leistung**. Aus 25 W werden 100
+W, und das S-Meter der Gegenstation steigt nur um eine Stufe. Eine bessere Antenne bringt oft mehr.
+
+Nach der IARU-Empfehlung entspricht **S9** auf Kurzwelle 50 µV an 50 Ω (−73 dBm), auf UKW 5 µV (−93 dBm). Viele
+S-Meter sind allerdings ungenau geeicht, besonders bei schwachen Signalen. Ein S-Wert ist darum eher eine Schätzung.
+
+## Wozu? B14-69
+Auf Kurzwelle mit Telegrafie gibst du einen **dreistelligen** Rapport. Mit Zusätzen wie QSB oder QRM sagst du der
+Gegenstation, was sie verbessern kann und was nicht an ihr liegt.
+
+## Hintergrund B14-69
+Der **T-Wert** (Ton) stammt aus der Zeit, als Sender oft unsauber waren: Brumm vom Netzteil oder ein „zirpender“ Ton
+zeigte Mängel. Heute ist fast jeder Ton **T9**. Ein schlechterer T-Wert ist ein wichtiger Hinweis, dass etwas am
+Sender nicht stimmt.
+
+Im **Contest** hört man fast immer „59“ oder „599“, unabhängig vom tatsächlichen Signal. Dort ist der Rapport
+Formsache. Bei digitalen Verfahren wie FT8 wird statt RST ein Rauschabstand in **dB** gemeldet, z. B. „−12“.
 
 ## Merkhilfe
 **R**eadability bis **5**, **S**trength bis **9**, **T**one nur für CW.

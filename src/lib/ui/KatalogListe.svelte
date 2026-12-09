@@ -22,20 +22,20 @@
     Die Prüfer formulieren frei, orientieren sich aber daran. Tippe eine Frage an, um ihre Lernkarte zu öffnen.</p>
   {#each teileFuer(settings.ziel) as t (t)}
     <details open={offen.includes(t)} ontoggle={(e) => umschalten(t, e)}>
-      <summary><span>{TEILE[t].titel}</span><span class="n">{TEILE[t].fragen}</span></summary>
+      <summary><span>{TEILE[t].abschnitt} {TEILE[t].titel}</span><span class="n">{TEILE[t].fragen}</span></summary>
       <ol>
         {#each fragen.filter((f) => f.teil === t) as f (f.id)}
           <li>
             {#if einheit(f.id)}
               <button class="frage" id={`katalog-${f.id}`} onclick={() => oeffne(f.id)}>
-                <span class="id">{f.id}</span>
+                <span class="id">{String(f.nr).padStart(2, '0')}</span>
                 <span>{f.frage}
                   {#if f.liste}<span class="liste">{f.liste.map((l) => l.kuerzel).join(' · ')}</span>{/if}
                 </span>
               </button>
             {:else}
               <div class="frage">
-                <span class="id">{f.id}</span>
+                <span class="id">{String(f.nr).padStart(2, '0')}</span>
                 <span>{f.frage} <span class="liste">Noch keine Lernkarte.</span></span>
               </div>
             {/if}

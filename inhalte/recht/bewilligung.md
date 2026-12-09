@@ -45,13 +45,71 @@ sie einen **Stationsverantwortlichen** namhaft machen.
 
 Voraussetzung ist die bestandene **Amateurfunkprüfung**. Die Bewilligung teilt dann auch das **Rufzeichen** zu.
 
-## Wozu?
-Wer umzieht, muss das Fernmeldebüro **vorher** informieren – sonst funkt er vom neuen Standort ohne Bewilligung.
+## Wozu? R-09
+Eine Bewilligung gilt nicht ewig. Damit du nicht plötzlich ohne Bewilligung funkst, solltest du wissen, wann sie
+endet – und dass eine **rechtzeitige Mitteilung** reicht, um sie zu verlängern.
 
-## Hintergrund
-Früher waren Amateurfunkbewilligungen unbefristet. Seit 2018 sind sie befristet; alte Bewilligungen erlöschen
-gestaffelt nach Erteilungsjahr zwischen 2024 und 2029 (§ 212 Abs. 8 TKG 2021) und müssen neu beantragt werden.
-Das Rufzeichen kann man innerhalb von fünf Jahren nach dem Erlöschen zurückbekommen.
+## Hintergrund R-09
+Bis 2018 galten Amateurfunkbewilligungen in Österreich **unbefristet**. Seit dem neuen Telekommunikationsrecht sind
+sie auf höchstens **zehn Jahre** befristet. Ältere Bewilligungen laufen gestaffelt nach dem Jahr ihrer Erteilung
+zwischen 2024 und 2029 aus und müssen neu beantragt werden.
+
+Ein **Widerruf** ist die Ausnahme und trifft nur, wer grob oder wiederholt gegen Vorschriften verstößt oder die
+Gebühren nicht bezahlt. Wer das Hobby aufgibt, kann auch selbst **verzichten**. Das eigene **Rufzeichen** ist
+nicht sofort verloren: Wer **innerhalb von fünf Jahren** wieder eine Bewilligung bekommt, erhält auf Wunsch sein altes
+Rufzeichen zurück.
+
+## Wozu? R-11
+Nicht jedes Funkgerät braucht einen Antrag: Dein WLAN-Router oder ein PMR446-Handfunkgerät darf jeder betreiben. Für
+den Amateurfunk brauchst du dagegen eine **Einzelbewilligung** – und dafür die Prüfung.
+
+## Hintergrund R-11
+Der Gedanke dahinter: Das Funkspektrum ist begrenzt, und Störungen können gefährlich werden – etwa im Flugfunk.
+Deshalb braucht jeder Sender eine Rechtsgrundlage. Für Massenprodukte mit geringer Leistung und festen Frequenzen
+wäre ein Einzelantrag aber unsinnig; sie sind per **Verordnung allgemein bewilligt**.
+
+Funkamateure dagegen dürfen viel: hohe Leistungen, viele Bänder, selbstgebaute Geräte. Das setzt Wissen voraus, das
+in der Prüfung nachgewiesen wird. Deshalb gibt es die persönliche Bewilligung. Kaufen und besitzen darfst du ein
+Amateurfunkgerät übrigens auch ohne Bewilligung – nur **senden** darfst du damit erst mit Bewilligung.
+
+## Wozu? R-12
+Umzug geplant? Dann gehört das Fernmeldebüro auf die To-do-Liste – **vorher**, nicht nachher. Sonst funkst du vom
+neuen Zuhause aus ohne gültige Bewilligung.
+
+## Hintergrund R-12
+Der Standort steht in der Bewilligung, weil er für die Behörde wichtig ist: Bei einer Störung muss sie wissen, wo
+welche Station steht. Außerdem hängt am Standort, ob du zum Beispiel in der Nähe einer Grenze oder eines sensiblen
+Funkdienstes sendest.
+
+Für kurze Zeiten gibt es die Ausnahme von **drei Monaten**: Urlaub, Ferienhaus, Fieldday mit der festen Station –
+das geht ohne neue Bewilligung. Für mobile und portable Stationen gilt ohnehin das ganze Bundesgebiet.
+
+## Wozu? R-26
+Das sind die Hürden auf deinem Weg zur eigenen Bewilligung: **14 Jahre alt** und **Prüfung bestanden**. Mehr braucht
+es nicht – keine Mitgliedschaft, keine Ausbildung, kein bestimmter Beruf.
+
+## Hintergrund R-26
+Viele beginnen schon als Jugendliche: Wer vorher lernt, kann gleich nach dem **14. Geburtstag** die eigene
+Bewilligung beantragen. Eine Altersgrenze nach oben gibt es nicht.
+
+Wer im Ausland geprüft wurde, muss in Österreich nicht noch einmal antreten, wenn das Zeugnis **anerkannt** wird –
+etwa ein harmonisiertes Prüfungszeugnis nach der CEPT-Empfehlung **T/R 61-02** (HAREC). Für Vereine gilt: Sie erhalten eine Bewilligung für eine **Klubfunkstelle**, wenn sie einen
+Stationsverantwortlichen benennen, der selbst die Voraussetzungen erfüllt.
+
+## Wozu? R-27
+Nach der bestandenen Prüfung kommt der Antrag. Hier steht, was hineingehört – damit dein Rufzeichen nicht wegen
+einer fehlenden Angabe auf sich warten lässt.
+
+## Hintergrund R-27
+Der Antrag geht **schriftlich** an das **Fernmeldebüro**; die Formulare stehen auf dessen Website. Die Angaben dienen
+dazu, die Station eindeutig einer Person und einem Ort zuzuordnen: Name, Geburtsdatum, Hauptwohnsitz und Standort.
+
+Mit der **Leistungsstufe** legst du fest, mit welcher Sendeleistung du höchstens funken willst – im Rahmen dessen,
+was deine Klasse erlaubt. Mehr Leistung bedeutet auch mehr Verantwortung, etwa für die Grenzwerte elektromagnetischer
+Felder in der Umgebung der Antenne. Im Antrag kannst du einen **Wunsch für dein Rufzeichen** angeben, einen Anspruch
+darauf gibt es aber nicht.
+Mit der Bewilligung bekommst du dein **Rufzeichen** zugeteilt, etwa OE2… für Salzburg.
+
 ## Quiz
 - Wie lange gilt eine Amateurfunkbewilligung?
   - [x] zehn Jahre, dann ist eine Verlängerung nötig

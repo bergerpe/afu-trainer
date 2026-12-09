@@ -25,6 +25,11 @@ befestigte Antenne kann sich während der Fahrt lösen.
 Die 5/8-λ-Antenne hat gegenüber λ/4 etwa 3 dB Gewinn durch einen flacheren Abstrahlwinkel, ist aber länger. Bei
 Kurzwelle ist ein Mobilstrahler im Verhältnis zur Wellenlänge sehr kurz – Wirkungsgrade um wenige Prozent auf 80 m
 sind normal.
+
+Ein **Magnetfuß** ist praktisch, aber das Gegengewicht ist dann nur kapazitiv mit der Karosserie gekoppelt. Auf UKW
+reicht das gut, auf Kurzwelle verschlechtert es den Wirkungsgrad. Achte auch auf die Höhe in Garagen und
+Waschanlagen. Und Antennen am Fahrzeug dürfen keine Gefahr für andere Verkehrsteilnehmer sein.
+
 ## Quiz
 - Wo montiert man eine Mobilantenne am besten?
   - [x] hoch und mittig auf dem Autodach

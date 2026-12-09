@@ -28,14 +28,33 @@ Mehrere Dipole oder Yagis werden zu **Gruppen** zusammengeschaltet („**gestock
 Jede Verdopplung der Antennenzahl bringt bei richtigem Abstand und gleichphasiger Speisung bis zu knapp **3 dB** mehr
 Gewinn.
 
-## Wozu?
-Mit einer Yagi hörst und erreichst du Stationen in eine Richtung deutlich besser und blendest Störungen von hinten
-aus. Für Satelliten, EME und Contest werden mehrere Yagis gestockt.
+## Wozu? T34-34
+Mit einer Yagi hörst und erreichst du Stationen in **eine Richtung** deutlich besser und blendest Störungen von hinten
+aus. Für SSB und CW auf 2 m und 70 cm ist sie die Standardantenne.
 
-## Hintergrund
-Mehr Elemente bedeuten mehr Gewinn, aber einen schmaleren Strahl – man muss genauer drehen. Eine Verdopplung der
-Antennen (richtig gestockt) bringt theoretisch knapp 3 dB. Der Gewinn kommt nicht aus dem Nichts: Die Antenne
-verteilt dieselbe Leistung nur anders im Raum.
+## Hintergrund T34-34
+Die Antenne ist nach den Japanern **Hidetsugu Yagi** und **Shintaro Uda** benannt, die sie in den 1920er-Jahren
+entwickelten. Reflektor und Direktoren sind nicht angeschlossen. Sie nehmen Energie vom Strahler auf und strahlen sie
+so wieder ab, dass sich die Wellen nach vorne verstärken und nach hinten auslöschen.
+
+Mehr Elemente bedeuten mehr Gewinn, aber einen **schmaleren** Strahl. Man muss genauer drehen. Eine Yagi für 2 m mit
+etwa 10 Elementen ist rund 4 m lang und hat etwa 10 dBd Gewinn. Die gleiche Yagi für 70 cm ist nur ein Drittel so
+lang.
+::foto kw-yagi | Eine Yagi für Kurzwelle: Reflektor, Strahler und Direktor sind hier mehrere Meter lang.
+
+## Wozu? T34-35
+Für **Satelliten**, EME und Contests werden mehrere Yagis gestockt. So erreicht man Gewinne, die eine einzelne Antenne
+nicht schafft.
+
+## Hintergrund T34-35
+Eine Verdopplung der Antennen bringt bei richtigem Abstand theoretisch knapp **3 dB**, also doppelte Leistung in
+Hauptrichtung. Der Gewinn kommt nicht aus dem Nichts: Die Antenne verteilt dieselbe Leistung nur anders im Raum.
+
+Für **Tropo** und den normalen UKW-Betrieb stockt man gern **übereinander**: Das bringt einen flacheren Strahl
+Richtung Horizont, ohne dass man genauer drehen muss. Für **EME** werden oft 4, 8 oder noch mehr Yagis zu großen
+Gruppen zusammengeschaltet. Wichtig ist, dass alle Antennen **gleichphasig** gespeist werden, also mit gleich langen
+Kabeln.
+
 ## Quiz
 - In welche Richtung strahlt eine Yagi-Antenne?
   - [x] in Richtung der Direktoren

@@ -40,14 +40,56 @@ aber stärker:
 - **Dämpfung** durch **Hindernisse, Bewuchs** und Gebäude,
 - dafür sind **Richtantennen** mit hohem Gewinn kleiner, und **Tropo-Überreichweiten** sind häufig.
 
-## Wozu?
-Ein Handfunkgerät auf dem Gipfel erreicht mehr als eine Feststation im Tal. Vor einer Bergtour mit Funk lohnt ein
-Blick auf das Geländeprofil.
+## Wozu? B14-15
+Die Fresnelzone erklärt, warum eine UKW-Verbindung schwach sein kann, **obwohl** man die Gegenstation sieht. Mit einem
+Geländeschnitt planst du Verbindungen vom Berg aus.
 
-## Hintergrund
+## Hintergrund B14-15
 Die Fresnelzone ist in der Mitte der Strecke am dicksten und wird mit kürzerer Wellenlänge schmäler. Auf 2 m und
-50 km Entfernung hat sie in der Mitte einen Radius von etwa 160 m – ein Hügel weit unter der Sichtlinie kann
+50 km Entfernung hat sie in der Mitte einen Radius von etwa **160 m**. Ein Hügel weit unter der Sichtlinie kann also
 schon stören.
+
+Einen **Geländeschnitt** erstellst du heute mit Online-Werkzeugen: Zwei Standorte eingeben, und das Programm zeichnet
+das Höhenprofil mit Sichtlinie und Fresnelzone. Dabei wird auch die **Erdkrümmung** berücksichtigt, die auf 50 km
+schon fast 50 m ausmacht.
+
+## Wozu? B14-66
+Ein Handfunkgerät auf dem **Gipfel** erreicht mehr als eine Feststation im Tal. Vor einer Bergtour mit Funk lohnt
+sich ein Blick auf die Karte.
+
+## Hintergrund B14-66
+Die **Sichtweite** wächst mit der Wurzel der Höhe: Von 2 m Höhe sieht man etwa 5 km weit, von einem 1000 m hohen Berg
+über 110 km, von 3000 m rund 200 km. Darum sind Portabelstationen auf Bergen im UKW-Contest so beliebt.
+
+Österreich hat dafür ideale Bedingungen: Viele Gipfel sind gut erreichbar. Es gibt sogar Diplome für Verbindungen von
+Gipfeln, etwa **SOTA** (Summits on the Air). Dort zählen Verbindungen, die man von einem Berg aus mit tragbarer
+Ausrüstung macht.
+
+## Wozu? B3-26
+Mit diesem Wissen holst du aus deinem 2-m-Gerät **mehr Reichweite** heraus, oft ohne neues Geld: höher hinaus,
+bessere Antenne, kürzeres Kabel, SSB statt FM.
+
+## Hintergrund B3-26
+Die Faktoren wirken **zusammen**, und der Standort ist meist der wichtigste. Danach kommt die Antenne: Eine Yagi mit
+10 dB Gewinn wirkt wie zehnfache Leistung, und zwar beim Senden **und** Empfangen. Mehr Leistung hilft dagegen nur in
+einer Richtung.
+
+Auf 2 m spielt die **Polarisation** eine große Rolle: FM-Stationen und Relais arbeiten **vertikal**, SSB- und
+CW-Stationen meist **horizontal**. Ist die Polarisation falsch, verliert man rund 20 dB und mehr. Darum hört man mit der
+Mobilantenne manche starke SSB-Station kaum.
+
+## Wozu? B3-32
+70 cm ist anders als 2 m: Kabel und Hindernisse kosten mehr, dafür sind Antennen kleiner. Wer das weiß, wählt das
+passende Band für jede Aufgabe.
+
+## Hintergrund B3-32
+Die Kabelverluste steigen mit der **Frequenz**. Ein dünnes Kabel (RG-58) verliert auf 20 m Länge bei 70 cm schon mehr
+als die Hälfte der Leistung. Darum verwendet man auf 70 cm dickere, verlustarme Kabel und hält sie kurz.
+
+Dafür ist eine Yagi für 70 cm nur ein Drittel so lang wie eine für 2 m mit gleichem Gewinn. In der Stadt dringt 70 cm
+oft besser in Gebäude ein, weil die Wellen durch Fenster und kleine Öffnungen passen. Darum nutzen Behörden und
+Firmen gern den Bereich um 400 MHz.
+
 ## Quiz
 - Was ist die Fresnelzone?
   - [x] ein ellipsenförmiger Raum um die Sichtlinie, der frei bleiben sollte

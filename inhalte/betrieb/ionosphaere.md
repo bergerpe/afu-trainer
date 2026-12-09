@@ -37,15 +37,55 @@ Nahe dem **Äquator** steht die Sonne höher – die Ionisierung ist **stärker*
 oft gut. In **hohen Breiten** (Polargebiete) ist sie schwächer, und **Polarlichter** sowie zusätzliche **Absorption**
 stören: Verbindungen **über die Pole** sind oft schlecht oder brechen ab.
 
-## Wozu?
+## Wozu? B14-14
+Auf **2 m** und **70 cm** sendest du normalerweise durch die Ionosphäre hindurch. Gelegentlich spiegelt sie aber doch.
+Dann reicht dein Signal plötzlich 1000 km und mehr. Wer das weiß, achtet auf solche Gelegenheiten.
+
+## Hintergrund B14-14
+Ob eine Welle zurückkommt, hängt von der **Elektronendichte** ab. Für UKW ist die normale Ionosphäre zu dünn. Nur
+besondere Ereignisse erzeugen genug Dichte: **Sporadic-E**-Wolken im Sommer, Polarlicht oder im Sonnenfleckenmaximum
+die F2-Schicht auf 6 m.
+
+Dass UKW die Ionosphäre durchdringt, ist auch ein Vorteil: Nur so funktionieren **Satellitenfunk** und
+**Erde-Mond-Erde-Verbindungen**. Auch Meteore hinterlassen kurzzeitig ionisierte Spuren, an denen UKW-Signale für
+Sekunden reflektiert werden (Meteorscatter).
+
+## Wozu? B14-21
 Die Ionosphäre ist der „Spiegel“ der Kurzwelle. Wer ihre Schichten kennt, versteht, warum dasselbe Band morgens,
 mittags und nachts völlig unterschiedlich klingt.
 
-## Hintergrund
-Die Ionisierung hängt am UV- und Röntgenlicht der Sonne. Nach Sonnenuntergang rekombinieren Ionen und Elektronen –
-die unteren Schichten zuerst, weil dort die Luft dichter ist. Die F2-Schicht hält sich bis tief in die Nacht.
+## Hintergrund B14-21
+Die Schichten haben ihre Namen von **Edward Appleton**, der die Ionosphäre in den 1920er-Jahren erforschte. Er nannte
+die zuerst gefundene Schicht E (wie „elektrisch“). Später kamen D darunter und F darüber dazu.
 
+Jede Schicht hat eine **Aufgabe**: D dämpft, E bricht niedrige Frequenzen und manchmal UKW zurück, F2 macht die
+weltweiten Verbindungen. Je höher die Schicht, desto größer ist die Sprungweite.
 ::bild ionosphaere | Nachts verschwindet die dämpfende D-Schicht – deshalb gehen 160 m und 80 m nachts weit.
+
+## Wozu? B14-22
+Wer die Ionosphäre im Tages- und Jahresverlauf kennt, kann vorhersagen, welche Bänder wann gehen. Das ist die
+Grundlage für jede Verbindungsplanung.
+
+## Hintergrund B14-22
+Die Ionisierung hängt am **UV- und Röntgenlicht** der Sonne. Nach Sonnenuntergang verbinden sich Ionen und Elektronen
+wieder (Rekombination). Die unteren Schichten verschwinden zuerst, weil dort die Luft dichter ist. Die F2-Schicht hält
+sich bis tief in die Nacht.
+
+Seltsam ist die **Winteranomalie**: Die F2-Schicht ist im Winter tagsüber oft **stärker** als im Sommer, obwohl die
+Sonne tiefer steht. Darum gehen die oberen Bänder an Wintertagen manchmal besonders gut.
+
+## Wozu? B14-23
+Verbindungen **über den Äquator**, etwa nach Südafrika oder Südamerika, gehen oft auch auf den hohen Bändern.
+Verbindungen über den Nordpol nach Japan oder an die US-Westküste sind dagegen oft schwierig.
+
+## Hintergrund B14-23
+Am Äquator steht die Sonne das ganze Jahr hoch, die Ionosphäre ist dort am stärksten ionisiert. Darum gibt es
+**transäquatoriale** Ausbreitung: Auf 10 m und 6 m können Signale von Europa ins südliche Afrika gelangen, wenn
+das Band sonst geschlossen ist.
+
+In **hohen Breiten** lenkt das Erdmagnetfeld geladene Teilchen der Sonne in die Atmosphäre. Bei Sonnenstürmen werden
+diese Gebiete zu einer **Dämpfungszone**. Strecken von Europa nach Japan und an die US-Westküste führen nahe am
+Nordpol vorbei und sind darum oft gestört.
 
 ## Quiz
 - Welche Ionosphärenschicht dämpft tagsüber die unteren Kurzwellenbänder?

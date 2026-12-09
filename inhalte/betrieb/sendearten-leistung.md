@@ -19,16 +19,30 @@ Im Amateurfunk sind **alle Sendearten** zulässig (AFV), begrenzt durch die **be
 **SSTV**, auch schmales AM oder FM. Bildübertragung erst **über 2 MHz** (also nicht auf 160 m).
 Mit **Klasse 4** auf 160 m, 80 m, 15 m und 10 m mit höchstens **100 W PEP**.
 
-## Wozu?
-Ob CW, SSB, FM, FT8 oder DMR – du darfst alles ausprobieren, solange die Bandbreite passt. Das ist ein Kern des
-„technisch-experimentellen“ Amateurfunks.
+## Wozu? B3-10
+Ob FM, SSB, CW, FT8 oder DMR – du darfst alles ausprobieren, solange die **Bandbreite** passt. Das ist ein Kern des
+technisch-experimentellen Amateurfunks.
 
-## Hintergrund
-Früher waren Sendearten einzeln aufgezählt; heute regelt nur noch die Bandbreite. Die Leistungsstufen B (200 W),
-C (400 W) und D (1000 W) gibt es nur für Klasse 1; Klasse 3 und 4 dürfen außerdem nur kommerziell gefertigte,
-unveränderte Sender verwenden.
+## Hintergrund B3-10
+Früher waren die Sendearten **einzeln aufgezählt**. Heute regelt die AFV nur noch die **höchste Bandbreite** je Band.
+Das lässt Platz für neue Verfahren. Auf 2 m sind 40 kHz erlaubt, auf 70 cm 1 MHz, für Fernsehen mehr.
 
+**100 W** sind auf 2 m und 70 cm sehr viel. Die meisten Mobilgeräte haben 25–50 W, Handfunkgeräte 5 W. Über Relais
+reicht meist schon wenig Leistung. Mehr Leistung bringt bei UKW vor allem bei schwachen Verbindungen in SSB oder CW
+etwas.
 ::bild pep | Die Leistungsgrenze gilt für die Spitzenleistung (PEP).
+
+## Wozu? B14-36
+Auf Kurzwelle teilen sich viele Stationen schmale Bänder. Die **Bandbreitengrenze** sorgt dafür, dass niemand mit einem
+breiten Signal ein ganzes Band zudeckt.
+
+## Hintergrund B14-36
+Mit **7 kHz** passen SSB (etwa 2,7 kHz), CW (unter 0,5 kHz) und die meisten Digimodes bequem hinein. Breites FM oder
+Fernsehen dagegen nicht. Auf dem 10-m-Band gibt es trotzdem einen FM-Bereich mit Relais, weil FM dort schmal genug
+betrieben werden kann.
+
+Die Leistungsstufen **B (200 W)**, **C (400 W)** und **D (1000 W)** gibt es nur für Klasse 1. Klasse 4 ist auf **100 W
+PEP** begrenzt. Auf Kurzwelle reicht das gut für weltweite Verbindungen, besonders mit CW oder digitalen Verfahren.
 
 ## Quiz
 - Wie breit darf eine Aussendung auf Kurzwelle höchstens sein?

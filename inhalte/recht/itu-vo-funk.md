@@ -30,13 +30,44 @@ Funkspektrums. Sie regelt u. a.
 - den **Not- und Sicherheitsfunk** und
 - in **Artikel 25** den **Amateurfunkdienst**.
 
-## Wozu?
-Die VO Funk ist die oberste Regel deines Hobbys: Aus ihr stammen die Amateurfunkbänder, die Definition des
-Amateurfunks und die Regel, dass du keine Nachrichten für Dritte übermitteln darfst.
+## Wozu? R-03
+Diese Ziele erklären, warum es überhaupt weltweite Funkregeln gibt – und warum der Amateurfunk Teil davon ist:
+Ohne Absprache würden sich die Länder gegenseitig stören.
 
-## Hintergrund
-Die VO Funk wird auf den Weltfunkkonferenzen (WRC) alle drei bis vier Jahre geändert. Die nationalen Regeln – in
-Österreich Frequenznutzungsplan und Frequenznutzungsverordnung – setzen sie um.
+## Hintergrund R-03
+Der Vertrag besteht aus zwei Teilen: der **Konstitution** mit den Grundsätzen und der **Konvention** mit den
+Arbeitsregeln der ITU. Dazu kommen die **Vollzugsordnungen** – für den Funk ist das die **VO Funk**.
+
+Der Punkt „**Schutz menschlichen Lebens**“ hat eine Geschichte: Nach dem Untergang der Titanic 1912 wurden
+international Regeln für den Seenotfunk festgelegt, etwa die ständige Hörbereitschaft auf Notfrequenzen. Bis heute
+haben Not- und Sicherheitsfunk in der VO Funk Vorrang vor allem anderen.
+
+## Wozu? R-04
+Das Radiocommunication Bureau ist die „Geschäftsstelle“ des Funks in Genf. Für dich spielt es selten eine direkte
+Rolle – aber ohne seine Arbeit gäbe es keine verlässliche Ordnung der Frequenzen.
+
+## Hintergrund R-04
+Das **Internationale Frequenzregister** (Master International Frequency Register) ist eine riesige Datenbank: Jedes
+Land meldet dort seine Frequenznutzungen an, zum Beispiel Rundfunksender oder Satelliten. Nur angemeldete Nutzungen
+haben internationalen Schutz vor Störungen.
+
+Wenn zwei Länder sich gegenseitig stören, vermittelt das Bureau. Für Funkamateure sind die Regeln einfacher: Ihre
+Bänder sind in der VO Funk festgelegt, einzelne Stationen werden nicht international angemeldet.
+
+## Wozu? R-06
+Die VO Funk ist die oberste Regel deines Hobbys: Aus ihr stammen die **Amateurfunkbänder**, die **Definition** des
+Amateurfunks und der Grundsatz, dass du keine Nachrichten für Dritte übermittelst.
+
+## Hintergrund R-06
+Die VO Funk ist ein **völkerrechtlicher Vertrag** und umfasst mehrere tausend Seiten. Herzstück ist der
+**Frequenzbereichszuweisungsplan** in Artikel 5: eine lange Tabelle, die jedem Frequenzbereich Funkdienste zuweist,
+teils als primär, teils als sekundär, je nach Region.
+
+Für Funkamateure besonders wichtig ist **Artikel 25**: Er erlaubt zum Beispiel den Funkverkehr zwischen Amateuren
+verschiedener Länder, verbietet verschlüsselte Nachrichten (außer für Satellitensteuerung) und verlangt, dass
+Funkamateure ihr Rufzeichen regelmäßig senden. Österreich setzt die VO Funk in der Frequenznutzungsverordnung und der
+Amateurfunkverordnung um.
+
 ## Quiz
 - In welchem Artikel der VO Funk ist der Amateurfunkdienst geregelt?
   - [x] Artikel 25

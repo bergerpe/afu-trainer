@@ -27,13 +27,43 @@ status: entwurf
 - auf der Empfangsseite ein **ATV-Empfänger** (analog oder DVB-S/T) und ein **Monitor**,
 - meist ein **Sprechfunkgerät** für den Rückkanal (z. B. auf 2 m).
 
-## Wozu?
-Mit dieser Liste baust du deine erste Station auf – und erkennst, welches Teil fehlt, wenn etwas nicht geht.
+## Wozu? T34-38
+Mit dieser Liste baust du deine **erste Station** auf – und erkennst, welches Teil fehlt, wenn etwas nicht geht.
 
-## Hintergrund
-Packet Radio verschickt Daten in Paketen (AX.25) mit Absender- und Zieladresse; der TNC übernimmt Modulation und
-Protokoll. Heute laufen viele digitale Betriebsarten (FT8, APRS) über die Soundkarte des Computers mit einem
-Interface zum Funkgerät.
+## Hintergrund T34-38
+Ein moderner **Transceiver** vereint Sender und Empfänger. Für den Anfang auf 2 m und 70 cm reicht ein
+Handfunkgerät mit eingebautem Akku und Antenne. Für die Feststation kommen ein Mobilgerät, ein **Netzteil** mit
+13,8 V und eine Antenne am Dach dazu.
+
+Die **Antenne** ist der wichtigste Teil der Station. Ein teures Gerät an einer schlechten Antenne bringt weniger als
+ein einfaches an einer guten. Zur Sicherheit gehören **Erdung** und **Blitzschutz** der Antennenanlage. Dafür gibt es
+eigene Normen, die auch der Elektriker kennt.
+::foto station | Eine Station mit 2-m/70-cm-Mobilgerät, Kurzwellen-Transceiver und Handfunkgerät.
+
+## Wozu? T34-39
+Für **APRS** oder digitale Betriebsarten brauchst du ähnliche Teile wie für Packet Radio. Wer das Prinzip versteht,
+kann sein Funkgerät mit dem Computer verbinden.
+
+## Hintergrund T34-39
+Der **TNC** (Terminal Node Controller) war früher ein eigenes Gerät. Er wandelte Daten in Töne um und umgekehrt und
+verwaltete das Protokoll AX.25. Heute erledigt das meist die **Soundkarte** des Computers mit einer Software.
+
+Zwischen Funkgerät und Computer sitzt ein kleines **Interface**. Es trennt die Masse elektrisch (gegen Brummen) und
+schaltet über die **PTT**-Leitung den Sender ein. Manche moderne Funkgeräte haben eine eingebaute USB-Soundkarte und
+brauchen nur noch ein Kabel.
+
+## Wozu? T34-40
+ATV ist ein **Projekt**: Kamera, Sender, Antenne und Empfänger müssen zusammenpassen. Mit der Liste siehst du, was du
+brauchst, und kannst es mit anderen im Verein planen.
+
+## Hintergrund T34-40
+Für **digitales ATV** (DVB-S) gibt es heute günstige Bausteine. Als Empfänger reicht oft ein gewöhnlicher
+Satellitenempfänger, der auf die Amateurfunkfrequenz eingestellt wird. Für den Sender verwenden viele einen
+programmierbaren Funkbaustein mit einem kleinen Computer.
+
+ATV nutzt vor allem **23 cm** und höhere Bänder, weil dort mehr Platz ist. Auf 70 cm ist es wegen der großen
+Bandbreite schwierig. Über den Satelliten **QO-100** senden Funkamateure sogar digitales Fernsehen über ganz Europa
+und Afrika.
 
 ## Quiz
 - Was braucht man für Packet Radio zusätzlich zur Sprechfunkausrüstung?

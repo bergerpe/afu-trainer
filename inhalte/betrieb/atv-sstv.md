@@ -30,13 +30,42 @@ dauert je nach Verfahren etwa **8 Sekunden bis 2 Minuten**. Weil die Bandbreite 
 SSTV auch auf **Kurzwelle** möglich. Bilder werden mit dem **Computer** (Soundkarte) erzeugt und dekodiert; das
 **Rufzeichen** steht im Bild und wird zusätzlich gesprochen oder gesendet.
 
-## Wozu?
-Mit SSTV empfängst du sogar Bilder von der Internationalen Raumstation – mit einem einfachen Handfunkgerät und dem
-Smartphone. ATV ist dagegen ein Projekt für Bastler und Vereine.
+## Wozu? B3-34
+ATV ist auf **70 cm** dein Fernsehsender: Mit Kamera und Sender kannst du Bilder aus deiner Werkstatt, vom Fieldday
+oder von einer Ballonmission übertragen. Wegen der Bandbreite musst du dabei besonders auf andere Rücksicht nehmen.
 
-## Hintergrund
-Ein analoges Fernsehsignal ist mehrere MHz breit – auf 2 m (40 kHz erlaubt) unmöglich. Auf 70 cm erlaubt die AFV für
-amplitudenmoduliertes Fernsehen bis 9 MHz Bandbreite; frequenzmoduliertes Fernsehen erst über 440 MHz.
+## Hintergrund B3-34
+Ein analoges Fernsehbild ist **mehrere MHz breit**. Das ist mehr als das ganze 2-m-Band. Auf 70 cm erlaubt die AFV
+amplitudenmoduliertes Fernsehen bis 9 MHz Bandbreite. Damit belegt ein einziger ATV-Sender fast das ganze Band.
+
+**Restseitenband-AM** spart Platz: Ein Seitenband wird größtenteils unterdrückt, so wie früher beim analogen
+Fernsehen. Heute wird zunehmend **digital** übertragen (DVB-S, DVB-T). Das braucht weniger Bandbreite und liefert
+bessere Bilder bei schwachen Signalen. Weil das Rufzeichen im Bild steht, kann jeder Zuseher die Station erkennen.
+
+## Wozu? B14-64
+ATV-Verbindungen laufen fast immer mit einem **zweiten Kanal** zur Absprache. Wenn du den Ablauf kennst, kannst du an
+einem ATV-Relais oder bei einem Vereinsprojekt mitmachen.
+
+## Hintergrund B14-64
+Weil ein ATV-Signal so breit ist, gibt es nur wenige Kanäle. Man spricht sich über einen **Rückkanal** ab, meist in
+FM auf 2 m, wer wann sendet. Erst dann geht man auf Sendung. Das Testbild mit Rufzeichen zeigt der Gegenstation,
+ob Bild, Farbe und Ton ankommen.
+
+In Österreich und Deutschland gibt es **ATV-Relais** auf Bergen. Sie empfangen auf einem Band (z. B. 23 cm) und senden
+auf einem anderen. Auch Live-Bilder von Stratosphärenballonen werden oft per ATV übertragen.
+
+## Wozu? B14-67
+Mit SSTV empfängst du sogar Bilder von der **Internationalen Raumstation** – mit einem einfachen Handfunkgerät und
+einer App am Smartphone. Weil SSTV nicht breiter als Sprache ist, geht es auch auf Kurzwelle über große Entfernungen.
+
+## Hintergrund B14-67
+SSTV wurde Ende der **1950er-Jahre** von Funkamateuren entwickelt. Das Bild wird Zeile für Zeile als **Tonfolge**
+übertragen: Die Tonhöhe entspricht der Helligkeit bzw. Farbe des Bildpunkts. Darum passt es in einen normalen
+SSB- oder FM-Kanal.
+
+Verbreitete Verfahren heißen **Martin**, **Scottie** oder **Robot**; die Übertragung dauert je nach Verfahren und
+Auflösung einige Sekunden bis Minuten. Auf Kurzwelle ist 14,230 MHz eine bekannte SSTV-Frequenz. Bei Sonderaktionen
+sendet die ISS auf 145,800 MHz SSTV-Bilder, die man mit einer Diplom-Aktion sammeln kann.
 
 ## Quiz
 - Wodurch unterscheidet sich SSTV von ATV?

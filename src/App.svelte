@@ -6,11 +6,13 @@
   import Einstellungen from './lib/ui/Einstellungen.svelte';
   import { persistSettings, settings } from './lib/settings.svelte';
   import { persistFortschritt } from './lib/fortschritt.svelte';
+  import { persistRueckmeldung } from './lib/rueckmeldung.svelte';
   import { ZIELE } from './lib/katalog';
   import { update } from './lib/update.svelte';
 
   persistSettings();
   persistFortschritt();
+  persistRueckmeldung();
 
   type Page = 'lernen' | 'pruefung' | 'fortschritt' | 'einstellungen';
   let page = $state<Page>('lernen');
@@ -138,11 +140,19 @@
   nav button svg { fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
   nav button.active { color: var(--accent); border-top-color: var(--accent-line); font-weight: 600; }
 
-  /* Ab Tablet-Breite: Navigation links wie bei Anyway */
+  /* Ab Tablet-Breite: Navigation links wie bei Anyway. Navigation und Inhalt bilden zusammen eine Spalte von
+     höchstens --app-b, die in der Mitte steht; der Kopf reicht über die ganze Breite, sein Inhalt fluchtet mit der Spalte. */
   @media (min-width: 900px) {
-    .shell { display: grid; grid-template-columns: 220px 1fr; grid-template-rows: auto 1fr; }
-    header { grid-column: 1 / -1; padding: 0.8rem 1.4rem; }
+    .shell {
+      --app-b: 960px;
+      display: grid;
+      grid-template-columns: 1fr 220px minmax(0, calc(var(--app-b) - 220px)) 1fr;
+      grid-template-rows: auto 1fr;
+    }
+    header { grid-column: 1 / -1; padding: 0.8rem max(1.4rem, calc((100% - var(--app-b)) / 2 + 0.9rem)); }
     nav {
+      grid-column: 2;
+      grid-row: 2;
       position: sticky;
       top: 4rem;
       align-self: start;
@@ -168,6 +178,6 @@
     }
     nav button:hover { background: var(--panel); }
     nav button.active { border-left-color: var(--accent-line); background: var(--panel); }
-    main { margin: 0; padding: 1.5rem; }
+    main { grid-column: 3; grid-row: 2; max-width: none; margin: 0; padding: 1.5rem; }
   }
 </style>

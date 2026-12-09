@@ -19,13 +19,33 @@ Funkkommunikation verhindern sollen – gelten als Funkanlagen.
   **Verkehr der Funkamateure untereinander** und **technische Studien** – **ohne wirtschaftliche Zwecke** und **ohne
   Übermittlung von Nachrichten für Dritte**.
 
-## Wozu?
-Darum darfst du über Amateurfunk keinen „Dienst“ anbieten – keine Nachrichtenvermittlung, kein Internet für den
-Nachbarn, keine Werbung. Ausnahme ist der Not- und Katastrophenfunk.
+## Wozu? R-07
+„Funkanlage“ ist der Begriff, an dem im Gesetz alles hängt: Bewilligungspflicht, Aufsicht, Strafen. Wer weiß, was
+darunter fällt, versteht auch, warum schon ein kleiner Störsender verboten ist.
 
-## Hintergrund
-Wer Telekommunikationsdienste anbietet, unterliegt Pflichten wie Datenschutz, Kommunikationsgeheimnis und
-Regulierung durch die RTR. Für den Amateurfunk gelten dagegen die besonderen Regeln des 12. Abschnitts des TKG.
+## Hintergrund R-07
+Die Definition ist bewusst weit gefasst: Nicht nur dein Transceiver ist eine Funkanlage, sondern auch dein
+Smartphone, der WLAN-Router und das Garagentor mit Funkfernbedienung. Die Definition stammt aus dem EU-Recht
+(Funkanlagenrichtlinie) und gilt deshalb in ganz Europa gleich.
+
+Ausdrücklich erfasst sind auch **Störsender**, etwa Handy- oder GPS-Blocker. Sie zu betreiben ist in Österreich
+grundsätzlich verboten – auch wenn man sie im Internet leicht kaufen kann. Sie können Notrufe und die Navigation von
+Flugzeugen stören.
+
+## Wozu? R-08
+Der Unterschied erklärt, warum du über Amateurfunk **keinen Dienst für andere** anbieten darfst – keine
+Nachrichtenvermittlung, kein Internet für den Nachbarn, keine Werbung. Ausnahme ist der Not- und
+Katastrophenfunk.
+
+## Hintergrund R-08
+Ein Telekommunikationsdienst ist ein **Geschäft**: Ein Anbieter wie ein Mobilfunkbetreiber überträgt gegen Entgelt
+Nachrichten für seine Kunden. Dafür gelten strenge Pflichten – Kommunikationsgeheimnis, Datenschutz, Notrufe,
+Aufsicht durch die Regulierungsbehörde.
+
+Der Amateurfunk ist das Gegenteil: Funkamateure sprechen **miteinander** und experimentieren, ohne Kunden und ohne
+Geld. Dafür gibt es eigene, einfachere Regeln im TKG und in der Amateurfunkverordnung. Würde ein Funkamateur
+Nachrichten gegen Bezahlung übermitteln, wäre das eine missbräuchliche Verwendung der Funkanlage.
+
 ## Quiz
 - Was unterscheidet den Amateurfunkdienst von einem Telekommunikationsdienst?
   - [x] Amateurfunk ist nicht wirtschaftlich und übermittelt keine Nachrichten für Dritte.

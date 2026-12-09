@@ -28,12 +28,41 @@ status: entwurf
 3. **Antenne** ausrichten, ggf. **Termin (Sked)** mit der Gegenstation vereinbaren.
 4. **Bedingungen prüfen**: **Baken** abhören, **DX-Cluster** ansehen.
 
-## Wozu?
-Statt stundenlang auf Glück zu rufen, weißt du, wann und wo die Chance am größten ist.
+## Wozu? B3-25
+Statt stundenlang auf Glück zu rufen, weißt du, **wann** sich das Hören lohnt. Für UKW-Überreichweiten gibt es gute
+Vorhersagen im Internet.
 
-## Hintergrund
-Ein Beispiel: Für eine Verbindung nach Japan auf 15 m ist in Österreich meist der Vormittag günstig, weil dann der
-Weg über die Tagseite führt. Die Vorhersageprogramme rechnen das für jede Stunde aus.
+## Hintergrund B3-25
+**Baken** sind die einfachste Methode: Hörst du eine ferne Bake, ist das Band in diese Richtung offen. Bakenlisten gibt
+es für jedes Band. Auf 2 m liegen die Baken im Bandplan zwischen 144,400 und 144,490 MHz.
+
+Im **DX-Cluster** melden Funkamateure weltweit, wen sie gerade hören. Beim **Reverse Beacon Network** hören automatische
+Empfänger die Bänder ab und melden jedes CW-Signal. So siehst du, wo dein eigener Ruf gehört wurde.
+
+## Wozu? B3-35
+Auf 2 m und 70 cm ist eine Verbindung über **100 km** oder mehr oft eine Frage der Planung: richtiger Standort,
+richtige Antenne, richtige Zeit.
+
+## Hintergrund B3-35
+Auf UKW ist der **Standort** entscheidend. Mit einem Geländeprofil siehst du, ob ein Berg dazwischen liegt. Liegt er im
+Weg, hilft ein anderer Standort oder ein Umweg über einen Berg als **Reflektor**: Auch Felswände können Signale
+umlenken.
+
+Eine **Verabredung (Sked)** erhöht die Chance enorm. Beide wissen dann, wann und wo sie hören müssen, und richten die
+Antennen aufeinander aus. Ohne Verabredung muss man zufällig zur gleichen Zeit auf derselben Frequenz sein.
+
+## Wozu? B14-72
+Auf Kurzwelle bestimmt die **Ionosphäre**, wann eine Verbindung möglich ist. Mit guter Planung weißt du, welches Band
+zu welcher Uhrzeit die beste Chance bietet.
+
+## Hintergrund B14-72
+Ein Beispiel: Für eine Verbindung nach **Japan** auf 15 m ist in Österreich meist der **Vormittag** günstig, weil dann
+der Weg über die Tagseite führt. Vorhersageprogramme wie **VOACAP** rechnen das für jede Stunde aus.
+
+Die **Großkreiskarte** zeigt die kürzeste Richtung auf der Kugel. Sie sieht auf einer normalen Karte oft überraschend
+aus: Japan liegt von Österreich aus im **Nordosten**, nicht im Osten, und der Weg führt über Sibirien. In diese
+Richtung muss man die Richtantenne drehen.
+
 ## Quiz
 - Wie erkennst du am einfachsten, ob ein Band gerade offen ist?
   - [x] Bakensender abhören

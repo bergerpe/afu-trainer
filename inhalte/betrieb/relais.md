@@ -48,16 +48,69 @@ Gebäuden nur wenige Kilometer kämen – und ist ein Treffpunkt der Funkamateur
 - **Rufzeichen**: mit **X** nach der Ziffer (z. B. **OE2XAA**). Bei **Sprachrelais** wird es **in Sprache** oder in
   **Telegrafie mit 60 bis 100 Zeichen pro Minute** ausgesendet, bei anderen Relais in der jeweils verwendeten Sendeart.
 
-## Wozu?
-Für die meisten Klasse-3-Funkamateure ist das Relais der erste Kontakt zur Funkwelt. Am Relais hören viele zu –
-höflicher, kurzer Betrieb fällt auf, schlechter auch.
+## Wozu? B3-11
+Für die meisten Klasse-3-Funkamateure ist das Relais der **erste Kontakt** zur Funkwelt. Mit einem Handfunkgerät
+erreichst du darüber ein ganzes Bundesland.
 
-## Hintergrund
-Relais dürfen nur Vereine und im öffentlichen Interesse tätige Organisationen betreiben. Der Sender muss sich bei
-einer Empfangspause innerhalb von **zehn Sekunden abschalten**. Die Strahlungsleistung ist begrenzt (2 m: 15 W ERP,
-70 cm: 50 W ERP). Rufzeichen von Relais und Baken tragen ein **X** (z. B. OE2XAA).
+## Hintergrund B3-11
+Auf 2 m und 70 cm reichen Signale etwa so weit, wie man **sehen** kann. Im Gebirge enden sie oft am nächsten Hang. Ein
+Relais auf einem Berg sieht weit in alle Täler und verbindet Stationen, die sich direkt nicht hören.
 
+In Österreich gibt es viele Relais, betrieben von Ortsverbänden und Vereinen. Eine aktuelle **Relaisliste**
+veröffentlicht der ÖVSV. Viele Relais sind heute auch **digital** (DMR, D-STAR, C4FM) und teils über Internet mit
+anderen Relais vernetzt.
 ::bild frequenzablage | Beim Relais sendest du auf der Eingabe und hörst auf der Ausgabe.
+
+## Wozu? B3-12
+Am Relais hören **viele** zu. Höflicher, kurzer Betrieb fällt auf, schlechter auch. Wer die Abläufe kennt, wird schnell
+Teil der Runde.
+
+## Hintergrund B3-12
+Die **Ablage** ist der Abstand zwischen Eingabe und Ausgabe: Auf 2 m sendest du 600 kHz unter der Ausgabe, auf 70 cm
+7,6 MHz. Die meisten Funkgeräte stellen sie automatisch ein. Der **CTCSS-Ton** ist ein leiser Ton unter 300 Hz, den du
+mitsendest. Das Relais reagiert nur auf Signale mit dem richtigen Ton und ignoriert Störungen.
+
+Nach jedem Durchgang wartet man, bis das Relais **abfällt**, also den Träger abschaltet. Erst dann spricht der Nächste.
+In dieser Pause kann sich jemand mit einem Notruf melden. Mit der **Reverse-Taste** hörst du kurz auf der Eingabe. So
+merkst du, ob du die Gegenstation auch direkt erreichen kannst.
+
+## Wozu? B14-59
+Auch als Kurzwellenfunker bist du oft am Relais, etwa unterwegs im Auto. Die Regeln sind dieselben wie für Klasse 3,
+dazu kommt die Rücksicht bei Überreichweiten.
+
+## Hintergrund B14-59
+Ein Relais ist eine **geteilte** Einrichtung: Wenn zwei Stationen lange plaudern, kann niemand anderer es nutzen. Darum
+verlegt man längere Gespräche auf eine **Direktfrequenz** (Simplex), wenn sich die Stationen direkt hören.
+
+Bei **Überreichweiten** im Sommer kann ein entferntes Relais auf derselben Frequenz mit dem eigenen gleichzeitig
+geöffnet werden. Darum gibt es den CTCSS-Ton. Beim **Mobilbetrieb** im Auto gilt: Die Sicherheit geht vor – im
+Zweifel erst anhalten, dann funken.
+
+## Wozu? B14-63
+Relais, Transponder und Baken sind die **automatischen Helfer** des Amateurfunks. Wer weiß, wie sie arbeiten, kann sie
+richtig nutzen und stört sie nicht.
+
+## Hintergrund B14-63
+Ein **Relais** setzt **einen** Kanal um, ein **Transponder** einen ganzen **Bereich**. Ein linearer Transponder in
+einem Satelliten empfängt z. B. 50 kHz im 70-cm-Band und sendet sie im 2-m-Band wieder aus. So können viele
+SSB- und CW-Verbindungen gleichzeitig laufen. Wer zu viel Leistung sendet, nimmt anderen den Platz weg.
+
+**Baken** senden ununterbrochen. Wenn du auf ihrer Frequenz sendest, kann niemand sie mehr beobachten. Die IARU-
+Bandpläne sehen daher eigene **Bakenbereiche** vor. Diese solltest du kennen und meiden.
+
+## Wozu? R-52
+Jeder Funkamateur darf jedes Relais **benützen**, betreiben dürfen es aber nur Vereine. Das Relaisrufzeichen sagt dir,
+welches Relais du gerade hörst.
+
+## Hintergrund R-52
+Die Regeln für Relais stehen in den **§§ 36–43 der AFV**. Weil ein Relais unbeaufsichtigt läuft, gelten strenge
+Vorgaben: Bei einer Empfangspause muss sich der Sender innerhalb von **zehn Sekunden** abschalten. Die
+Strahlungsleistung ist begrenzt, auf 2 m auf **15 W ERP**, auf 70 cm auf **50 W ERP**. Ist der Standort schwer
+erreichbar, muss das Relais **fernabschaltbar** sein.
+
+Das Rufzeichen wird automatisch gesendet, bei Sprachrelais in **Sprache** oder in **Morsecode** mit 60 bis 100 Zeichen
+pro Minute. Die Benützung muss **allen** Amateurfunkstellen gestattet werden. Ein „privates“ Relais nur für Mitglieder
+gibt es nicht.
 
 ## Quiz
 - Wozu dient ein Amateurfunkrelais?

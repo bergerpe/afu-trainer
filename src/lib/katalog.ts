@@ -3,14 +3,15 @@
 
 export type Gegenstand = 'recht' | 'betrieb' | 'technik';
 
-/** Teile des Katalogs. Kürzel bilden später die Fragen-Kennung, z. B. „B3-15“. */
+/** Teile des Katalogs. Kürzel bilden die interne Fragen-Kennung, z. B. „B3-15“ (Speicher, Lernkarten).
+ *  Angezeigt wird die Nummerierung des Katalogs: Abschnitt und laufende Nummer, z. B. „2.2 / 15“. */
 export type Teil = 'R' | 'B14' | 'B3' | 'T34';
 
-export const TEILE: Record<Teil, { gegenstand: Gegenstand; titel: string; fragen: number }> = {
-  R: { gegenstand: 'recht', titel: 'Rechtliche Bestimmungen (alle Klassen)', fragen: 61 },
-  B14: { gegenstand: 'betrieb', titel: 'Betrieb und Fertigkeiten – Klasse 1 und 4', fragen: 74 },
-  B3: { gegenstand: 'betrieb', titel: 'Betrieb und Fertigkeiten – Klasse 3', fragen: 38 },
-  T34: { gegenstand: 'technik', titel: 'Technische Grundlagen – Klasse 3 und 4', fragen: 56 },
+export const TEILE: Record<Teil, { gegenstand: Gegenstand; abschnitt: string; titel: string; fragen: number }> = {
+  R: { gegenstand: 'recht', abschnitt: '1', titel: 'Rechtliche Bestimmungen (alle Klassen)', fragen: 61 },
+  B14: { gegenstand: 'betrieb', abschnitt: '2.1', titel: 'Betrieb und Fertigkeiten – Klasse 1 und 4', fragen: 74 },
+  B3: { gegenstand: 'betrieb', abschnitt: '2.2', titel: 'Betrieb und Fertigkeiten – Klasse 3', fragen: 38 },
+  T34: { gegenstand: 'technik', abschnitt: '3.2', titel: 'Technische Grundlagen – Klasse 3 und 4', fragen: 56 },
 };
 
 export const GEGENSTAENDE: Record<Gegenstand, string> = {
@@ -44,6 +45,20 @@ export const STANDARD_ZIEL: Ziel = '4';
 
 /** Rückmeldungen zu Lernkarten (Testphase): öffnet das eigene Mailprogramm, die App selbst sendet nichts. */
 export const KONTAKT = 'peter@oe2pdr.org';
+
+/** Fernmeldebüro: aktuelle Prüfungstermine und Anmeldung zur Amateurfunkprüfung (geprüft 2026-12-09) */
+export const FB_TERMINE = 'https://www.fb.gv.at/Pruefungen/pruefungstermine.html';
+export const FB_ANMELDUNG = 'https://www.fb.gv.at/Pruefungen/pruefungen-af.html';
+
+/** Spenden über GitHub Sponsors – erst einschalten, wenn das Sponsors-Profil freigeschaltet ist */
+export const SPENDEN_AKTIV = false;
+export const SPENDEN_URL = 'https://github.com/sponsors/bergerpe';
+
+/** Mail-Link „Prüfung geschafft!“ */
+export function geschafftLink(klasse: string): string {
+  const text = `Hallo Peter,\n\nich habe die Amateurfunkprüfung (${klasse}) bestanden!\n\nRufzeichen (falls schon bekannt): \n\nWas mir am AFU-Trainer geholfen hat / was fehlt: \n\n73`;
+  return `mailto:${KONTAKT}?subject=${encodeURIComponent('Prüfung geschafft! (AFU-Trainer)')}&body=${encodeURIComponent(text)}`;
+}
 
 export function teileFuer(ziel: Ziel): Teil[] {
   switch (ziel) {
