@@ -16,14 +16,21 @@ Beispiel: 14:00 Uhr Sommerzeit = 12:00 UTC.
 ::bild utc | Im Log und auf der QSL-Karte steht immer UTC.
 
 ## Wozu?
-Wenn du mit Japan um „20 Uhr“ verabredest, weiß keiner, welche 20 Uhr gemeint ist. Mit UTC gibt es nur eine Zeit.
+Wenn du mit Japan um „20 Uhr“ verabredest, weiß keiner, welche 20 Uhr gemeint ist. Mit **UTC** gibt es nur eine
+Zeit. Auch dein Log und deine QSL-Karten müssen UTC verwenden, sonst findet die Gegenstation die Verbindung nicht.
 
 ## Hintergrund
-GMT ist eine astronomische Zeit (Sonnenstand in Greenwich), UTC wird von Atomuhren abgeleitet; der Unterschied ist
-für den Funkbetrieb bedeutungslos. Auch das Datum wechselt um 00:00 UTC – in Österreich also um 1 oder 2 Uhr nachts.
+**GMT** ist eine astronomische Zeit (Sonnenstand in Greenwich), **UTC** wird von Atomuhren abgeleitet. Der Unterschied
+ist für den Funkbetrieb bedeutungslos. Wichtig: Auch das **Datum** wechselt um 00:00 UTC, in Österreich also um 1 oder
+2 Uhr nachts. Eine Verbindung um 0:30 Uhr Ortszeit gehört im Log noch zum Vortag.
+
+Im Funk sagt man oft „**Zulu**“ für UTC, etwa „1400 Zulu“. Digitale Verfahren wie FT8 brauchen eine auf etwa eine
+Sekunde **genaue Uhr** am Computer. Dafür synchronisiert man sie über das Internet oder mit einem GPS-Empfänger.
+::bild utc | Im Log und auf der QSL-Karte steht immer UTC.
 
 ## Merkhilfe
 Österreich ist der Weltzeit **voraus**: im Winter **1**, im Sommer **2** Stunden.
+
 ## Quiz
 - Es ist 14:00 Uhr Sommerzeit in Österreich. Wie spät ist es in UTC?
   - [x] 12:00 UTC

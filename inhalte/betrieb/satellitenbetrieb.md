@@ -21,12 +21,19 @@ status: entwurf
 ::bild satellit | Der Satellit setzt vom Uplink auf den Downlink um – wie ein Relais im Orbit.
 
 ## Wozu?
-Ein Handfunkgerät und eine kleine Handantenne reichen für die ersten Verbindungen über FM-Satelliten – mit
-Klasse 3 auf 2 m und 70 cm.
+Ein Handfunkgerät und eine kleine **Handantenne** reichen für die ersten Verbindungen über FM-Satelliten, mit
+Klasse 3 auf 2 m und 70 cm. Auch die **ISS** hat ein Amateurfunkrelais an Bord.
 
 ## Hintergrund
-Niedrig fliegende Satelliten sind pro Überflug nur 10–15 Minuten erreichbar. Wer den eigenen Downlink hört, merkt
-sofort, ob er richtig auf dem Doppler sitzt.
+Niedrig fliegende Satelliten umrunden die Erde in rund **90–100 Minuten** und sind pro Überflug nur 10–15 Minuten
+erreichbar. Wann sie kommen, zeigen Apps und Programme. Viele Funkamateure halten dabei die Antenne in der Hand und
+führen sie dem Satelliten nach.
+
+Die Satelliten werden von Funkamateuren gebaut, oft von Universitäten und der Organisation **AMSAT**. Wer seinen
+eigenen Downlink hört, merkt sofort, ob er richtig auf dem Doppler sitzt. Der Satellit **QO-100** steht dagegen
+geostationär und ist rund um die Uhr erreichbar, aber nur auf Frequenzen, die Klasse 3 und 4 nicht nutzen dürfen.
+::bild satellit | Der Satellit setzt vom Uplink auf den Downlink um – wie ein Relais im Orbit.
+
 ## Quiz
 - Wie arbeitet ein FM-Amateurfunksatellit?
   - [x] wie ein Relais im Orbit: Uplink auf einem Band, Downlink auf einem anderen

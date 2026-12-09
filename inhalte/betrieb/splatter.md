@@ -17,13 +17,17 @@ status: entwurf
 4. Mit einem **zweiten Empfänger**/Monitor oder einer Gegenstation **kontrollieren**
 
 ## Wozu?
-Splatter stört alle Stationen neben dir – das ist unerwünschte Aussendung und widerspricht der Pflicht, sie auf das
-geringstmögliche Maß zu beschränken. Ein freundlicher Hinweis eines anderen Funkamateurs ist ein Geschenk.
+Splatter stört alle Stationen **neben dir**. Das ist unerwünschte Aussendung und widerspricht der Pflicht, sie auf
+das geringstmögliche Maß zu beschränken. Ein freundlicher Hinweis eines anderen Funkamateurs ist ein Geschenk.
 
 ## Hintergrund
-Bei SSB ist die Amplitude direkt an die Sprache gekoppelt; laute Silben übersteuern die Endstufe, die dann
-verzerrt und breite Störprodukte erzeugt. Moderne Geräte zeigen ein Spektrum der eigenen Aussendung an.
+Bei **SSB** ist die Amplitude direkt an die Sprache gekoppelt. Laute Silben übersteuern die Endstufe, die dann verzerrt
+und breite Störprodukte erzeugt. Diese Produkte liegen links und rechts neben dem Signal und klingen dort wie ein
+Knattern im Takt der Sprache.
 
+Die **ALC** (Automatic Level Control) begrenzt die Aussteuerung automatisch. Ist sie dauernd stark aktiv, ist die
+Mikrofonverstärkung zu hoch. Moderne Geräte zeigen ein **Spektrum** der eigenen Aussendung an. Ein sauberes
+SSB-Signal ist etwa 2,7 kHz breit; ein splatterndes kann über 10 kHz belegen.
 ::bild aussendungen | Splatter verbreitert das Signal über die notwendige Bandbreite hinaus.
 
 ## Quiz

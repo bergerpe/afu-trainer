@@ -22,8 +22,14 @@ Der R-Wert im RST-Rapport sagt der Gegenstation genau das. Wer die Ursachen kenn
 ist laut, aber verzerrt – nimm bitte die Mikrofonverstärkung zurück.“
 
 ## Hintergrund
-Viele Probleme lassen sich am Empfänger lösen: Filter verengen, Rauschunterdrückung, Abschwächer gegen
-Übersteuerung, Antenne drehen. Am Sender hilft eine Aufnahme der eigenen Aussendung über einen zweiten Empfänger.
+Viele Probleme lassen sich **am Empfänger** lösen: Filter verengen, Rauschunterdrückung einschalten, mit dem
+Abschwächer eine Übersteuerung beseitigen, die Antenne drehen. Bei SSB macht schon eine Verstimmung von 100 Hz die
+Stimme komisch hoch oder tief.
+
+**Am Sender** hilft es, die eigene Aussendung über einen zweiten Empfänger oder ein Web-SDR im Internet anzuhören. Dann
+hört man selbst, wie man klingt. Häufige Fehler sind zu viel Mikrofonverstärkung, ein zu stark eingestellter
+Kompressor und Brumm durch Masseschleifen, etwa beim Computer-Interface.
+
 ## Quiz
 - Was bedeutet QRN?
   - [x] atmosphärische Störungen, z. B. durch Gewitter

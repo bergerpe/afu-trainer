@@ -23,6 +23,10 @@ Bei SSB und CW stellt man oft die Regelzeit ein: „fast“ für CW, „slow“ 
 den Silben nicht pumpt. Die AFC findet man vor allem bei FM-Empfängern; bei Satellitenbetrieb hilft sie gegen den
 Dopplereffekt.
 
+Eine zu starke AGC kann auch stören: Ein lautes Signal neben der gewünschten Station regelt den Empfänger herunter,
+und die schwache Station verschwindet. Darum kann man die AGC bei vielen Geräten abschalten und die Verstärkung von
+Hand mit dem HF-Regler einstellen. Erfahrene CW-Funker machen das bei schwachen Signalen gern.
+
 ## Merkhilfe
 **G**ain = Verstärkung, **F**requency = Frequenz – beides **A**utomatisch **C**ontrolliert.
 ## Quiz

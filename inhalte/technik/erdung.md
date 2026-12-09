@@ -22,6 +22,10 @@ Beide Erdungen sollen miteinander und mit der Haupterdungsschiene verbunden sein
 gefährlichen Spannungsunterschiede entstehen. Für den Blitzschutz gelten eigene Normen; im Zweifel macht das ein
 Fachbetrieb.
 
+Eine Wasserleitung oder ein Heizungsrohr ist heute **keine zuverlässige Erde** mehr, weil oft Kunststoffrohre
+dazwischen liegen. Am Speisekabel sorgt ein **Überspannungsableiter** dafür, dass Überspannungen vom Innenleiter zur
+Erde abgeleitet werden. Bei Gewitter zieht man zusätzlich die Antennenstecker vom Gerät ab.
+
 ## Quiz
 - Wozu dient die Blitzschutzerde?
   - [x] Sie leitet Blitz- und Überspannungen auf kurzem Weg ins Erdreich ab.

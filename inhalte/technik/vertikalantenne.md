@@ -24,6 +24,9 @@ Auf Kurzwelle braucht sie wenig Platz und ist trotzdem DX-tauglich.
 Die Radials ersetzen die zweite Hälfte des Dipols: Die Erde „spiegelt“ den λ/4-Strahler zu einem λ/2-Dipol.
 Ein schlechtes Gegengewicht bedeutet hohe Erdverluste – ein Teil der Leistung heizt dann den Boden.
 
+Auf Kurzwelle wird die Vertikalantenne oft direkt auf dem Boden mit **vielen Radials** im Rasen aufgebaut. Je mehr
+Radials, desto kleiner die Erdverluste; Profis verlegen 30 und mehr. Wenige Radials, schräg nach unten geneigt, reichen
+dagegen, wenn die Antenne erhöht auf einem Dach oder Mast steht.
 ::bild groundplane | Die Radials ersetzen die untere Hälfte des Dipols.
 
 ## Quiz

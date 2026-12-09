@@ -17,12 +17,20 @@ Der lange Weg ist manchmal **besser**, wenn er etwa ganz auf der Nachtseite oder
 ::bild lang-kurz | Beide Wege liegen auf demselben Großkreis – nur in entgegengesetzter Richtung.
 
 ## Wozu?
-Neuseeland ist von Österreich aus manchmal morgens über den langen Weg (Richtung Westen) lauter als über den kurzen
-Weg – mit einer Richtantenne gewinnt man so Verbindungen, die sonst nicht gehen.
+Neuseeland ist von Österreich aus manchmal morgens über den **langen Weg** lauter als über den kurzen. Mit einer
+Richtantenne gewinnt man so Verbindungen, die sonst nicht gehen.
 
 ## Hintergrund
-Kommt ein Signal über beide Wege gleichzeitig an, hört man ein **Echo** von etwa 0,1 s – die Laufzeit um die Erde.
-Großkreisrichtungen zeigt eine azimutale Landkarte, die auf den eigenen Standort zentriert ist.
+Funkwellen folgen auf der Kugel dem **Großkreis**, der kürzesten Linie zwischen zwei Punkten. Auf einer normalen
+Weltkarte sieht dieser Weg oft gekrümmt aus. Eine **azimutale Karte**, die auf den eigenen Standort zentriert ist,
+zeigt die richtigen Richtungen.
+
+Der lange Weg lohnt sich, wenn er größtenteils über die **Nachtseite** führt, wo die D-Schicht nicht dämpft, oder
+entlang der **Grey-Line**. Neuseeland liegt fast genau auf der anderen Seite der Erde. Darum sind dort beide Wege
+ähnlich lang. Kommt ein Signal über beide Wege gleichzeitig an, hört man ein **Echo** von etwa 0,13 s, der Laufzeit
+einmal um die Erde.
+::bild lang-kurz | Beide Wege liegen auf demselben Großkreis – nur in entgegengesetzter Richtung.
+
 ## Quiz
 - Was ist der „lange Weg“ (Long Path)?
   - [x] die Verbindung in die Gegenrichtung um die Erde, Antenne um 180° gedreht

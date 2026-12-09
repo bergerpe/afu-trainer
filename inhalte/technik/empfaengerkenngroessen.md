@@ -20,16 +20,32 @@ Das **S/N-Verhältnis** (Signal-Rausch-Verhältnis, Signal to Noise) gibt an, **
 Rauschen** ist – meist in **dB**. Je größer, desto **besser verständlich** ist das Signal; bei **0 dB** sind Signal und
 Rauschen gleich stark. Beispiel: S/N = 10 dB heißt, die Signalleistung ist zehnmal so groß wie die Rauschleistung.
 
-## Wozu?
-Mehr Verstärkung allein macht ein schwaches Signal nicht verständlicher – sie verstärkt das Rauschen mit. Es
-zählt das S/N. Deshalb sitzt ein rauscharmer Vorverstärker möglichst nahe an der Antenne: Er verbessert das S/N,
-bevor das Kabel Signal verliert.
+## Wozu? T34-25
+Diese Kenngrößen stehen in jedem **Datenblatt** eines Funkgeräts. Wer sie versteht, kann Geräte vergleichen und weiß,
+worauf es auf Kurzwelle und auf UKW ankommt.
 
-## Hintergrund
-Ein Empfänger kann nie besser sein als das Rauschen, das von außen kommt. Auf Kurzwelle ist das atmosphärische
-und von Menschen gemachte Rauschen so stark, dass die Empfindlichkeit kaum eine Rolle spielt – dort zählt die
-**Großsignalfestigkeit** (keine Mischprodukte bei starken Stationen). Auf UKW ist das äußere Rauschen viel
-kleiner, dort lohnt sich ein rauscharmer Empfänger.
+## Hintergrund T34-25
+Ein Empfänger kann nie besser sein als das **Rauschen, das von außen** kommt. Auf Kurzwelle ist das atmosphärische und
+von Menschen gemachte Rauschen so stark, dass die Empfindlichkeit kaum eine Rolle spielt. Dort zählt die
+**Großsignalfestigkeit**: Starke Stationen dürfen keine Mischprodukte erzeugen.
+
+Auf **UKW** ist das äußere Rauschen viel kleiner. Dort lohnt sich ein rauscharmer Empfänger. Die **Spiegelfrequenz**
+entsteht beim Überlagerungsempfänger: Ein Signal im Abstand der doppelten Zwischenfrequenz wird mit empfangen, wenn
+der Empfänger es nicht ausfiltert.
+
+## Wozu? T34-26
+Mehr Verstärkung allein macht ein schwaches Signal **nicht verständlicher**. Sie verstärkt das Rauschen mit. Es zählt
+das S/N. Darum sitzt ein rauscharmer Vorverstärker möglichst nahe an der Antenne.
+
+## Hintergrund T34-26
+Das S/N wird in **dB** angegeben, weil Leistungen sehr verschieden sein können. 10 dB heißt zehnfache, 20 dB
+hundertfache, 3 dB doppelte Leistung. Sprache ist ab etwa 10 dB gut verständlich, Telegrafie schon bei 0 dB und
+weniger.
+
+Digitale Verfahren wie **FT8** dekodieren Signale bei **−20 dB** S/N, also deutlich unter dem Rauschen in einer
+Bandbreite von 2,5 kHz. Möglich ist das, weil sie sehr langsam senden und eine sehr schmale Bandbreite nutzen. Darum
+gelingen mit FT8 auch Verbindungen, die man mit dem Ohr gar nicht hört.
+
 ## Quiz
 - Was gibt das S/N-Verhältnis an?
   - [x] wie viel stärker das Nutzsignal als das Rauschen ist
