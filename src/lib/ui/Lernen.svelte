@@ -15,6 +15,7 @@
   import { fortschritt, neueQsl } from '../fortschritt.svelte';
   import { settings } from '../settings.svelte';
   import { rueckmeldung } from '../rueckmeldung.svelte';
+  import { tageBis } from '../plan';
 
   /** Höchstens so viele neue Fragen je Runde */
   const NEU_JE_RUNDE = 10;
@@ -42,6 +43,7 @@
   const position = $derived(gezeigt ? katalogFolge.findIndex((f) => f.id === gezeigt!.id) : -1);
   const heuteGelernt = $derived(fortschritt.verlauf[heute] ?? 0);
   const tage = $derived(serie(fortschritt.verlauf, heute));
+  const bisPruefung = $derived(settings.termin ? tageBis(heute, settings.termin) : null);
 
   function rundeFertig(e: Record<Bewertung, number>) {
     ergebnis = e;
@@ -141,7 +143,8 @@
         <div>
           <h2>Lernen</h2>
           <p class="hint serie">{#if heuteGelernt >= settings.tagesziel}Tagesziel erreicht!{:else}Noch {settings.tagesziel - heuteGelernt} bis zum Tagesziel.{/if}
-            {#if tage > 1}<br /><strong>{tage} Tage</strong> in Folge gelernt.{/if}</p>
+            {#if tage > 1}<br /><strong>{tage} Tage</strong> in Folge gelernt.{/if}
+            {#if bisPruefung !== null && bisPruefung >= 0}<br />{bisPruefung === 0 ? 'Heute ist Prüfungstag – viel Erfolg!' : bisPruefung === 1 ? 'Morgen ist Prüfung.' : `Noch ${bisPruefung} Tage bis zur Prüfung.`}{/if}</p>
         </div>
       </div>
       {#if gegenstaende.length > 1}

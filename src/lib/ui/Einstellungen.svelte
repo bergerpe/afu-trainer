@@ -6,7 +6,7 @@
   import { exportDaten, freischalten, rueckmeldung } from '../rueckmeldung.svelte';
   import { einheit } from '../inhalt';
   import { fragenFuer, FRAGEN } from '../fragen';
-  import { KONTAKT } from '../katalog';
+  import { geschafftLink, KONTAKT, SPENDEN_AKTIV, SPENDEN_URL, ZIELE } from '../katalog';
 
   // Versteckter Durchsicht-Modus: Tippen auf die Versionszeile öffnet das Kennwortfeld
   let kennwortOffen = $state(false);
@@ -41,7 +41,9 @@
     setTimeout(() => URL.revokeObjectURL(a.href), 1000);
   }
 
-  /** Am Handy: Teilen-Menü mit Datei (Mail-App hängt sie an). Sonst: Datei speichern und Mail mit dem Inhalt öffnen. */
+  /** Die Datei kommt immer als Anhang. Wo das Teilen-Menü Dateien kann (Handy, Windows, macOS), hängt die Mail-App sie an.
+   *  Sonst (z. B. Linux, Firefox): Datei speichern und eine Mail öffnen, an die man sie selbst anhängt –
+   *  ein Mail-Link kann keine Anhänge mitgeben. */
   async function rmSenden() {
     const { daten, name, text } = rmDatei();
     const betreff = `AFU-Trainer Rückmeldungen${daten.tester ? ` von ${daten.tester}` : ''} (${daten.anzahl} Fragen)`;
@@ -49,17 +51,16 @@
     if (navigator.canShare?.({ files: [datei] })) {
       try {
         await navigator.share({ files: [datei], title: betreff, text: `${betreff} – bitte an ${KONTAKT} senden.` });
-        rmMeldung = 'Geteilt. Bitte an ' + KONTAKT + ' schicken, falls noch nicht geschehen.';
+        rmMeldung = `Geteilt. Bitte die Datei an ${KONTAKT} schicken, falls noch nicht geschehen.`;
         return;
       } catch (err) {
         if ((err as Error).name === 'AbortError') return;
       }
     }
     speichereDatei(name, text);
-    // Lange Inhalte passen nicht in jeden Mail-Link: dann nur Hinweis, die gespeicherte Datei anzuhängen
-    const inhalt = text.length < 6000 ? `\n\n${text}` : `\n\nDie Datei ${name} ist gespeichert (Ordner „Downloads“) – bitte anhängen.`;
-    location.href = `mailto:${KONTAKT}?subject=${encodeURIComponent(betreff)}&body=${encodeURIComponent('Hallo Peter,\n\nhier meine Rückmeldungen zum AFU-Trainer.' + inhalt)}`;
-    rmMeldung = `Datei ${name} gespeichert und Mail geöffnet. Falls der Inhalt fehlt: Datei anhängen.`;
+    const inhalt = `Hallo Peter,\n\nim Anhang meine Rückmeldungen zum AFU-Trainer (${daten.anzahl} Fragen).\n\n[Bitte die Datei ${name} aus dem Ordner „Downloads“ anhängen.]\n\n73`;
+    location.href = `mailto:${KONTAKT}?subject=${encodeURIComponent(betreff)}&body=${encodeURIComponent(inhalt)}`;
+    rmMeldung = `Datei ${name} ist gespeichert (Downloads) und die Mail ist geöffnet – bitte die Datei dort anhängen.`;
   }
 
   function rmLoeschen() {
@@ -187,6 +188,10 @@
     <p>Die Lernkarten sind sorgfältig erstellt, aber ohne Gewähr. Karten mit dem Vermerk <em>Entwurf</em> sind noch
       nicht fachlich gegengelesen. Verbindlich sind die geltenden Rechtsvorschriften und die Prüfer des Fernmeldebüros.
       Hinweise auf Fehler nehme ich gern über die <a href="https://www.oe2pdr.org/kontakt/" rel="noopener">Kontaktseite</a> entgegen.</p>
+    <p>Prüfung geschafft? Ich freue mich über eine <a href={geschafftLink(ZIELE[settings.ziel].titel)}>kurze Mail</a>!</p>
+    {#if SPENDEN_AKTIV}
+      <p><a class="spenden" href={SPENDEN_URL} rel="noopener">♥ Projekt unterstützen (GitHub Sponsors)</a></p>
+    {/if}
     <p class="hint"><button class="geheim" onclick={() => { kennwortOffen = !kennwortOffen; kennwortFalsch = false; }}>AFU-Trainer {__APP_VERSION__}</button>
       · © 2026 Peter Berger, OE2PDR · <a href="https://oe2pdr.org" rel="noopener">oe2pdr.org</a></p>
     {#if kennwortOffen && !rueckmeldung.aktiv}
@@ -211,6 +216,7 @@
   .knopf:has(input:focus-visible) { outline: 2px solid var(--accent-line); outline-offset: 2px; }
   .knopf input { position: absolute; width: 1px; height: 1px; opacity: 0; }
   .durchsicht { border-color: var(--accent-line); }
+  .spenden { display: inline-flex; align-items: center; min-height: 44px; padding: 0.45em 1em; border: 1px solid var(--accent-line); border-radius: var(--radius); text-decoration: none; }
   .feld { display: grid; gap: 0.3rem; margin-bottom: 0.8rem; max-width: 22rem; }
   .leise { color: var(--muted); }
   /* sieht aus wie Text: nur wer davon weiß, tippt darauf */

@@ -45,6 +45,20 @@ export const STANDARD_ZIEL: Ziel = '4';
 /** Rückmeldungen zu Lernkarten (Testphase): öffnet das eigene Mailprogramm, die App selbst sendet nichts. */
 export const KONTAKT = 'peter@oe2pdr.org';
 
+/** Fernmeldebüro: aktuelle Prüfungstermine und Anmeldung zur Amateurfunkprüfung (geprüft 2026-12-09) */
+export const FB_TERMINE = 'https://www.fb.gv.at/Pruefungen/pruefungstermine.html';
+export const FB_ANMELDUNG = 'https://www.fb.gv.at/Pruefungen/pruefungen-af.html';
+
+/** Spenden über GitHub Sponsors – erst einschalten, wenn das Sponsors-Profil freigeschaltet ist */
+export const SPENDEN_AKTIV = false;
+export const SPENDEN_URL = 'https://github.com/sponsors/bergerpe';
+
+/** Mail-Link „Prüfung geschafft!“ */
+export function geschafftLink(klasse: string): string {
+  const text = `Hallo Peter,\n\nich habe die Amateurfunkprüfung (${klasse}) bestanden!\n\nRufzeichen (falls schon bekannt): \n\nWas mir am AFU-Trainer geholfen hat / was fehlt: \n\n73`;
+  return `mailto:${KONTAKT}?subject=${encodeURIComponent('Prüfung geschafft! (AFU-Trainer)')}&body=${encodeURIComponent(text)}`;
+}
+
 export function teileFuer(ziel: Ziel): Teil[] {
   switch (ziel) {
     case '4': return ['R', 'B14', 'T34'];

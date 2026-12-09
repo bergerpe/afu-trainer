@@ -2,6 +2,7 @@
   // Prüfungssimulation: je Prüfungsgegenstand 3 zufällige Katalogfragen, selbst bewerten wie ein Prüfer.
   import Lernkarte from './Lernkarte.svelte';
   import Lernrunde from './Lernrunde.svelte';
+  import Termin from './Termin.svelte';
   import { einheitenFuer } from '../inhalt';
   import { GEGENSTAENDE, gegenstaendeFuer, KURZ, ZIELE } from '../katalog';
   import { bewerte, tag, type Bewertung } from '../lernen';
@@ -121,6 +122,8 @@
         {/if}
       </section>
     {/if}
+
+    {#if modus === 'start'}<Termin />{/if}
 
     <section class="card">
       <h2>Prüfungssimulation</h2>
