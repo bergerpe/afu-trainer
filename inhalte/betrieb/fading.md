@@ -32,14 +32,43 @@ auf verschiedenen Wegen, Drehung der Polarisation oder wechselnde Dämpfung in d
 - **schmalbandiger** arbeiten (**CW** oder Digimode statt SSB),
 - **Antenne**, **Frequenz** oder **Band wechseln**.
 
-## Wozu?
-Fading ist auf Kurzwelle normal. Wer es kennt, wiederholt Rufzeichen und Rapport so lange, bis sie sicher
-angekommen sind, statt die Verbindung abzubrechen.
+## Wozu? B14-12
+Fading ist auf Kurzwelle **normal**. Wer weiß, woher es kommt, bricht eine Verbindung nicht ab, sondern passt seine
+Betriebstechnik an.
 
-## Hintergrund
-Selektiver Schwund trifft einzelne Frequenzen: Bei AM kann der Träger verschwinden, während die Seitenbänder
-ankommen – es entstehen starke Verzerrungen. SSB und CW sind dagegen robuster. Diversity-Empfang mit zwei
-Antennen nutzt aus, dass sie selten gleichzeitig schwinden.
+## Hintergrund B14-12
+Am häufigsten ist der **Interferenzschwund**: Dasselbe Signal kommt auf zwei Wegen an, etwa über einen und über zwei
+Sprünge. Die Wege sind unterschiedlich lang, darum kommen die Wellen mal im Gleichtakt und mal gegeneinander an. Da
+sich die Ionosphäre ständig bewegt, ändert sich das laufend.
+
+Dieser Schwund ist oft **frequenzabhängig** (selektiver Schwund): Bei AM kann der Träger verschwinden, während die
+Seitenbänder ankommen, und es entstehen starke Verzerrungen. SSB und CW sind dagegen robuster. Moderne Digimodes wie
+FT8 sind so gebaut, dass sie auch bei starkem Fading noch dekodieren.
+
+## Wozu? B14-43
+Polarisationsfading erklärt, warum dein Signal im Sekundentakt **auf- und abschwankt**, obwohl der Sender gleich
+bleibt. Wer zwei Antennen hat, kann es oft ausgleichen.
+
+## Hintergrund B14-43
+Im Magnetfeld der Erde teilt die Ionosphäre eine Welle in zwei Anteile, die sich unterschiedlich ausbreiten. Am
+Empfangsort setzen sie sich wieder zusammen, mit einer **Polarisation**, die sich laufend ändert. Ein Signal, das
+horizontal abgestrahlt wurde, kann also schräg oder vertikal ankommen.
+
+Darum ist auf Kurzwelle die Polarisation der Antennen **weniger wichtig** als auf UKW. Eine vertikale Antenne kann
+eine horizontal sendende Station gut hören. Profis nutzen **Diversity-Empfang**: Zwei Antennen mit verschiedener
+Polarisation oder an verschiedenen Orten schwinden selten gleichzeitig.
+
+## Wozu? B14-44
+Bei einer schwachen DX-Station kommt es oft darauf an, das Rufzeichen und den Rapport in einer **Signalspitze**
+durchzubringen. Wer weiß, wie man mit Schwund umgeht, schafft die Verbindung.
+
+## Hintergrund B14-44
+„Schwund“ ist das deutsche Wort für Fading, im Q-Code **QSB**. Ein Schwund kann Sekunden dauern, aber auch Minuten,
+wenn sich die Ionosphäre langsam verändert. Bei langsamem Schwund lohnt es sich, auf die nächste Spitze zu warten.
+
+Schmalbandige Verfahren helfen, weil ihre ganze Energie in einem schmalen Kanal liegt. Bei gleichem Rauschen
+bleiben sie länger lesbar. Bei CW reichen ein paar Hundert Hertz Bandbreite, bei SSB braucht man rund 2,7 kHz.
+
 ## Quiz
 - Was bedeutet die Q-Gruppe QSB?
   - [x] Schwund – die Signalstärke schwankt

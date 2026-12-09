@@ -58,17 +58,65 @@ In der Prüfung werden einige davon gefragt.
 **QRP** – „vermindern Sie Ihre Sendeleistung“. In Sprechfunk etwa: „Bitte **QRP**, du bist hier sehr laut.“
 (Das Gegenteil, Leistung erhöhen, ist **QRO**.)
 
-## Wozu?
-Q-Gruppen sparen Zeit und funktionieren mit jeder Gegenstation, egal welche Sprache sie spricht. In
-Telegraphie (CW) sind sie unverzichtbar, im Sprechfunk wirst du QRZ, QSY und QTH ständig hören.
+## Wozu? B3-27
+Q-Gruppen sparen Zeit und funktionieren mit jeder Gegenstation, egal welche Sprache sie spricht. Auch am 2-m-Relais
+wirst du „QSY“, „QTH“ und „QRT“ ständig hören.
 
-## Hintergrund
-Der Q-Schlüssel stammt aus der Zeit der Funktelegraphie um 1912 und ist in der VO Funk der ITU festgelegt. Die
-Bereiche QAA–QNZ gehören dem Flugfunk, QOA–QQZ dem Seefunk; die im Amateurfunk üblichen kommen aus QRA–QUZ.
-Viele haben im Amateurfunk eine erweiterte Bedeutung bekommen: „QRP“ heißt ursprünglich „verringern Sie die
-Sendeleistung“, unter Funkamateuren aber auch „Betrieb mit kleiner Leistung“ (bis 5 W).
+## Hintergrund B3-27
+Der **Q-Schlüssel** stammt aus der Zeit der Funktelegrafie um **1912** und ist in der VO Funk der ITU festgelegt.
+Damals funkten Schiffe aus aller Welt miteinander. Die Funker sprachen verschiedene Sprachen, mussten sich aber
+schnell verständigen.
 
-Im Katalog unter B14-03 stehen weitere Q-Gruppen, die man für Klasse 4 kennen sollte (QRV, QRX, QTH, QRN …).
+Die Bereiche **QAA–QNZ** gehören dem Flugfunk, **QOA–QQZ** dem Seefunk; die im Amateurfunk üblichen stammen aus
+**QRA–QUZ**. Im Sprechfunk sind Q-Gruppen streng genommen unnötig, weil man es auch sagen könnte. Sie haben sich aber
+als Jargon durchgesetzt.
+
+## Wozu? B3-28
+Diese sechs Q-Gruppen kommen in fast **jeder Verbindung** vor: Man fragt nach der Frequenz (QRL), wechselt sie (QSY),
+klagt über Störungen (QRM, QSB) und vergleicht die Entfernung (QRB).
+
+## Hintergrund B3-28
+Die Gruppen kommen paarweise vor: **QRM** ist die Störung durch Menschen (andere Sender, Geräte), **QRN** die
+natürliche Störung (Gewitter, atmosphärisches Rauschen). **QSB** ist der Schwund, also das Schwanken der Feldstärke.
+
+**QRB** gibt man meist in Kilometern an. Moderne Logprogramme berechnen es aus den Locatoren der beiden Stationen. Mit
+**QSY** verabredet man einen Frequenzwechsel, z. B. vom Relais auf eine Direktfrequenz, damit das Relais frei wird.
+
+## Wozu? B3-29
+Mit **QRT** verabschiedest du dich von der Frequenz. **QSL** hörst du doppelt: als „verstanden“ und als die
+**QSL-Karte**, die viele Funkamateure nach einer Verbindung austauschen.
+
+## Hintergrund B3-29
+**QSL-Karten** sind Postkarten mit Rufzeichen, Datum, Uhrzeit, Band, Sendeart und Rapport. Sie bestätigen eine
+Verbindung schriftlich. Viele Funkamateure sammeln sie, und für **Diplome** braucht man Bestätigungen. Verschickt
+werden sie oft gesammelt über ein **QSL-Büro**, in Österreich das des ÖVSV.
+
+Heute werden viele Verbindungen auch elektronisch bestätigt, etwa über **Logbook of the World** oder **eQSL**. Eine
+schöne Papier-QSL aus einem fernen Land ist aber für viele noch immer etwas Besonderes.
+
+## Wozu? B14-03
+In Telegrafie sind Q-Gruppen **unverzichtbar**: Eine ganze Frage passt in drei Buchstaben. Für Klasse 4 solltest du die
+ganze Liste aus dem Katalog kennen, denn in der Prüfung werden einige davon gefragt.
+
+## Hintergrund B14-03
+Das **Fragezeichen** macht aus der Aussage eine Frage: „QTH?“ heißt „Wo ist Ihr Standort?“, „QTH Salzburg“ heißt „Mein
+Standort ist Salzburg“. So kann man in CW ganze Gespräche führen, ohne eine Sprache zu teilen.
+
+Einige Gruppen haben im Amateurfunk eine **erweiterte Bedeutung**: **QRP** heißt ursprünglich „verringern Sie die
+Leistung“, unter Funkamateuren aber auch „Betrieb mit kleiner Leistung“ (bis 5 W). **QRZ?** („Wer ruft mich?“) ist auch
+der Name einer bekannten Rufzeichen-Datenbank im Internet.
+
+## Wozu? B14-04
+Ist eine Station sehr laut, etwa im Ortsverkehr, sendet sie oft mehr Leistung als nötig. Mit **QRP** bittest du sie,
+zu reduzieren. So stört sie weniger andere Stationen.
+
+## Hintergrund B14-04
+Die Regel „**so viel Leistung wie nötig, so wenig wie möglich**“ gehört zur guten Betriebstechnik. Weniger Leistung
+heißt weniger Störungen, weniger Strahlung und weniger Strom.
+
+**QRP**-Betrieb ist im Amateurfunk eine eigene Disziplin: Funkamateure versuchen mit höchstens **5 W** (in CW) oder
+sogar weniger als 1 W weltweite Verbindungen. Mit CW und einer guten Antenne gelingt das erstaunlich oft. Das
+Gegenteil, **QRO**, heißt „Leistung erhöhen“.
 
 ## Merkhilfe
 **QRM** – **M**ensch stört (andere Sender), **QRN** – **N**atur stört (Gewitter, atmosphärisches Rauschen).

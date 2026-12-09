@@ -21,13 +21,30 @@ gerade ebenfalls Sonnenauf- oder -untergang ist.
 
 ::bild grey-line | Die Dämmerungszone wandert mit der Sonne um die Erde.
 
-## Wozu?
-Für seltene DX-Stationen auf den unteren Bändern planen Funkamateure ihre Zeit nach der Grey-Line: Liegen beide
+## Wozu? B14-19
+Die Dämmerung ist die **beste Zeit** für die unteren Bänder. Morgens und abends lohnt es sich, auf 80 m und 40 m nach
+DX zu hören, auch für kurze Zeit.
+
+## Hintergrund B14-19
+Morgens und abends ändern sich die Schichten unterschiedlich schnell. Die **D-Schicht** entsteht und verschwindet
+rasch mit der Sonne. Die **F-Schicht** reagiert träger und bleibt nach Sonnenuntergang noch lange ionisiert.
+
+Kurz nach Sonnenuntergang ist die dämpfende D-Schicht schon schwach, die F-Schicht aber noch stark: Die unteren Bänder
+gehen weit. Bei Sonnenaufgang ist es umgekehrt: Die D-Schicht entsteht schnell und schließt die unteren Bänder oft
+innerhalb von Minuten.
+
+## Wozu? B14-20
+Für seltene DX-Stationen auf den unteren Bändern planen Funkamateure ihre Zeit nach der **Grey-Line**: Liegen beide
 Stationen gleichzeitig in der Dämmerung, ist die Chance am größten.
 
-## Hintergrund
-Die Grey-Line verläuft je nach Jahreszeit unterschiedlich schräg zu den Breitengraden. Programme und Webseiten
-zeigen sie als Karte mit Tag- und Nachtseite. Die günstigen Bedingungen halten oft nur 15–30 Minuten.
+## Hintergrund B14-20
+Die Grey-Line verläuft je nach Jahreszeit unterschiedlich schräg zu den Breitengraden. Zur Sonnenwende verläuft sie
+besonders schräg und verbindet z. B. Europa im Sommer am Abend mit ganz anderen Weltgegenden als im Winter.
+
+Programme und Webseiten zeigen sie als Karte mit Tag- und Nachtseite. Die günstigen Bedingungen halten oft nur
+**15–30 Minuten**. Viele DXer kennen die Sonnenauf- und -untergangszeiten ihrer Wunschziele.
+::bild grey-line | Die Dämmerungszone wandert mit der Sonne um die Erde.
+
 ## Quiz
 - Was ist die Grey-Line?
   - [x] die Dämmerungszone zwischen Tag und Nacht

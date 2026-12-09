@@ -49,19 +49,87 @@ Unter 30 MHz (Amateurbänder 160 m bis 10 m):
   (DX) möglich; die tote Zone wird größer.
 - In der **Dämmerung** (Grey-Line) gibt es oft besonders gute Bedingungen.
 
-## Wozu?
-Damit wählst du das richtige Band: Wer abends auf 10 m ruft, hört oft niemanden – wer tagsüber auf 80 m nach
-Übersee ruft, ebenfalls.
+## Wozu? B14-07
+Kurzwelle ist **unberechenbar** – und genau das macht sie spannend. Du lernst, die Bedingungen zu lesen: Welches Band
+ist offen, wohin, und wie lange noch?
 
-## Hintergrund
-Tagsüber dämpft die D-Schicht die unteren Bänder stark, nachts verschwindet sie – darum gehen 160 m und 80 m erst
-nachts weit. Die oberen Bänder brauchen eine stark ionisierte F-Schicht, die es nur tagsüber und bei vielen
-Sonnenflecken gibt.
+## Hintergrund B14-07
+Auf UKW reicht ein Signal etwa so weit, wie man sehen kann. Auf Kurzwelle dagegen wirkt die **Ionosphäre** in 60–400
+km Höhe wie ein Spiegel. Ein Signal kann mit 100 W nach Australien kommen, während der Nachbar im Nachbarort nichts
+hört, weil er in der toten Zone liegt.
 
+Erfahrene Funkamateure verfolgen deshalb Sonnenflecken, Tageszeit und Jahreszeit. Sie hören auf Baken und nutzen
+Vorhersagen. Hilfreich sind auch Websites, auf denen Empfänger weltweit melden, wer gerade wo gehört wird, etwa
+WSPR oder das Reverse Beacon Network.
+
+## Wozu? B14-08
+Die Bodenwelle ist der **zuverlässige** Weg für Verbindungen im eigenen Bundesland, auch auf Kurzwelle. Für Notfunk
+ist das wichtig: 80 m über Bodenwelle funktioniert ohne Relais und Internet.
+
+## Hintergrund B14-08
+Die Bodenwelle breitet sich **entlang der Erdoberfläche** aus und folgt der Erdkrümmung. Dabei verliert sie Energie an
+den Boden. Je höher die Frequenz und je schlechter der Boden leitet, desto schneller wird sie schwächer.
+
+Am weitesten kommt sie über **Meerwasser**, das sehr gut leitet. Über trockenem, felsigem Boden ist die Reichweite
+viel kleiner. Für die Bodenwelle sind **vertikale** Antennen am besten, weil die Bodenwelle vertikal polarisiert ist.
+Darum senden auch Mittelwellen-Rundfunksender mit hohen Masten.
+
+## Wozu? B14-09
+Die Raumwelle macht **weltweiten Funk** mit kleiner Leistung möglich. Ohne sie gäbe es auf Kurzwelle kein DX, keine
+Verbindung nach Japan oder Südamerika.
+
+## Hintergrund B14-09
+Die Raumwelle wird in der **Ionosphäre** nicht wie an einem Spiegel reflektiert, sondern allmählich **gebrochen**, bis
+sie wieder zur Erde zurückkehrt. Ein einzelner Sprung über die F2-Schicht reicht bis etwa **4 000 km**. Für weitere
+Entfernungen braucht es mehrere Sprünge zwischen Ionosphäre und Erde, bei denen jedes Mal Energie verloren geht.
+
+Ob die Welle zurückkommt, hängt von der **Frequenz** und vom **Winkel** ab. Ist die Frequenz zu hoch (über der MUF),
+geht sie ins All. Flache Abstrahlwinkel bringen die größten Sprungweiten; darum sind für DX hoch aufgehängte Antennen
+besser.
 ::bild tote-zone | Bodenwelle und Raumwelle – dazwischen liegt die tote Zone.
+
+## Wozu? B14-13
+Jeder Frequenzbereich verhält sich anders. Wenn du das weißt, wählst du für jede Aufgabe das richtige Band: 80 m für
+Runden im Land, 20 m für DX, 2 m für den Ortsverkehr.
+
+## Hintergrund B14-13
+Faustregel: **Je höher die Frequenz, desto mehr verhält sich die Welle wie Licht**. Lange Wellen folgen der Erde,
+Kurzwellen werden von der Ionosphäre zurückgebrochen, UKW geht geradlinig und durchdringt die Ionosphäre.
+
+Der Bereich um **30–50 MHz** ist eine Übergangszone. Das 6-m-Band zeigt in manchen Jahren Kurzwelleneigenschaften,
+in anderen verhält es sich wie UKW. Darum nennen es Funkamateure das „magische Band“. Auf **UKW** kommt man trotzdem
+oft weiter als bis zum Horizont, weil die Atmosphäre die Wellen leicht beugt. Man rechnet mit etwa einem Siebtel mehr
+als der optischen Sicht.
+
+## Wozu? B14-26
+Mit diesem Wissen kannst du eine Verbindung **planen**: Wann soll ich auf welchem Band nach Nordamerika rufen? Wann
+ist 10 m offen?
+
+## Hintergrund B14-26
+Es gibt zwei gegenläufige Effekte: Die **D-Schicht** dämpft vor allem die niedrigen Frequenzen, und zwar tagsüber.
+Die **F-Schicht** bricht hohe Frequenzen nur zurück, wenn sie stark ionisiert ist, also tagsüber und bei vielen
+Sonnenflecken.
+
+Daraus ergibt sich die Faustregel „**tagsüber hoch, nachts tief**“. Die **höheren Bänder** (20, 15, 10 m) funktionieren
+tagsüber und im **Sonnenfleckenmaximum** am besten. Die **niedrigen Bänder** (160, 80 m) sind Nacht- und
+Winterbänder. 40 m liegt dazwischen und ist fast immer für irgendetwas offen.
+
+## Wozu? B14-30
+Wenn du abends eine Runde auf 80 m machen willst, ist das anders als am Vormittag. Wer die Tageszeit kennt, weiß, wen
+er erreichen kann – und wen nicht.
+
+## Hintergrund B14-30
+Die **D-Schicht** in rund 60–90 km Höhe entsteht nur, solange die **Sonne** scheint. Sie bricht die Wellen kaum
+zurück, **dämpft** sie aber, besonders bei niedrigen Frequenzen. Nach Sonnenuntergang verschwindet sie innerhalb
+weniger Stunden.
+
+Dann können die Wellen auf 160 m, 80 m und 40 m die höheren Schichten erreichen und kommen weit zurück. Gleichzeitig
+wird die **tote Zone** größer, weil die nachts schwächer ionisierte Ionosphäre steile Wellen nicht mehr zurückbricht.
+Darum hört man nachts auf 80 m Stationen aus ganz Europa, aber manchmal nicht den Funkfreund 200 km weiter.
 
 ## Merkhilfe
 **Tiefe Bänder – Nachtbänder, hohe Bänder – Tagbänder.**
+
 ## Quiz
 - Wovon hängt die Reichweite der Bodenwelle vor allem ab?
   - [x] von der Frequenz – je höher, desto stärker gedämpft

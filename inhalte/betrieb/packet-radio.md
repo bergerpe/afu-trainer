@@ -32,15 +32,43 @@ nicht das zugeteilte Rufzeichen, muss dieses im Text **am Beginn, vor dem Ende u
 **Betrieblich**: Inhalte wie im übrigen Amateurfunk – **offen** und ohne wirtschaftlichen Zweck; Mailboxen sind für
 alle zugänglich.
 
-## Wozu?
-Packet Radio war das „Internet der Funkamateure“. Heute lebt das Prinzip in **APRS** (Positions- und Kurzmeldungen,
-z. B. auf 144,800 MHz) weiter.
+## Wozu? B3-31
+Packet Radio war das „Internet der Funkamateure“. Heute lebt das Prinzip in **APRS** weiter: Auf 144,800 MHz senden
+Fahrzeuge, Wanderer und Wetterstationen ihre Position, die du auf einer Karte sehen kannst.
 
-## Hintergrund
-Weil alle Stationen auf einer Frequenz senden, hört jede vorher, ob der Kanal frei ist (CSMA). Mehrere
+## Hintergrund B3-31
+Packet Radio entstand in den **1980er-Jahren**. Das Protokoll **AX.25** ist eine Anpassung eines damaligen
+Computerprotokolls (X.25) an den Funk; statt Netzadressen dienen **Rufzeichen** als Adressen.
+
+Die **Prüfsumme** ist der Schlüssel: Der Empfänger rechnet sie selbst nach. Stimmt sie nicht, wird das Paket verworfen
+und neu angefordert. Darum kommen die Daten fehlerfrei an, auch wenn der Funkkanal gestört ist. Früher brauchte man
+ein eigenes Gerät (TNC), heute genügt oft die Soundkarte des Computers.
+::bild paket | Die Prüfsumme verrät Übertragungsfehler – das Paket wird dann neu gesendet.
+
+## Wozu? B14-61
+Mit Packet Radio und seinen Nachfolgern kannst du Daten übertragen, wenn kein Internet zur Verfügung steht – etwa im
+**Notfunk** für Listen, Lagemeldungen oder E-Mails über Funk.
+
+## Hintergrund B14-61
+Weil alle Stationen auf **einer Frequenz** senden, hört jede vorher, ob der Kanal frei ist (**CSMA**). Mehrere
 Verbindungen teilen sich so eine Frequenz – aber je mehr Stationen, desto langsamer.
 
-::bild paket | Die Prüfsumme verrät Übertragungsfehler – das Paket wird dann neu gesendet.
+Bei Packet Radio steht das Rufzeichen im **Adressfeld** jedes Pakets. Damit ist die Kennungspflicht automatisch
+erfüllt. Ist das Betriebsrufzeichen ein anderes (z. B. mit Zusatz), muss das zugeteilte Rufzeichen im Text vorkommen.
+Nachfolger wie **Winlink** oder **VARA** übertragen über Kurzwelle sogar E-Mails, ohne Internet am eigenen Standort.
+
+## Wozu? B14-62
+Mailboxen und Netzknoten sind die **Infrastruktur** von Packet Radio. Wer sie nutzt, sollte wissen, wer sie betreibt
+und was dort erlaubt ist.
+
+## Hintergrund B14-62
+In den 1990er-Jahren gab es in Österreich ein dichtes **Packet-Radio-Netz**: Netzknoten auf Bergen, verbunden über
+Funkstrecken, mit Mailboxen in vielen Bundesländern. Vielerorts ist an seine Stelle das **HAMNET** getreten, ein
+schnelles IP-Netz der Funkamateure auf Mikrowellen.
+
+Eine Mailbox muss für **alle** Funkamateure zugänglich sein, weil der Amateurfunk offen ist. Die erste Inbetriebnahme
+und die Stilllegung muss der Betreiber der Funküberwachung **schriftlich anzeigen**. Digipeater haben ein **X** im
+Rufzeichen wie Relais und Klubstationen.
 
 ## Quiz
 - Welches Protokoll verwendet Packet Radio?

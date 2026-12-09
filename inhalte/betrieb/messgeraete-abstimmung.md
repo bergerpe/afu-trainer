@@ -28,13 +28,44 @@ Aussendung (keine Oberwellen, kein Splatter) achten.
 3. **Nicht übersteuern** und die **zulässige Leistung** (Stufe A: 100 W) nicht überschreiten.
 4. Erst dann wieder auf die Antenne umschalten.
 
-## Wozu?
-Für Klasse 3 und 4 mit unveränderten Fertiggeräten ist meist kein eigenes Messgerät vorgeschrieben – aber ein
-**Leistungsmesser**, wenn das Gerät mehr als 100 W kann. Wer über die Antenne abstimmt, stört andere.
+## Wozu? B14-48
+Mit unveränderten Fertiggeräten bist du von den meisten Pflichten befreit. Sobald du **selbst baust** oder eine
+Endstufe betreibst, die mehr kann als erlaubt, brauchst du Messgeräte.
 
-## Hintergrund
-Eine Kunstantenne ist ein Widerstand von 50 Ω, der die Leistung in Wärme umsetzt. Abstimmbare Endstufen (z. B. mit
-Röhren) stellt man mit Tune- und Load-Kondensator auf maximale Leistung bei zulässigem Strom ein.
+## Hintergrund B14-48
+Die Regeln haben einen Zweck: Wer seine **Frequenz** nicht genau kennt, sendet womöglich außerhalb des Bands. Wer
+seine **Leistung** nicht misst, überschreitet die Leistungsstufe. Und über **50 V** wird Spannung für Menschen
+gefährlich, etwa bei Röhrenendstufen mit Anodenspannungen von über 1000 V.
+
+Fertige Transceiver zeigen Frequenz und Leistung selbst an. Ein **Stehwellen- und Leistungsmessgerät** zwischen
+Gerät und Antenne gehört aber in fast jede Station. Es zeigt auch, ob die Antenne gut angepasst ist.
+
+## Wozu? B14-49
+Endstufen, vor allem mit **Röhren**, muss man für jedes Band abstimmen. Wer dabei über die Antenne sendet, stört alle
+anderen auf der Frequenz.
+
+## Hintergrund B14-49
+Eine **Kunstantenne** (Dummy Load) ist ein Widerstand von 50 Ω, der die Sendeleistung in **Wärme** umsetzt. Für die
+Endstufe sieht sie aus wie eine perfekt angepasste Antenne, strahlt aber fast nichts ab. Große Modelle sind in Öl
+gekühlt.
+
+Eine **übersteuerte** Endstufe arbeitet nicht mehr linear. Sie erzeugt **Oberwellen** und **Splatter**, die
+Nachbarfrequenzen und andere Funkdienste stören. Bei SSB hilft eine saubere **ALC**-Einstellung am Transceiver, die
+Endstufe nicht zu überfahren.
+
+## Wozu? B3-38
+Auch mit Klasse 3 kannst du eine **Endstufe** für 2 m oder 70 cm betreiben. Wenn sie abstimmbar ist, musst du das
+Abstimmen beherrschen, ohne andere zu stören und ohne deine Leistungsstufe zu überschreiten.
+
+## Hintergrund B3-38
+Bei **Röhrenendstufen** stellt man mit zwei Drehkondensatoren ab: **Tune** (Abstimmung des Schwingkreises) und
+**Load** (Ankopplung an die Last). Man sucht die maximale Leistung bei zulässigem Anodenstrom. Halbleiterendstufen
+sind meist breitbandig und müssen nicht abgestimmt werden.
+
+Für Klasse 3 gilt Leistungsstufe A mit **100 W**. Kann die Endstufe mehr, brauchst du während des Betriebs ständig
+ein **Leistungsmessgerät**. Achte auch darauf, dass die Kunstantenne für 2 m oder 70 cm geeignet ist: Billige
+Modelle sind oft nur für Kurzwelle gebaut.
+
 ## Quiz
 - Womit stimmt man einen Leistungsverstärker ab?
   - [x] mit einer strahlungsfreien Kunstantenne

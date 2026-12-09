@@ -24,17 +24,31 @@ November · Oscar · Papa · Quebec · Romeo · Sierra · Tango · Uniform · Vi
 
 Ziffern spricht man deutlich, die **2** als „**Zwo**“. Beispiel: **OE2PDR** = Oscar Echo Zwo Papa Delta Romeo.
 
-## Wozu?
-In der Prüfung buchstabierst du deinen Namen oder einen Text, den der Prüfer vorgibt. Im Funkbetrieb
-brauchst du es bei jedem Rufzeichen: Bei Rauschen oder Störungen sind „P“, „B“ und „D“ kaum zu unterscheiden, „Papa“,
-„Bravo“ und „Delta“ dagegen schon.
+## Wozu? B3-13
+In der Prüfung buchstabierst du deinen **eigenen Namen**. Im Funkbetrieb brauchst du es bei jedem Rufzeichen: Bei
+Rauschen oder Störungen sind „P“, „B“ und „D“ kaum zu unterscheiden, „Papa“, „Bravo“ und „Delta“ dagegen schon.
 
-## Hintergrund
-Die Wörter wurden in den 1950er-Jahren so ausgewählt, dass sie in vielen Sprachen bekannt und auch bei schlechter
-Verbindung verwechslungsfrei sind. Deshalb die Schreibweisen **Alfa** (nicht Alpha) und **Juliett** (mit tt) –
-damit Sprecher anderer Sprachen sie richtig aussprechen. Das deutsche Alphabet (Anton, Berta …) ist im
-internationalen Funkverkehr nicht üblich. Ziffern werden auf Deutsch gesprochen, „zwo“ statt „zwei“ vermeidet
-die Verwechslung mit „drei“.
+## Hintergrund B3-13
+Die Wörter wurden in den **1950er-Jahren** für die Luftfahrt (ICAO) ausgewählt. Sie sollten in vielen Sprachen
+bekannt und auch bei schlechter Verbindung verwechslungsfrei sein. Deshalb die Schreibweisen **Alfa** (nicht Alpha)
+und **Juliett** (mit tt): Sprecher anderer Sprachen sollen sie richtig aussprechen.
+
+Heute verwenden Flugfunk, Seefunk, Militär, Polizei und Funkamateure dasselbe Alphabet. Das deutsche Alphabet
+(Anton, Berta …) ist im internationalen Funkverkehr nicht üblich. Übe deinen Namen und dein späteres Rufzeichen so
+lange, bis du nicht mehr nachdenken musst.
+
+## Wozu? B14-51
+In der Prüfung gibt der Prüfer einen **Text** vor, den du buchstabieren musst. Im Funk buchstabierst du Rufzeichen,
+Namen und Orte, besonders bei DX-Verbindungen mit schwachen Signalen.
+
+## Hintergrund B14-51
+Bei Rufzeichen werden **Ziffern** gesprochen, auf Deutsch oder Englisch. Im Deutschen sagt man „**zwo**“ statt
+„zwei“, damit es nicht mit „drei“ verwechselt wird. Englischsprachige Funkamateure sagen für die 9 oft „niner“, wie
+im Flugfunk.
+
+Bei DX-Verbindungen hört man manchmal **andere Wörter** wie „Japan“ oder „Kilowatt“ statt der ICAO-Wörter, wenn die
+Standardwörter nicht durchkommen. Für die Prüfung und den normalen Betrieb gilt aber das internationale Alphabet.
+Umlaute löst man auf: Ä = Alfa Echo.
 
 ## Merkhilfe
 Üben mit Autokennzeichen beim Spazierengehen: S-123-AB → Sierra Eins Zwo Drei Alfa Bravo.

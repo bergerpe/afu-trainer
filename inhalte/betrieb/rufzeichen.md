@@ -49,15 +49,67 @@ Die **Ziffer** gibt das **Bundesland** an, in dem der **feste Standort** der Sta
 
 ::bild rufzeichen | Die Ziffer zeigt das Bundesland des festen Standorts.
 
-## Wozu?
-Das Rufzeichen ist deine Identität am Funk. Am Rufzeichen erkennst du sofort, woher eine Station kommt – und andere
-erkennen es an deinem. Der Zusatz sagt der Gegenstation, wo du wirklich bist.
+## Wozu? B3-03
+Dein Rufzeichen ist deine **Identität** am Funk. Am Aufbau erkennst du sofort, woher eine österreichische Station kommt
+und ob es eine Klubstation oder ein Relais ist.
 
-## Hintergrund
-Die Landeskenner sind weltweit von der ITU vergeben (VO Funk Art. 19); manche Länder haben mehrere (Deutschland
-DA–DR). Die Ziffer **0** bekommen österreichische Stationen in Gebieten, die zu keinem Staat gehören. Bei APRS mit
-GPS-Position entfällt der Bundeslandzusatz, weil die Position ohnehin mitgesendet wird. Für besondere Anlässe kann
-das Fernmeldebüro **Sonderrufzeichen** zuweisen (TKG 2021 § 40).
+## Hintergrund B3-03
+Die **Ziffer** zeigt das Bundesland, in dem der feste Standort der Station laut Bewilligung liegt. Funkst du von
+einem anderen Bundesland aus, hängst du dessen Ziffer an (z. B. /7).
+
+Rufzeichen mit nur **einem** Buchstaben nach der Ziffer sind selten und begehrt, weil sie kurz sind. Das **X** nach
+der Ziffer markiert Relais, Baken und Klubstationen. So erkennst du am Rufzeichen, ob du eine Person oder eine
+Einrichtung hörst.
+::bild rufzeichen | Die Ziffer zeigt das Bundesland des festen Standorts.
+
+## Wozu? B3-04
+Sobald du nicht von zu Hause funkst, gehört ein **Zusatz** zu deinem Rufzeichen. Die Gegenstation weiß dann, wo du
+wirklich bist, und kann z. B. die Entfernung einschätzen.
+
+## Hintergrund B3-04
+Mit dem Zusatz **/Ziffer** zeigst du, in welchem Bundesland du gerade bist. Das ist für Diplome wichtig, etwa wenn
+jemand alle neun Bundesländer sammelt. **/M** (mobil) heißt im Fahrzeug, **/P** (portabel) mit einer vorübergehend
+aufgebauten Station, z. B. auf einem Berg.
+
+Im **Ausland** kommt der Landeskenner des Gastlandes **vor** das Rufzeichen, z. B. **I/OE2PDR** in Italien oder
+**DL/OE2PDR** in Deutschland. Daran erkennt man, dass du dort mit CEPT-Lizenz funkst.
+
+## Wozu? B14-50
+Das Rufzeichenschema ist **weltweit** einheitlich. Wer es versteht, kann auch ein fremdes Rufzeichen wie JA1ABC oder
+VK2XYZ zerlegen und weiß, woher die Station kommt.
+
+## Hintergrund B14-50
+Die **ITU** teilt jedem Land eine Präfix-Reihe zu (VO Funk Artikel 19). Österreich hat die ganze Reihe **OEA–OEZ**;
+im Amateurfunk werden nur OE + Ziffer verwendet. Dieselben Präfixe gelten auch für andere Funkdienste, etwa für
+Flugzeuge: Österreichische Luftfahrzeuge tragen Kennzeichen mit **OE-**.
+
+Viele Länder nutzen die **Ziffer** ähnlich wie Österreich für Regionen: In Japan (JA1–JA0) und Australien (VK1–VK9)
+zeigt sie das Gebiet, in den USA den Rufzeichenbezirk bei der Lizenzerteilung.
+
+## Wozu? B14-53
+Die Zusätze erzählen eine Geschichte: **/MM** heißt Funk auf einem Schiff auf hoher See, **/AM** aus einem Flugzeug.
+Solche Stationen sind selten und begehrt.
+
+## Hintergrund B14-53
+**/MM** (maritime mobile) darf nur außerhalb der Hoheitsgewässer verwendet werden. Innerhalb gelten die Regeln des
+Küstenstaats. **/AM** (aeronautical mobile) ist sehr selten, etwa aus Segel- oder Kleinflugzeugen.
+
+Ein Gast in Österreich setzt **OE/** vor sein Rufzeichen, etwa **OE/DL1ABC**. Bei der Gegenstation im Log sollte man den Zusatz immer mit aufschreiben, sonst
+passt die QSL-Bestätigung nicht.
+
+## Wozu? B14-55
+Am Rufzeichen siehst du sofort, aus welchem **Bundesland** eine Station kommt. Für **Diplome** wie „alle
+Bundesländer“ ist das wichtig.
+
+## Hintergrund B14-55
+Die Zuordnung der Ziffern muss man auswendig lernen:
+1 Wien, 2 Salzburg, 3 Niederösterreich, 4 Burgenland, 5 Oberösterreich, 6 Steiermark, 7 Tirol, 8 Kärnten,
+9 Vorarlberg.
+
+Die Ziffer **0** bekommen österreichische Stationen in Gebieten, die zu **keinem Staat** gehören, etwa in der Antarktis
+oder auf hoher See. Bei **APRS** mit GPS-Position entfällt der Bundeslandzusatz, weil die Position ohnehin mitgesendet
+wird. Für besondere Anlässe kann das Fernmeldebüro **Sonderrufzeichen** zuweisen.
+::bild rufzeichen | Die Ziffer zeigt das Bundesland des festen Standorts.
 
 ## Merkhilfe
 Die Bundeshauptstadt zuerst (**1 = Wien**), das westlichste Land zuletzt (**9 = Vorarlberg**).

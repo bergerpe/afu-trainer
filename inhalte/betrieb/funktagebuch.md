@@ -22,14 +22,32 @@ dazu, den Funkbetrieb **nachvollziehbar** zu machen – vor allem beim **Not- un
 Inhalt) und für die **Fernmeldebehörde** zur Klärung **frequenztechnischer Fragen** (z. B. bei Störungen). Pflicht ist
 es nur in diesen Fällen; viele führen es freiwillig, etwa für **QSL-Karten** und Diplome.
 
-## Wozu?
-Für den normalen Funkbetrieb ist das Log freiwillig – aber fast jeder führt eines (heute meist elektronisch), für
-QSL-Karten, Diplome und Contests. Im Notfunk ist es Pflicht, damit nachvollziehbar ist, was übermittelt wurde.
+## Wozu? B14-37
+Für deinen normalen Funkbetrieb musst du **kein** Funktagebuch führen. Bei einer Notfunkübung aber schon, und dann
+musst du wissen, was hinein muss.
 
-## Hintergrund
-Früher war das Funktagebuch generell verpflichtend; der Fragenkatalog von 2009 setzt das noch voraus. Seit das
-Amateurfunkrecht ins Telekommunikationsgesetz übernommen wurde, gilt die Pflicht nur noch in den genannten Fällen.
-Über 30 MHz genügen bei beweglichem Betrieb Datum, Fahrtzeit, Frequenzbereich und Gebiet.
+## Hintergrund B14-37
+Früher war das Funktagebuch generell **Pflicht**; der Fragenkatalog von 2009 setzt das noch voraus. Heute gilt die
+Pflicht nur noch für Not- und Katastrophenfunk, Übungen dafür und auf Verlangen der Behörde.
+
+Die Angaben folgen der AFV: Datum, Zeit, Gegenstelle, Frequenz, Sendeart und Standort. Bei beweglichem Betrieb über
+30 MHz genügen Datum, Fahrtzeit, Frequenzbereich und Gebiet. Ein elektronisches Log enthält die meisten Angaben
+ohnehin. Programme wie Log4OM oder die Logfunktion im Contest-Programm schreiben sie automatisch mit.
+
+## Wozu? R-34
+Fast jeder Funkamateur führt ein **Log**: für QSL-Karten, Diplome, Contests und die eigene Erinnerung. Rechtlich ist es
+aber nur in wenigen Fällen Pflicht.
+
+## Hintergrund R-34
+Beim **Notfunk** dient das Funktagebuch als Nachweis: Welche Nachricht wurde wann an wen übermittelt? Darum muss dort
+der **vollständige Inhalt** samt Identität und Standort der Gegenstelle aufgezeichnet werden.
+
+Bei **Störungen** kann das Fernmeldebüro verlangen, dass du für eine Zeit ein Funktagebuch führst. So lässt sich
+klären, ob eine Störung zu deinen Sendezeiten passt.
+
+Für das freiwillige Log gibt es heute weltweite Online-Datenbanken wie **Logbook of the World** (ARRL), **eQSL** oder
+**Club Log**. Dort werden Verbindungen elektronisch bestätigt, ohne Papier-QSL-Karten.
+
 ## Quiz
 - Wann muss ein Funkamateur ein Funktagebuch führen?
   - [x] bei Not- und Katastrophenfunk, Übungen dafür und auf Verlangen der Behörde

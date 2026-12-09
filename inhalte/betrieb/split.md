@@ -25,13 +25,31 @@ ihrer Frequenz.
 
 ::bild split | Wer auf der Sendefrequenz der DX-Station ruft, stört alle, die sie hören wollen.
 
-## Wozu?
-Wer bei Split auf der Frequenz der DX-Station ruft, macht sie für alle anderen unhörbar – das ist der klassische
-Anfängerfehler. Moderne Geräte haben eine Split-Taste mit zwei VFOs.
+## Wozu? B3-33
+Auch auf 2 m kommt Split vor, etwa bei Satelliten oder bei seltenen Stationen. Moderne Geräte haben dafür eine
+**Split-Taste** mit zwei Frequenzspeichern (VFO A und B).
 
-## Hintergrund
-Auch Relais arbeiten im Prinzip im Split: Eingabe und Ausgabe liegen auseinander (Ablage). Dort stellt man das aber
+## Hintergrund B3-33
+Ohne Split würden Hunderte Anrufer auf derselben Frequenz rufen wie die DX-Station. Dann könnte niemand sie mehr hören.
+Beim Split bleibt ihre **Sendefrequenz frei**, und die Anrufer verteilen sich auf einen Bereich daneben. Die DX-Station
+sucht sich dort eine Station heraus.
+
+Auch Relais arbeiten im Prinzip im Split: Eingabe und Ausgabe liegen auseinander (**Ablage**). Dort stellt man das aber
 einmal im Gerät ein und spricht nicht von Split.
+::bild split | Wer auf der Sendefrequenz der DX-Station ruft, stört alle, die sie hören wollen.
+
+## Wozu? B14-05
+Wer bei Split auf der Frequenz der DX-Station ruft, macht sie für alle anderen unhörbar – das ist der klassische
+**Anfängerfehler**. Mit „UP“ und „DOWN“ sagt dir die DX-Station genau, wo du rufen sollst.
+
+## Hintergrund B14-05
+In Telegrafie hört man oft nur „**UP**“, ohne Zahl. Dann ruft man meist 1–2 kHz darüber. Bei Phonie sind 5–10 kHz
+üblich, weil die Signale breiter sind. Manche DX-Stationen hören in einem ganzen Bereich, etwa „UP 5 to 15“.
+
+Ein Tipp: Hör zu, wo die DX-Station **zuletzt** eine Station aufgenommen hat. Mit der zweiten Frequenz kannst du die
+Anrufer abhören und so herausfinden, wo sie gerade hört. Ruf dann knapp daneben.
+::bild split | Wer auf der Sendefrequenz der DX-Station ruft, stört alle, die sie hören wollen.
+
 ## Quiz
 - Eine DX-Station sendet auf 14,195 MHz und sagt „5 UP“. Wo rufst du?
   - [x] auf etwa 14,200 MHz

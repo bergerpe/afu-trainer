@@ -26,13 +26,32 @@ viele **Verbindungen** (und Multiplikatoren, z. B. Länder).
 - **contestfreie Bereiche** laut IARU-Bandplan (z. B. 30 m, 17 m, 12 m) **respektieren**,
 - **Rücksicht** auf Stationen nehmen, die nicht mitmachen.
 
-## Wozu?
-Pile-ups und Contests sind spannend – und eine harte Schule für sauberen Betrieb. Wer die Regeln kennt, kommt
+## Wozu? B14-46
+Seltene Stationen, etwa eine **DXpedition** auf einer Insel, haben immer ein Pile-up. Wer die Regeln kennt, kommt
 schneller ins Log und macht sich keine Feinde.
 
-## Hintergrund
-Im Contest ist „59 001“ typisch: Rapport plus laufende Nummer. Der Rapport ist dort fast immer 59 – er ist mehr
-Formalie als Messwert. Bekannte Contests: CQ WW, IARU HF Championship, auf UKW die Contests des ÖVSV.
+## Hintergrund B14-46
+Eine **DXpedition** ist eine Reise an einen seltenen Ort, oft eine unbewohnte Insel. Dort funkt ein Team rund um die
+Uhr, und Zehntausende wollen eine Verbindung. Darum arbeiten DX-Stationen fast immer **split**: Sie senden auf einer
+Frequenz und hören auf einem Bereich darüber („UP 5–10“).
+
+Wer auf ihrer Sendefrequenz ruft, deckt sie für alle anderen zu. Darum ist das der häufigste Fehler und der
+ärgerlichste. Störer, die absichtlich auf der DX-Frequenz senden, heißen im Jargon „DQRM“. Am besten ignoriert man
+sie und reagiert nicht.
+
+## Wozu? B14-71
+Contests sind spannend und eine harte Schule für **schnellen, sauberen Betrieb**. Auch wer nicht mitmacht, sollte
+wissen, warum an manchen Wochenenden die Bänder voll sind.
+
+## Hintergrund B14-71
+Im Contest ist „59 001“ typisch: Rapport plus laufende Nummer. Der Rapport ist dort fast immer 59; er ist mehr
+Formalie als Messwert. Bekannte Contests sind der **CQ World Wide**, die **IARU HF Championship** und auf UKW die
+Contests des ÖVSV.
+
+Auf den Bändern **30 m, 17 m und 12 m** finden nach dem IARU-Bandplan **keine Contests** statt. Dorthin kann
+ausweichen, wer am Contestwochenende funken will. Viele Contests laufen 24 oder 48 Stunden. Die Logs werden
+elektronisch eingereicht und mit den Logs der Gegenstationen verglichen.
+
 ## Quiz
 - Wie verhältst du dich in einem Pile-up richtig?
   - [x] Kurz nur das eigene Rufzeichen nennen und Anweisungen der DX-Station befolgen
