@@ -1,17 +1,20 @@
-import { readdirSync, readFileSync, existsSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import fotos from '../../inhalte/fotos/fotos.json';
 
 const info = fotos as Record<string, { urheber: string; lizenz: string; lizenzUrl: string; quelle: string }>;
-const karten = ['recht', 'betrieb', 'technik'].flatMap((t) =>
-  readdirSync(`inhalte/${t}`).filter((f) => f.endsWith('.md')).map((f) => readFileSync(`inhalte/${t}/${f}`, 'utf8')),
+const karten = Object.values(import.meta.glob('/inhalte/{recht,betrieb,technik}/*.md', { query: '?raw', import: 'default', eager: true }) as Record<string, string>);
+// Fotodateien als Daten-URL: Name → Größe in Bytes (Base64 ≈ 4/3 der Dateigröße)
+const dateien = Object.fromEntries(
+  Object.entries(import.meta.glob('/inhalte/fotos/*.webp', { query: '?inline', import: 'default', eager: true }) as Record<string, string>)
+    .map(([pfad, url]) => [pfad.split('/').pop()!.replace(/\.webp$/, ''), Math.round((url.length - url.indexOf(',') - 1) * 0.75)]),
 );
 const verwendet = karten.flatMap((k) => [...k.matchAll(/^::foto\s+([\w-]+)/gm)].map((m) => m[1]));
 
 describe('Fotos', () => {
   it('jedes verwendete Foto hat Datei und Lizenzangabe', () => {
+    expect(verwendet.length).toBeGreaterThan(0);
     for (const name of verwendet) {
-      expect(existsSync(`inhalte/fotos/${name}.webp`), name).toBe(true);
+      expect(dateien[name], name).toBeDefined();
       expect(info[name], name).toBeDefined();
     }
   });
@@ -23,9 +26,9 @@ describe('Fotos', () => {
     }
   });
   it('jede Datei ist verwendet und klein genug', () => {
-    for (const f of readdirSync('inhalte/fotos').filter((f) => f.endsWith('.webp'))) {
-      expect(verwendet, f).toContain(f.replace('.webp', ''));
-      expect(readFileSync(`inhalte/fotos/${f}`).length, f).toBeLessThan(120_000);
+    for (const [name, groesse] of Object.entries(dateien)) {
+      expect(verwendet, name).toContain(name);
+      expect(groesse, name).toBeLessThan(120_000);
     }
   });
 });
