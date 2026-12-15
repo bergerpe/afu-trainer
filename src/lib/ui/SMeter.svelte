@@ -1,10 +1,10 @@
 <script lang="ts">
-  // Lernstand als S-Meter: 0 … 1 wird auf S0 … S9 abgebildet, ab 1 (alles sicher) „S9+“.
+  // Lernstand als S-Meter: 0 … 1 wird auf S1 … S9 abgebildet (je Segment eine S-Stufe), 1 (prüfungsreif) ist „S9+“.
   let { wert, titel, info = '' }: { wert: number; titel: string; info?: string } = $props();
+  const segmente = 10;
   const v = $derived(Math.max(0, Math.min(1, wert)));
   // Jeder Fortschritt zeigt mindestens S1 – passend zum ersten leuchtenden Segment
-  const s = $derived(v >= 1 ? 'S9+' : v > 0 ? `S${Math.max(1, Math.floor(v * 9))}` : 'S0');
-  const segmente = 10;
+  const s = $derived(v >= 1 ? 'S9+' : v > 0 ? `S${Math.min(9, Math.max(1, Math.floor(v * segmente)))}` : 'S0');
 </script>
 
 <div class="smeter" role="meter" aria-label={titel} aria-valuemin={0} aria-valuemax={100} aria-valuenow={Math.round(v * 100)} aria-valuetext={s}>

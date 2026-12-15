@@ -1,5 +1,5 @@
 // Spielerisches: Tagesserie, Erfahrungspunkte und Rang, QSL-Karten für abgeschlossene Themen.
-import { plusTage, type Stand } from './lernen';
+import { plusTage, SICHER_FACH, type Stand } from './lernen';
 
 export const XP = { einstufung: 10, richtig: 5, pruefung: 50 } as const;
 
@@ -23,21 +23,38 @@ export function serie(verlauf: Record<string, number>, heute: string): number {
 
 export interface Rang { titel: string; ab: number; text: string }
 
-export const RAENGE: Rang[] = [
-  { titel: 'SWL', ab: 0, text: 'Short Wave Listener – du hörst schon mit.' },
-  { titel: 'Prüfling', ab: 300, text: 'Du lernst regelmäßig.' },
-  { titel: 'Kandidat', ab: 1500, text: 'Der Stoff sitzt immer besser.' },
+/**
+ * Ränge nach Erfahrungspunkten. Die Schwellen wachsen mit der Zahl der Katalogfragen des Prüfungsziels: Bis zur
+ * Prüfung wird jede Frage etwa fünfmal eingestuft (rund 50 XP je Frage, siehe Simulation in lernmodell.test.ts).
+ * Die Namen folgen dem echten Weg: mithören (SWL), Kurs, zur Prüfung antreten, prüfungsreif, sendebereit (QRV).
+ * „Kursteilnehmer:in“ kommt nach der ersten Lernrunde, „Prüfungskandidat:in“ nach etwa einem Drittel bis zur Hälfte
+ * der Vorbereitungszeit.
+ */
+export const RANG_STUFEN: { titel: string; ab: number; jeFrage: number; text: string }[] = [
+  { titel: 'SWL', ab: 0, jeFrage: 0, text: 'Short Wave Listener – du hörst schon mit.' },
+  { titel: 'Kursteilnehmer:in', ab: 100, jeFrage: 0, text: 'Du lernst regelmäßig.' },
+  { titel: 'Prüfungskandidat:in', ab: 0, jeFrage: 25, text: 'Der Stoff sitzt immer besser.' },
 ];
+
+/** Ränge mit Punkteschwelle für ein Prüfungsziel mit so vielen Katalogfragen */
+export function raenge(fragen: number): Rang[] {
+  return RANG_STUFEN.map((r) => ({ titel: r.titel, text: r.text, ab: r.ab + r.jeFrage * fragen }));
+}
 
 /** „prüfungsreif“ gibt es nicht für Punkte, sondern nur, wenn das S-Meter in jedem Gegenstand S9+ zeigt. */
 export const PRUEFUNGSREIF: Rang = { titel: 'prüfungsreif', ab: Infinity, text: 'S9+ in allen Prüfungsgegenständen.' };
 
-export function rang(xp: number, reif: boolean): { rang: Rang; naechster: Rang | null } {
+/** Letzter Rang: Prüfung bestanden – selbst eingetragen über „Bestanden!“ beim Prüfungstermin. */
+export const QRV: Rang = { titel: 'QRV', ab: Infinity, text: 'Prüfung bestanden – du bist sendebereit. Viel Freude auf den Bändern!' };
+
+export function rang(xp: number, reif: boolean, fragen: number, bestanden = false): { rang: Rang; naechster: Rang | null } {
+  if (bestanden) return { rang: QRV, naechster: null };
   if (reif) return { rang: PRUEFUNGSREIF, naechster: null };
-  let r = RAENGE[0];
-  for (const x of RAENGE) if (xp >= x.ab) r = x;
-  const i = RAENGE.indexOf(r);
-  return { rang: r, naechster: RAENGE[i + 1] ?? PRUEFUNGSREIF };
+  const liste = raenge(fragen);
+  let r = liste[0];
+  for (const x of liste) if (xp >= x.ab) r = x;
+  const i = liste.indexOf(r);
+  return { rang: r, naechster: liste[i + 1] ?? PRUEFUNGSREIF };
 }
 
 /** QSL-Karten: je eine für eine Gruppe von Themen. Statt eines Rufzeichens trägt jede Karte ein Kürzel – echte Präfixe sind alle vergeben. */
@@ -55,7 +72,7 @@ export const QSL_SERIEN: QslSerie[] = [
 ];
 
 /** Ab diesem Fach zählt eine Katalogfrage als sicher (wie in der Fortschrittsanzeige) */
-export const SICHER_AB = 4;
+export const SICHER_AB = SICHER_FACH;
 
 export interface QslStand { serie: QslSerie; fragen: number; sicher: number; fertig: boolean }
 

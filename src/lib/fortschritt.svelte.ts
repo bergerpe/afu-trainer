@@ -20,6 +20,8 @@ export interface Gespeichert {
   spiele: Record<string, number>;
   /** letzte Prüfungssimulationen (neueste zuerst, höchstens 20) */
   pruefungen: PruefErgebnis[];
+  /** Prüfung bestanden (selbst eingetragen): Prüfungsziel → Datum */
+  bestanden: Record<string, string>;
 }
 
 function parseVerlauf(raw: unknown): Record<string, number> {
@@ -59,6 +61,7 @@ export function parseGespeichert(raw: unknown): Gespeichert {
     stand: migriereStand(parseStand(r.stand), KARTEN), verlauf: parseVerlauf(r.verlauf),
     xp: Number.isInteger(r.xp) && (r.xp as number) >= 0 ? (r.xp as number) : 0,
     qsl: parseQsl(r.qsl), spiele: parseZahlen(r.spiele), pruefungen: parsePruefungen(r.pruefungen),
+    bestanden: parseQsl(r.bestanden),
   };
 }
 
@@ -105,8 +108,8 @@ export function leseSicherung(text: string): Sicherung {
 
 export function uebernehme(s: Sicherung): void {
   Object.assign(settings, s.einstellungen);
-  const { stand, verlauf, xp, qsl, spiele, pruefungen } = s;
-  Object.assign(fortschritt, { stand, verlauf, xp, qsl, spiele, pruefungen });
+  const { stand, verlauf, xp, qsl, spiele, pruefungen, bestanden } = s;
+  Object.assign(fortschritt, { stand, verlauf, xp, qsl, spiele, pruefungen, bestanden });
 }
 
 /** Neu erreichte QSL-Karten vermerken (mit Datum). Einmal erhalten, bleibt eine QSL-Karte – auch wenn Karten später

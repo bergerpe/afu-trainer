@@ -46,6 +46,7 @@
         <h1>AFU-Trainer</h1>
         <span class="label">{settings.begruesst ? ZIELE[settings.ziel].titel : 'Amateurfunkprüfung'}</span>
       </div>
+      <span class="alpha" title="Testversion: Inhalte und Funktionen können sich noch ändern. Fehler bitte melden.">Alpha-Test</span>
     </div>
   </header>
 
@@ -101,6 +102,18 @@
   .brand { display: flex; gap: 0.6rem; align-items: center; }
   .brand h1 { display: block; margin: 0; font-size: 1.1rem; line-height: 1.15; letter-spacing: 0.02em; }
   .brand .label { font-size: 0.66rem; letter-spacing: 0.18em; }
+  .alpha {
+    margin-left: auto;
+    padding: 0.2rem 0.55rem;
+    border: 1px solid var(--accent);
+    border-radius: 999px;
+    color: var(--accent);
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    white-space: nowrap;
+  }
 
   main {
     width: 100%;

@@ -62,13 +62,18 @@
     {:else if plan.status === 'heute'}
       <p class="note">Heute ist Prüfungstag – viel Erfolg! Nichts Neues mehr lernen, lieber in Ruhe ankommen.</p>
     {:else}
+      {#if fortschritt.bestanden[settings.ziel]}
+        <p class="note">Gratuliere zur bestandenen Prüfung – dein Rang ist jetzt <strong>QRV</strong>! Ich freue mich über
+          eine <a href={geschafftLink(klasse)}>kurze Mail</a>. 73, Peter (OE2PDR)</p>
+      {:else}
       <p>Wie ist es gelaufen?</p>
       <div class="knoepfe">
-        <a class="button primary" href={geschafftLink(klasse)}>Geschafft! Peter schreiben</a>
+        <button class="primary" onclick={() => (fortschritt.bestanden[settings.ziel] = tag(new Date()))}>Bestanden!</button>
         <button onclick={() => (aendern = true)}>Neuen Termin eintragen</button>
       </div>
       <p class="hint">Nicht geschafft? Kein Drama – eine Wiederholungsprüfung ist nach drei Monaten möglich. Dein
         Lernstand bleibt erhalten.</p>
+      {/if}
       {#if SPENDEN_AKTIV}
         <p class="hint">Hat dir der Trainer geholfen? <a href={SPENDEN_URL} rel="noopener">Unterstütze das Projekt über GitHub Sponsors</a>.</p>
       {/if}
@@ -116,8 +121,6 @@
   .termin p { margin: 0 0 0.7rem; }
   .datum { font-size: 1.05rem; }
   .knoepfe { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 0.7rem; }
-  .button { display: inline-flex; align-items: center; min-height: 44px; padding: 0.45em 1em; border-radius: var(--radius); text-decoration: none; }
-  .button.primary { background: var(--accent); color: var(--accent-text); font-weight: 600; }
   .eingabe { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: end; margin-bottom: 0.8rem; }
   .eingabe label { display: grid; gap: 0.3rem; }
   .eingabe input { font: inherit; font-size: 16px; min-height: 44px; padding: 0.3em 0.6em; border: 1px solid var(--border); border-radius: var(--radius); background: var(--bg); color: var(--text); }

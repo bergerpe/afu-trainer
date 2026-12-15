@@ -14,7 +14,7 @@
   const stand = $derived(lernstand(katalog, fortschritt.stand));
   const zahl = $derived(sichereFragen(katalog, fortschritt.stand));
   const reif = $derived(gegenstaendeFuer(settings.ziel).every((g) => stand[g] >= 1));
-  const r = $derived(rang(fortschritt.xp, reif));
+  const r = $derived(rang(fortschritt.xp, reif, katalog.length, !!fortschritt.bestanden[settings.ziel]));
   const anteil = $derived(r.naechster && Number.isFinite(r.naechster.ab)
     ? (fortschritt.xp - r.rang.ab) / (r.naechster.ab - r.rang.ab) : 1);
   const heute = $derived(tag(new Date()));
@@ -55,7 +55,8 @@
   <section class="card stack">
     <div>
       <h2>Lernstand</h2>
-      <p class="hint">Je Prüfungsgegenstand: wie viel vom gesamten Katalogstoff sicher sitzt. <strong>S9+</strong> heißt prüfungsreif.</p>
+      <p class="hint">Je Prüfungsgegenstand: wie viel vom gesamten Katalogstoff sicher sitzt. <strong>S9+</strong> heißt prüfungsreif:
+        mindestens 95 % der Katalogfragen sitzen sicher, und jede war schon einmal dran.</p>
     </div>
     {#each gegenstaendeFuer(settings.ziel) as g (g)}
       <SMeter titel={GEGENSTAENDE[g]} wert={stand[g]} info={`${zahl[g].sicher} von ${zahl[g].gesamt} Katalogfragen sitzen sicher`} />

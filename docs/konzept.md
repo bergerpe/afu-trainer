@@ -100,7 +100,7 @@ Mit Funkbezug statt mit Allerweltssymbolen:
   Umgesetzt: 8 Serien (`src/lib/spiel.ts`), eine Serie gilt als erreicht, wenn alle ihre Karten ab Fach 4 sitzen.
   Statt eines Rufzeichens trägt die Karte ein Kürzel (LAW, DX, OHM …), weil echte Präfixe vergeben sind.
 - **Tagesserie und Tagesziel** (z. B. 10 Karten). Ein verpasster Tag wird freundlich behandelt, nicht bestraft.
-- **Erfahrungspunkte** mit wenigen Stufen: *SWL (0) → Prüfling (300 XP) → Kandidat (1500 XP) → prüfungsreif*.
+- **Erfahrungspunkte** mit wenigen Stufen: *SWL → Kursteilnehmer:in (100 XP) → Prüfungskandidat:in (25 XP je Katalogfrage) → prüfungsreif (S9+ überall) → QRV (Prüfung bestanden)*.
   „prüfungsreif“ gibt es nicht für Punkte, sondern nur bei S9+ in allen Gegenständen. XP: +10 je eingestufter
   Karte, +5 je richtiger Quizantwort, +50 je Prüfungssimulation.
 - Bewusst **keine Ranglisten**: Die würden einen Server und Nutzerdaten brauchen.

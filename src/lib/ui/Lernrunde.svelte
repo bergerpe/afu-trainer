@@ -50,6 +50,7 @@
       <button class="primary breit" onclick={() => (aufgedeckt = true)}>Antwort aufdecken</button>
     {:else}
       <span class="label frage">Wie gut wusstest du es?</span>
+      <span class="ehrlich">Gewusst heißt: hätte ich so in der Prüfung gesagt.</span>
       <div class="drei">
         <button class="nicht" onclick={() => einstufen('nicht')}>Nicht<br />gewusst</button>
         <button class="teil" onclick={() => einstufen('teilweise')}>Teil&shy;weise</button>
@@ -76,6 +77,7 @@
   }
   .breit { width: 100%; min-height: 52px; font-size: 1rem; }
   .frage { text-align: center; }
+  .ehrlich { text-align: center; font-size: 0.78rem; color: var(--muted); margin-top: -0.3rem; }
   .drei { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.5rem; }
   .drei button { min-height: 56px; line-height: 1.2; font-weight: 600; }
   .nicht { border-color: color-mix(in srgb, var(--bad) 50%, var(--border)); }

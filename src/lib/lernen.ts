@@ -68,24 +68,37 @@ export function zaehle(einheiten: { id: string }[], stand: Stand, heute: string)
     if (!s) neu++;
     else {
       if (s.faellig <= heute) faellig++;
-      if (s.fach >= 4) sicher++;
+      if (s.fach >= SICHER_FACH) sicher++;
     }
   }
   return { faellig, neu, sicher, gesamt: einheiten.length };
 }
 
+/** Ab diesem Fach sitzt eine Katalogfrage sicher (Fortschritt, QSL-Karten, Lernplan) */
+export const SICHER_FACH = 4;
+/** Prüfungsreif (S9+) ist ein Gegenstand, wenn so viele seiner Fragen sicher sitzen und jede schon einmal dran war */
+export const REIF_ANTEIL = 0.95;
+
 /**
- * Lernstand je Prüfungsgegenstand, 0 … 1: Mittel der Fächer aller Katalogfragen (Fach 5 = 1,0).
+ * Lernstand je Prüfungsgegenstand, 0 … 1 (für das S-Meter): Mittel der Fächer aller Katalogfragen, wobei
+ * ab Fach 4 („sicher“) voll gezählt wird. 1 (S9+) gibt es nur, wenn der Gegenstand prüfungsreif ist – mindestens
+ * 95 % sicher und keine Frage mehr neu. So ist S9+ mit dem empfohlenen Lernplan erreichbar, und ein einzelner
+ * Ausrutscher kurz vor der Prüfung kostet es nicht gleich wieder.
  * Katalogfragen ohne Lernkarte zählen als 0 – das S-Meter zeigt also ehrlich, wie viel vom Prüfungsstoff sitzt.
  */
 export function lernstand(katalog: { id: string; gegenstand: Gegenstand }[], stand: Stand): Record<Gegenstand, number> {
-  const summe: Record<Gegenstand, [number, number]> = { recht: [0, 0], betrieb: [0, 0], technik: [0, 0] };
+  const z = { recht: [0, 0, 0, 0], betrieb: [0, 0, 0, 0], technik: [0, 0, 0, 0] } as Record<Gegenstand, number[]>;
   for (const f of katalog) {
-    summe[f.gegenstand][0] += (stand[f.id]?.fach ?? 0) / MAX_FACH;
-    summe[f.gegenstand][1] += 1;
+    const fach = stand[f.id]?.fach ?? 0;
+    const s = z[f.gegenstand];
+    s[0] += Math.min(fach, SICHER_FACH) / SICHER_FACH;
+    s[1] += 1;
+    if (fach >= SICHER_FACH) s[2] += 1;
+    if (fach === 0) s[3] += 1;
   }
-  const q = ([a, n]: [number, number]) => (n ? a / n : 0);
-  return { recht: q(summe.recht), betrieb: q(summe.betrieb), technik: q(summe.technik) };
+  const q = ([summe, n, sicher, neu]: number[]) =>
+    !n ? 0 : sicher >= REIF_ANTEIL * n && neu === 0 ? 1 : Math.min(summe / n, 0.99);
+  return { recht: q(z.recht), betrieb: q(z.betrieb), technik: q(z.technik) };
 }
 
 /** Je Prüfungsgegenstand: wie viele Katalogfragen sicher sitzen (ab Fach 4) und wie viele es gibt. */
@@ -93,7 +106,7 @@ export function sichereFragen(katalog: { id: string; gegenstand: Gegenstand }[],
   const out: Record<Gegenstand, { sicher: number; gesamt: number }> = {
     recht: { sicher: 0, gesamt: 0 }, betrieb: { sicher: 0, gesamt: 0 }, technik: { sicher: 0, gesamt: 0 },
   };
-  for (const f of katalog) { out[f.gegenstand].gesamt++; if ((stand[f.id]?.fach ?? 0) >= 4) out[f.gegenstand].sicher++; }
+  for (const f of katalog) { out[f.gegenstand].gesamt++; if ((stand[f.id]?.fach ?? 0) >= SICHER_FACH) out[f.gegenstand].sicher++; }
   return out;
 }
 

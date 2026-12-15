@@ -6,11 +6,11 @@ import { TAGESZIELE } from './settings.svelte';
 const ids = (n: number) => Array.from({ length: n }, (_, i) => `T34-${String(i + 1).padStart(2, '0')}`);
 
 describe('Lernplan bis zur Prüfung', () => {
-  it('empfohlene Vorbereitung: Klasse 4 sechs, Klasse 3 fünf, Aufstockung vier Wochen', () => {
+  it('empfohlene Vorbereitung: Klasse 4 sieben, Klasse 3 sechs, Aufstockung fünf Wochen', () => {
     expect(fragenAnzahl('4')).toBe(191);
-    expect(empfohleneWochen(fragenAnzahl('4'))).toBe(6);
-    expect(empfohleneWochen(fragenAnzahl('3'))).toBe(5);
-    expect(empfohleneWochen(fragenAnzahl('3to4'))).toBe(4);
+    expect(empfohleneWochen(fragenAnzahl('4'))).toBe(7);
+    expect(empfohleneWochen(fragenAnzahl('3'))).toBe(6);
+    expect(empfohleneWochen(fragenAnzahl('3to4'))).toBe(5);
   });
 
   it('zählt Tage über Monats- und Jahresgrenzen', () => {

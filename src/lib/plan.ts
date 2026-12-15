@@ -9,14 +9,16 @@ import { INTERVALL, plusTage, type Stand } from './lernen';
 export const TAGE_BIS_SICHER = INTERVALL[1] + INTERVALL[2] + INTERVALL[3];
 /** Reserve am Ende: Wiederholen und Prüfungssimulation, keine neuen Fragen mehr */
 export const RESERVE_TAGE = 7;
+/** Zuschlag in Wochen: Wer nicht fast alles auf Anhieb weiß, braucht länger (Simulation in lernmodell.test.ts) */
+export const PUFFER_WOCHEN = 1;
 /** angenehmes Pensum, entspricht einer Lernrunde am Tag */
 export const NEU_GEMUETLICH = 10;
 /** mehr ist auf Dauer kaum zu schaffen */
 export const NEU_MAX = 25;
 
-/** Empfohlene Vorbereitungszeit in Wochen für so viele Fragen bei einer Lernrunde am Tag. */
+/** Empfohlene Vorbereitungszeit in Wochen für so viele Fragen bei einer Lernrunde am Tag (mit Puffer). */
 export function empfohleneWochen(fragen: number): number {
-  return Math.ceil((Math.ceil(fragen / NEU_GEMUETLICH) + TAGE_BIS_SICHER + RESERVE_TAGE) / 7);
+  return Math.ceil((Math.ceil(fragen / NEU_GEMUETLICH) + TAGE_BIS_SICHER + RESERVE_TAGE) / 7) + PUFFER_WOCHEN;
 }
 
 /** ganze Tage von `von` bis `bis` (JJJJ-MM-TT) */

@@ -54,6 +54,18 @@ describe('Karteikasten', () => {
     expect(z.technik).toEqual({ sicher: 1, gesamt: 2 });
   });
 
+  it('S9+ (Wert 1) erst ab 95 % sicher und ohne neue Frage', () => {
+    const katalog = Array.from({ length: 20 }, (_, i) => ({ id: `R-${i + 1}`, gegenstand: 'recht' as const }));
+    const st = (fach: number) => ({ fach, faellig: heute, anzahl: fach });
+    const alle = (fach: number): Stand => Object.fromEntries(katalog.map((f) => [f.id, st(fach)]));
+    expect(lernstand(katalog, alle(4)).recht).toBe(1);
+    expect(lernstand(katalog, { ...alle(4), 'R-1': st(1) }).recht).toBe(1); // 19 von 20 = 95 %
+    expect(lernstand(katalog, { ...alle(5), 'R-1': st(1), 'R-2': st(3) }).recht).toBeLessThan(1); // 90 %
+    const ohne = alle(4); delete ohne['R-1'];
+    expect(lernstand(katalog, ohne).recht).toBeLessThan(1); // eine Frage noch nie gelernt
+    expect(lernstand(katalog, alle(2)).recht).toBe(0.5);
+  });
+
   it('übernimmt alten Stand je Karte für deren Katalogfragen', () => {
     const k = [karte('relais', ['B3-15', 'B14-59'])];
     const alt = { fach: 2, faellig: heute, anzahl: 2 };
