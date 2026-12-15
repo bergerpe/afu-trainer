@@ -52,10 +52,10 @@ describe('Lernmodell (Simulation)', () => {
         it(`Ziel ${ziel}, ${name}, ${pausen * 100} % Pausentage: S9+ bis zur Prüfung`, () => {
           const { pruefung, rangAb } = simuliere(ziel, typ, pausen);
           expect(rangAb['prüfungsreif']).toBeLessThanOrEqual(pruefung);
-          expect(rangAb['Prüfling']).toBeLessThanOrEqual(1);
-          // Kandidat ungefähr nach der halben Zeit, sicher vor „prüfungsreif“
-          expect(rangAb['Kandidat']).toBeGreaterThan(pruefung * 0.15);
-          expect(rangAb['Kandidat']).toBeLessThan(rangAb['prüfungsreif']);
+          expect(rangAb['Kursteilnehmer:in']).toBeLessThanOrEqual(1);
+          // Prüfungskandidat:in ungefähr nach der halben Zeit, sicher vor „prüfungsreif“
+          expect(rangAb['Prüfungskandidat:in']).toBeGreaterThan(pruefung * 0.15);
+          expect(rangAb['Prüfungskandidat:in']).toBeLessThan(rangAb['prüfungsreif']);
         });
       }
     }

@@ -26,12 +26,14 @@ export interface Rang { titel: string; ab: number; text: string }
 /**
  * Ränge nach Erfahrungspunkten. Die Schwellen wachsen mit der Zahl der Katalogfragen des Prüfungsziels: Bis zur
  * Prüfung wird jede Frage etwa fünfmal eingestuft (rund 50 XP je Frage, siehe Simulation in lernmodell.test.ts).
- * „Kandidat“ kommt nach etwa der halben Vorbereitungszeit, „Prüfling“ nach der ersten Lernrunde.
+ * Die Namen folgen dem echten Weg: mithören (SWL), Kurs, zur Prüfung antreten, prüfungsreif, sendebereit (QRV).
+ * „Kursteilnehmer:in“ kommt nach der ersten Lernrunde, „Prüfungskandidat:in“ nach etwa einem Drittel bis zur Hälfte
+ * der Vorbereitungszeit.
  */
 export const RANG_STUFEN: { titel: string; ab: number; jeFrage: number; text: string }[] = [
   { titel: 'SWL', ab: 0, jeFrage: 0, text: 'Short Wave Listener – du hörst schon mit.' },
-  { titel: 'Prüfling', ab: 100, jeFrage: 0, text: 'Du lernst regelmäßig.' },
-  { titel: 'Kandidat', ab: 0, jeFrage: 25, text: 'Der Stoff sitzt immer besser.' },
+  { titel: 'Kursteilnehmer:in', ab: 100, jeFrage: 0, text: 'Du lernst regelmäßig.' },
+  { titel: 'Prüfungskandidat:in', ab: 0, jeFrage: 25, text: 'Der Stoff sitzt immer besser.' },
 ];
 
 /** Ränge mit Punkteschwelle für ein Prüfungsziel mit so vielen Katalogfragen */
@@ -42,7 +44,11 @@ export function raenge(fragen: number): Rang[] {
 /** „prüfungsreif“ gibt es nicht für Punkte, sondern nur, wenn das S-Meter in jedem Gegenstand S9+ zeigt. */
 export const PRUEFUNGSREIF: Rang = { titel: 'prüfungsreif', ab: Infinity, text: 'S9+ in allen Prüfungsgegenständen.' };
 
-export function rang(xp: number, reif: boolean, fragen: number): { rang: Rang; naechster: Rang | null } {
+/** Letzter Rang: Prüfung bestanden – selbst eingetragen über „Bestanden!“ beim Prüfungstermin. */
+export const QRV: Rang = { titel: 'QRV', ab: Infinity, text: 'Prüfung bestanden – du bist sendebereit. Viel Freude auf den Bändern!' };
+
+export function rang(xp: number, reif: boolean, fragen: number, bestanden = false): { rang: Rang; naechster: Rang | null } {
+  if (bestanden) return { rang: QRV, naechster: null };
   if (reif) return { rang: PRUEFUNGSREIF, naechster: null };
   const liste = raenge(fragen);
   let r = liste[0];

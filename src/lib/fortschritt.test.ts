@@ -5,7 +5,7 @@ import { KARTEN } from './inhalt';
 describe('Gespeicherter Fortschritt', () => {
   it('ältere Daten ohne Punkte, QSL und Prüfungen starten leer', () => {
     const g = parseGespeichert({ stand: { 'T34-01': { fach: 2, faellig: '2026-12-08', anzahl: 2 } }, verlauf: { '2026-12-07': 4 } });
-    expect(g).toEqual({ stand: { 'T34-01': { fach: 2, faellig: '2026-12-08', anzahl: 2 } }, verlauf: { '2026-12-07': 4 }, xp: 0, qsl: {}, spiele: {}, pruefungen: [] });
+    expect(g).toEqual({ stand: { 'T34-01': { fach: 2, faellig: '2026-12-08', anzahl: 2 } }, verlauf: { '2026-12-07': 4 }, xp: 0, qsl: {}, spiele: {}, pruefungen: [], bestanden: {} });
   });
   it('alter Stand je Lernkarte gilt für alle Katalogfragen der Karte', () => {
     const k = KARTEN.find((x) => x.katalog.length > 1)!;

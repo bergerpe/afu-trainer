@@ -14,7 +14,7 @@
   const stand = $derived(lernstand(katalog, fortschritt.stand));
   const zahl = $derived(sichereFragen(katalog, fortschritt.stand));
   const reif = $derived(gegenstaendeFuer(settings.ziel).every((g) => stand[g] >= 1));
-  const r = $derived(rang(fortschritt.xp, reif, katalog.length));
+  const r = $derived(rang(fortschritt.xp, reif, katalog.length, !!fortschritt.bestanden[settings.ziel]));
   const anteil = $derived(r.naechster && Number.isFinite(r.naechster.ab)
     ? (fortschritt.xp - r.rang.ab) / (r.naechster.ab - r.rang.ab) : 1);
   const heute = $derived(tag(new Date()));
