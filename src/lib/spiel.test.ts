@@ -20,11 +20,14 @@ describe('Tagesserie', () => {
 
 describe('Rang', () => {
   it('nach Erfahrungspunkten, prüfungsreif nur über das S-Meter', () => {
-    expect(rang(0, false).rang.titel).toBe('SWL');
-    expect(rang(300, false).rang.titel).toBe('Prüfling');
-    expect(rang(99999, false).rang.titel).toBe('Kandidat');
-    expect(rang(99999, false).naechster?.titel).toBe('prüfungsreif');
-    expect(rang(0, true).rang.titel).toBe('prüfungsreif');
+    expect(rang(0, false, 191).rang.titel).toBe('SWL');
+    expect(rang(300, false, 191).rang.titel).toBe('Prüfling');
+    expect(rang(300, false, 191).naechster).toMatchObject({ titel: 'Kandidat', ab: 191 * 25 });
+    expect(rang(99999, false, 191).rang.titel).toBe('Kandidat');
+    expect(rang(99999, false, 191).naechster?.titel).toBe('prüfungsreif');
+    expect(rang(0, true, 191).rang.titel).toBe('prüfungsreif');
+    // weniger Stoff (Aufstockung 3 → 4): Kandidat entsprechend früher
+    expect(rang(74 * 25, false, 74).rang.titel).toBe('Kandidat');
   });
 });
 
